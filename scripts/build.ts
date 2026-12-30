@@ -13,7 +13,7 @@ import type {
   PortJson,
   PortsJson,
 } from "../types/index.js";
-import { LineSchema, PortSchema } from "../types/index.js";
+import { LineSchema, PortSchema, parsePortRef } from "../types/index.js";
 
 const { values: args } = parseArgs({
   options: {
@@ -57,10 +57,17 @@ const buildPortsJson = (
 ): PortsJson => {
   // port → 寄港 line ID 集合
   const portToLines: Record<string, Set<string>> = {};
+  // "<港ID>/<桟橋ID>" → 寄港 line ID 集合
+  const pierToLines: Record<string, Set<string>> = {};
   for (const [lid, l] of Object.entries(lines)) {
-    for (const pid of Object.keys(l.ports)) {
-      portToLines[pid] ??= new Set();
-      portToLines[pid].add(lid);
+    for (const ref of Object.keys(l.ports)) {
+      const { port, pier } = parsePortRef(ref);
+      portToLines[port] ??= new Set();
+      portToLines[port].add(lid);
+      if (pier) {
+        pierToLines[ref] ??= new Set();
+        pierToLines[ref].add(lid);
+      }
     }
   }
 
@@ -72,6 +79,14 @@ const buildPortsJson = (
       lines: [...(portToLines[pid] ?? [])].sort(),
     };
     if (p.level) entry.level = p.level;
+    if (p.piers) {
+      entry.piers = Object.fromEntries(
+        Object.entries(p.piers).map(([id, pier]) => [
+          id,
+          { ...pier, lines: [...(pierToLines[`${pid}/${id}`] ?? [])].sort() },
+        ]),
+      );
+    }
     out[pid] = entry;
   }
   return out;
@@ -84,12 +99,19 @@ const buildLinesJson = (
   const out: LinesJson = {};
   for (const [lid, l] of Object.entries(lines)) {
     const linePorts: Record<string, LinePortJson> = {};
-    for (const [pid, pos] of Object.entries(l.ports)) {
+    for (const [ref, pos] of Object.entries(l.ports)) {
+      const { port: pid, pier: pierId } = parsePortRef(ref);
       const port = ports[pid];
-      if (!port) {
-        throw new Error(`line "${lid}" references unknown port "${pid}"`);
+      const pier = pierId ? port?.piers?.[pierId] : undefined;
+      if (!port || (pierId && !pier)) {
+        throw new Error(`line "${lid}" references unknown port "${ref}"`);
       }
-      linePorts[pid] = { name: port.name, pos };
+      linePorts[ref] = {
+        name: port.name,
+        pos,
+        port: pid,
+        ...(pier && { pier: pierId, pierName: pier.name }),
+      };
     }
     out[lid] = { ...l, ports: linePorts };
   }

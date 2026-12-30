@@ -4,16 +4,117 @@ color: "#d96b26"
 source:
   - https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/ferry_taiyo2/index.html
   - https://www.town.yakushima.kagoshima.jp/soshiki/seisaku_suisin/senpaku/choeisen-ferry-taiyo2/1046.html
+  - https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/ferry_taiyo2/1890.html
   - https://www.town.yakushima.kagoshima.jp/material/files/group/6/20230401_ferytaiyou2.pdf
+  - https://www.town.yakushima.kagoshima.jp/cgi-bin/recruit.php/1/detail/2
 fare:
-  - 二等大人 宮之浦〜島間 1,460円 / 宮之浦〜口永良部 2,140円 / 口永良部〜島間 3,580円
-  - 二等小人 宮之浦〜島間 730円 / 宮之浦〜口永良部 1,070円 / 口永良部〜島間 1,790円
   - 有人国境離島法に基づく町民割引 宮之浦〜口永良部 大人950円・小人480円
   - 有人国境離島法に基づく障がい者等割引（離島航空割引カード提示） 宮之浦〜口永良部 片道480円・往復960円（手帳等提示のみの場合は片道1,070円・往復2,140円）
-  - 自動車航送運賃（運転者1名分の二等運賃を含む） 3m未満5,330円 / 3m以上4m未満6,660円 / 4m以上5m未満7,980円 / 5m以上6m未満10,660円 / 6m以上7m未満13,310円 / 7m以上8m未満15,990円 / 8m以上9m未満18,660円 / 9m以上10m未満21,320円 / 10m以上11m未満23,940円 / 11m以上12m未満26,560円
-  - 受託手荷物 270円 / 自転車・軽車両 340円 / 原動機付自転車 670円 / 自動二輪750cc未満 1,000円 / 自動二輪750cc以上 1,330円
+fareTables:
+  - name: adult::oneway::二等
+    fares:
+      - [miyanoura, shimama, 1460]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 2140]
+      - [kuchi-ei-ryo-bu-minato, shimama, 3580]
+  - name: child::oneway::二等
+    fares:
+      - [miyanoura, shimama, 730]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 1070]
+      - [kuchi-ei-ryo-bu-minato, shimama, 1790]
+  - name: car::oneway::3m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 5330]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 5330]
+      - [kuchi-ei-ryo-bu-minato, shimama, 10660]
+  - name: car::oneway::3〜4m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 6660]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 6660]
+      - [kuchi-ei-ryo-bu-minato, shimama, 13320]
+  - name: car::oneway::4〜5m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 7980]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 7980]
+      - [kuchi-ei-ryo-bu-minato, shimama, 15980]
+  - name: car::oneway::5〜6m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 10660]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 10660]
+      - [kuchi-ei-ryo-bu-minato, shimama, 21310]
+  - name: car::oneway::6〜7m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 13310]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 13310]
+      - [kuchi-ei-ryo-bu-minato, shimama, 26620]
+  - name: car::oneway::7〜8m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 15990]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 15990]
+      - [kuchi-ei-ryo-bu-minato, shimama, 29290]
+  - name: car::oneway::8〜9m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 18660]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 18660]
+      - [kuchi-ei-ryo-bu-minato, shimama, 32380]
+  - name: car::oneway::9〜10m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 21320]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 21320]
+      - [kuchi-ei-ryo-bu-minato, shimama, 34650]
+  - name: car::oneway::10〜11m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 23940]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 23940]
+  - name: car::oneway::11〜12m未満
+    note: 運転者1名分の二等運賃含む
+    fares:
+      - [miyanoura, shimama, 26560]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 26560]
+  - name: car::oneway::10m以上の加算額
+    note: 10m以上は1m増すごとに加算（航送は12mまで）
+    fares:
+      - [miyanoura, shimama, 2620]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 2620]
+      - [kuchi-ei-ryo-bu-minato, shimama, 5230]
+  - name: 受託手荷物
+    fares:
+      - [miyanoura, shimama, 270]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 270]
+      - [kuchi-ei-ryo-bu-minato, shimama, 520]
+  - name: bicycle::oneway
+    note: 自転車・軽車両
+    fares:
+      - [miyanoura, shimama, 340]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 340]
+      - [kuchi-ei-ryo-bu-minato, shimama, 680]
+  - name: moto::oneway::原動機付自転車
+    fares:
+      - [miyanoura, shimama, 670]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 670]
+      - [kuchi-ei-ryo-bu-minato, shimama, 1360]
+  - name: moto::oneway::750cc未満
+    fares:
+      - [miyanoura, shimama, 1000]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 1000]
+      - [kuchi-ei-ryo-bu-minato, shimama, 2040]
+  - name: moto::oneway::750cc以上
+    fares:
+      - [miyanoura, shimama, 1330]
+      - [miyanoura, kuchi-ei-ryo-bu-minato, 1330]
+      - [kuchi-ei-ryo-bu-minato, shimama, 2720]
 notes:
   - 偶数日・奇数日でダイヤが異なる
+  - 2026年12月31日〜2027年1月3日は天候不良の見込みのため全便欠航
+  - 代船（勝信丸）で運航する場合は旅客定員12名・車両航送不可。最新の運航状況は公式サイトで要確認
   - 年に数回、ドック入り（定期検査）のため数日間運休することがある（実施時期は年により変動。詳細は公式サイトで要確認）
   - 旅客の予約は不可。15名以上の団体予約は屋久島町役場政策推進課（平日8:30〜17:15）で受付
   - 屋久島町役場政策推進課 TEL 0997-43-5900 / FAX 0997-43-5905
@@ -23,39 +124,129 @@ ships:
   - フェリー太陽II
   - くちのえらぶ号（作業船）
 ports:
-  miyanoura: [ 130.57409, 30.431701 ]
-  kuchi-ei-ryo-bu-minato: [ 130.181107, 30.431028 ]
+  miyanoura/ferry: [ 130.573304, 30.431885 ]
+  kuchi-ei-ryo-bu-minato: [ 130.191293, 30.462121 ]
   shimama: [ 130.861422, 30.46598 ]
 coords:
-  - - [ 130.57409, 30.431701 ]
-    - [ 130.19144, 30.46225 ]
-    - [ 130.1925, 30.46198 ]
-    - [ 130.19228, 30.46013 ]
-    - [ 130.18639, 30.45239 ]
-    - [ 130.1863, 30.43562 ]
-    - [ 130.20292, 30.41617 ]
-    - [ 130.222, 30.40654 ]
-    - [ 130.48567, 30.4836 ]
-    - [ 130.55744, 30.46395 ]
-    - [ 130.57871, 30.43542 ]
-    - [ 130.57973, 30.43306 ]
-    - [ 130.57477, 30.43123 ]
-    - [ 130.57376, 30.43125 ]
-    - [ 130.57344, 30.43174 ]
-    - [ 130.181107, 30.431028 ]
-    - [ 130.181107, 30.431028 ]
-    - [ 130.191191, 30.462226 ]
-    - [ 130.57409, 30.431701 ]
-    - [ 130.622844, 30.466166 ]
-    - [ 130.677346, 30.479112 ]
-    - [ 130.835491, 30.485615 ]
-    - [ 130.867126, 30.472182 ]
-    - [ 130.867155, 30.470014 ]
+  - - [ 130.573304, 30.431885 ]
+    - [ 130.57311, 30.43188 ]
+    - [ 130.57311, 30.43158 ]
+    - [ 130.57397, 30.43114 ]
+    - [ 130.5762, 30.43114 ]
+    - [ 130.5786, 30.43202 ]
+    - [ 130.57981, 30.43306 ]
+    - [ 130.58101, 30.43484 ]
+    - [ 130.58238, 30.43794 ]
+    - [ 130.58272, 30.43972 ]
+    - [ 130.58272, 30.44342 ]
+    - [ 130.58221, 30.4489 ]
+    - [ 130.58135, 30.45437 ]
+    - [ 130.57998, 30.45985 ]
+    - [ 130.57689, 30.46695 ]
+    - [ 130.57569, 30.46902 ]
+    - [ 130.57414, 30.4708 ]
+    - [ 130.56762, 30.4773 ]
+    - [ 130.56075, 30.48322 ]
+    - [ 130.54976, 30.49003 ]
+    - [ 130.54341, 30.49358 ]
+    - [ 130.54118, 30.49491 ]
+    - [ 130.53706, 30.49683 ]
+    - [ 130.53071, 30.49979 ]
+    - [ 130.51801, 30.50437 ]
+    - [ 130.51578, 30.50497 ]
+    - [ 130.51166, 30.50571 ]
+    - [ 130.50685, 30.50645 ]
+    - [ 130.4926, 30.50674 ]
+    - [ 130.48779, 30.50659 ]
+    - [ 130.48625, 30.5063 ]
+    - [ 130.48316, 30.506 ]
+    - [ 130.4799, 30.50497 ]
+    - [ 130.44179, 30.48618 ]
+    - [ 130.26841, 30.40005 ]
+    - [ 130.26275, 30.39753 ]
+    - [ 130.2576, 30.39575 ]
+    - [ 130.25279, 30.39383 ]
+    - [ 130.25125, 30.39339 ]
+    - [ 130.24833, 30.3925 ]
+    - [ 130.23854, 30.39072 ]
+    - [ 130.23477, 30.39042 ]
+    - [ 130.23219, 30.39042 ]
+    - [ 130.22498, 30.39072 ]
+    - [ 130.21949, 30.39176 ]
+    - [ 130.21691, 30.39235 ]
+    - [ 130.21314, 30.39368 ]
+    - [ 130.20936, 30.39487 ]
+    - [ 130.20181, 30.39857 ]
+    - [ 130.19717, 30.40168 ]
+    - [ 130.19202, 30.40582 ]
+    - [ 130.18859, 30.40938 ]
+    - [ 130.18619, 30.41248 ]
+    - [ 130.18481, 30.415 ]
+    - [ 130.18344, 30.41767 ]
+    - [ 130.18241, 30.42048 ]
+    - [ 130.18121, 30.42596 ]
+    - [ 130.18104, 30.43143 ]
+    - [ 130.18121, 30.43735 ]
+    - [ 130.18189, 30.44238 ]
+    - [ 130.18344, 30.44786 ]
+    - [ 130.18413, 30.45008 ]
+    - [ 130.18636, 30.45393 ]
+    - [ 130.18756, 30.45526 ]
+    - [ 130.19151, 30.45837 ]
+    - [ 130.19151, 30.46207 ]
+    - [ 130.19134, 30.46221 ]
+    - [ 130.191293, 30.462121 ]
+  - - [ 130.573304, 30.431885 ]
+    - [ 130.57311, 30.43188 ]
+    - [ 130.57311, 30.43158 ]
+    - [ 130.57397, 30.43114 ]
+    - [ 130.5762, 30.43114 ]
+    - [ 130.57672, 30.43128 ]
+    - [ 130.5786, 30.43202 ]
+    - [ 130.57998, 30.43336 ]
+    - [ 130.58221, 30.4372 ]
+    - [ 130.58341, 30.43854 ]
+    - [ 130.58564, 30.44061 ]
+    - [ 130.59646, 30.44993 ]
+    - [ 130.60538, 30.45659 ]
+    - [ 130.60899, 30.45911 ]
+    - [ 130.615, 30.46251 ]
+    - [ 130.61723, 30.46355 ]
+    - [ 130.62118, 30.46547 ]
+    - [ 130.63302, 30.46991 ]
+    - [ 130.64092, 30.47227 ]
+    - [ 130.64487, 30.47331 ]
+    - [ 130.64881, 30.4742 ]
+    - [ 130.6507, 30.47479 ]
+    - [ 130.66461, 30.4773 ]
+    - [ 130.67679, 30.47908 ]
+    - [ 130.70014, 30.4813 ]
+    - [ 130.72383, 30.48293 ]
+    - [ 130.75541, 30.48455 ]
+    - [ 130.79095, 30.48559 ]
+    - [ 130.81464, 30.48589 ]
+    - [ 130.82253, 30.48589 ]
+    - [ 130.82648, 30.48603 ]
+    - [ 130.83043, 30.48589 ]
+    - [ 130.83232, 30.48589 ]
+    - [ 130.8397, 30.48515 ]
+    - [ 130.84228, 30.48455 ]
+    - [ 130.84708, 30.48322 ]
+    - [ 130.85017, 30.48204 ]
+    - [ 130.85412, 30.48026 ]
+    - [ 130.85807, 30.47834 ]
+    - [ 130.86373, 30.47509 ]
+    - [ 130.86665, 30.47257 ]
+    - [ 130.86717, 30.4705 ]
+    - [ 130.86682, 30.46991 ]
+    - [ 130.86631, 30.46932 ]
+    - [ 130.86305, 30.4671 ]
+    - [ 130.8615, 30.46591 ]
     - [ 130.861422, 30.46598 ]
-stops: [ miyanoura, kuchi-ei-ryo-bu-minato, shimama ]
+stops: [ miyanoura/ferry, kuchi-ei-ryo-bu-minato, shimama ]
 timetables:
-  normal:
-    name: 通常ダイヤ
+  even:
+    name: 偶数日ダイヤ
     voyages:
       - name: 偶数日 1便
         stops: [ 08:00, 09:40, null ]
@@ -65,6 +256,9 @@ timetables:
         stops: [ 13:00, null, 14:05 ]
       - name: 偶数日 4便
         stops: [ 15:50, null, 14:45 ]
+  odd:
+    name: 奇数日ダイヤ
+    voyages:
       - name: 奇数日 1便
         stops: [ 09:00, null, 10:05 ]
       - name: 奇数日 2便
@@ -73,4 +267,26 @@ timetables:
         stops: [ 13:00, 14:40, null ]
       - name: 奇数日 4便
         stops: [ 17:00, 15:20, null ]
-flags: [ national ]
+  closed:
+    name: 欠航日
+    voyages: []
+schedule:
+  "2026-12-31..2027-01-03": closed
+  nthDay(1): odd
+  nthDay(3): odd
+  nthDay(5): odd
+  nthDay(7): odd
+  nthDay(9): odd
+  nthDay(11): odd
+  nthDay(13): odd
+  nthDay(15): odd
+  nthDay(17): odd
+  nthDay(19): odd
+  nthDay(21): odd
+  nthDay(23): odd
+  nthDay(25): odd
+  nthDay(27): odd
+  nthDay(29): odd
+  nthDay(31): odd
+  "*": even
+flags: [ ferry, national ]

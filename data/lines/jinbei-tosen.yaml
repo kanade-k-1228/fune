@@ -14,14 +14,15 @@ notes:
   - 土曜21時15分発・21時25分発は日曜・祝休日運休
   - 連絡先（甚兵衛渡船場詰所）：06-6551-6085
   - 管理：大阪市建設局西部方面管理事務所河川・渡船管理事務所 TEL 06-6536-5295
-  - 令和6年度 1日平均1,031人利用
+  - 令和7年度 1日平均1,033人利用
 ports:
   izuo-gawa: [ 135.462737, 34.656179 ]
   fukuzaki-gawa: [ 135.462095, 34.656902 ]
 coords:
   - - [ 135.462737, 34.656179 ]
-    - [ 135.46261, 34.65626 ]
-    - [ 135.46224, 34.65682 ]
+    - [ 135.46269, 34.65621 ]
+    - [ 135.46222, 34.65685 ]
+    - [ 135.46218, 34.65688 ]
     - [ 135.462095, 34.656902 ]
 stops: [ izuo-gawa, fukuzaki-gawa ]
 timetables:
@@ -287,8 +288,16 @@ timetables:
           isSunday: false
           isHoliday: false
           "*": true
+  closed:
+    name: 1月1日休航
+    voyages: []
 schedule:
+  nthMonth(1):
+    nthDay(1): closed
+    isHoliday: dia1
+    isWeekend: dia1
+    "*": dia0
   isHoliday: dia1
   isWeekend: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

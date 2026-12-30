@@ -2,8 +2,11 @@ name: 三光汽船
 route: 洲江〜小漕
 color: "#acd926"
 source:
+  - https://www.town.kamijima.lg.jp/site/access/5637.html
   - https://sankohkisen.jp/fare_times/iwagi/
   - https://sankohkisen.jp/pdf/sunoe_okogi_timetable_revision.pdf
+  - https://sankohkisen.jp/news/notice/20260721-168/
+  - https://sankohkisen.jp/news/notice/20260928-174/
 fare:
   - adult::oneway::150円
   - adult::round::290円
@@ -61,7 +64,7 @@ notes:
   - 電話 0845-28-0035
   - 12月31日・1月1日〜3日は全便運休
   - 南行3便（洲江港7:20発）は旅客専用運行便
-  - 毎週日曜日は最終2往復（洲江発18:45・19:20、小漕発19:00・19:30）が運休
+  - 毎週日曜日は最終2往復（洲江発18:45・19:20、小漕発19:00・19:30）が運休（2026年9月6日〜。日曜の最終便は洲江発18:15・小漕発18:30）
   - 必要に応じて臨時便を運航することがある
 ships:
   - 香川丸
@@ -70,10 +73,11 @@ ports:
   sho-minato: [ 133.144847, 34.279356 ]
 coords:
   - - [ 133.143999, 34.285026 ]
-    - [ 133.14404, 34.28501 ]
-    - [ 133.14424, 34.28463 ]
-    - [ 133.14454, 34.28063 ]
-    - [ 133.14485, 34.27932 ]
+    - [ 133.14462, 34.281 ]
+    - [ 133.14471, 34.28014 ]
+    - [ 133.14475, 34.27993 ]
+    - [ 133.14479, 34.27951 ]
+    - [ 133.14483, 34.27936 ]
     - [ 133.144847, 34.279356 ]
 stops: [ sunoe, sho-minato ]
 timetables:
@@ -214,4 +218,17 @@ timetables:
         schedule:
           isSunday: false
           "*": true
-flags: [ regional ]
+  closed:
+    name: 全便運休（12/31〜1/3）
+    voyages: []
+schedule:
+  nthMonth(12):
+    nthDay(31): closed
+    "*": normal
+  nthMonth(1):
+    nthDay(1): closed
+    nthDay(2): closed
+    nthDay(3): closed
+    "*": normal
+  "*": normal
+flags: [ passenger, ferry, regional ]

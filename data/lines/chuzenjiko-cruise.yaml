@@ -5,14 +5,82 @@ source:
   - https://chuzenjiko-cruise.com/timetable.html
   - https://chuzenjiko-cruise.com/fee.html
   - https://chuzenjiko-cruise.com/contact.html
+  - https://chuzenjiko-cruise.com/news.html
 fare:
-  - 一周フリー乗船券（通常期）大人2,000円 / 小人1,000円
-  - 一周フリー乗船券（繁忙期）大人2,200円 / 小人1,100円
+  - adult::2,000円（一周フリー乗船券・通常期）
+  - child::1,000円（一周フリー乗船券・通常期）
+  - adult::2,200円（一周フリー乗船券・繁忙期）
+  - child::1,100円（一周フリー乗船券・繁忙期）
   - 繁忙期：7月第3土曜日〜8/31、10月第2土曜日〜11月第3日曜日
   - 大人：中学生以上、小人：小学生
-  - 区間乗船券・団体料金（15名以上）あり（公式サイト運賃表参照）
+  - 団体料金（15名以上）あり（公式サイト運賃表参照、2026年4月17日改定）
+fareTables:
+  - name: adult::oneway::区間乗船券
+    note: 通常期
+    directed: true
+    fares:
+      - [chuzenjiko-funanohama, chuzenjiko-shobugahama, 1200]
+      - [chuzenjiko-funanohama, chuzenjiko-taishikan, 1700]
+      - [chuzenjiko-funanohama, chuzenjiko-rinnoji, 1800]
+      - [chuzenjiko-shobugahama, chuzenjiko-taishikan, 1200]
+      - [chuzenjiko-shobugahama, chuzenjiko-rinnoji, 1400]
+      - [chuzenjiko-shobugahama, chuzenjiko-funanohama, 1500]
+      - [chuzenjiko-taishikan, chuzenjiko-rinnoji, 300]
+      - [chuzenjiko-taishikan, chuzenjiko-funanohama, 400]
+      - [chuzenjiko-taishikan, chuzenjiko-shobugahama, 1500]
+      - [chuzenjiko-rinnoji, chuzenjiko-funanohama, 300]
+      - [chuzenjiko-rinnoji, chuzenjiko-shobugahama, 1400]
+      - [chuzenjiko-rinnoji, chuzenjiko-taishikan, 1800]
+  - name: child::oneway::区間乗船券
+    note: 通常期
+    directed: true
+    fares:
+      - [chuzenjiko-funanohama, chuzenjiko-shobugahama, 600]
+      - [chuzenjiko-funanohama, chuzenjiko-taishikan, 850]
+      - [chuzenjiko-funanohama, chuzenjiko-rinnoji, 900]
+      - [chuzenjiko-shobugahama, chuzenjiko-taishikan, 600]
+      - [chuzenjiko-shobugahama, chuzenjiko-rinnoji, 700]
+      - [chuzenjiko-shobugahama, chuzenjiko-funanohama, 750]
+      - [chuzenjiko-taishikan, chuzenjiko-rinnoji, 150]
+      - [chuzenjiko-taishikan, chuzenjiko-funanohama, 200]
+      - [chuzenjiko-taishikan, chuzenjiko-shobugahama, 750]
+      - [chuzenjiko-rinnoji, chuzenjiko-funanohama, 150]
+      - [chuzenjiko-rinnoji, chuzenjiko-shobugahama, 700]
+      - [chuzenjiko-rinnoji, chuzenjiko-taishikan, 900]
+  - name: adult::oneway::区間乗船券
+    note: 繁忙期
+    directed: true
+    fares:
+      - [chuzenjiko-funanohama, chuzenjiko-shobugahama, 1400]
+      - [chuzenjiko-funanohama, chuzenjiko-taishikan, 1800]
+      - [chuzenjiko-funanohama, chuzenjiko-rinnoji, 2000]
+      - [chuzenjiko-shobugahama, chuzenjiko-taishikan, 1400]
+      - [chuzenjiko-shobugahama, chuzenjiko-rinnoji, 1600]
+      - [chuzenjiko-shobugahama, chuzenjiko-funanohama, 1700]
+      - [chuzenjiko-taishikan, chuzenjiko-rinnoji, 400]
+      - [chuzenjiko-taishikan, chuzenjiko-funanohama, 500]
+      - [chuzenjiko-taishikan, chuzenjiko-shobugahama, 1700]
+      - [chuzenjiko-rinnoji, chuzenjiko-funanohama, 400]
+      - [chuzenjiko-rinnoji, chuzenjiko-shobugahama, 1600]
+      - [chuzenjiko-rinnoji, chuzenjiko-taishikan, 2000]
+  - name: child::oneway::区間乗船券
+    note: 繁忙期
+    directed: true
+    fares:
+      - [chuzenjiko-funanohama, chuzenjiko-shobugahama, 700]
+      - [chuzenjiko-funanohama, chuzenjiko-taishikan, 900]
+      - [chuzenjiko-funanohama, chuzenjiko-rinnoji, 1000]
+      - [chuzenjiko-shobugahama, chuzenjiko-taishikan, 700]
+      - [chuzenjiko-shobugahama, chuzenjiko-rinnoji, 800]
+      - [chuzenjiko-shobugahama, chuzenjiko-funanohama, 850]
+      - [chuzenjiko-taishikan, chuzenjiko-rinnoji, 200]
+      - [chuzenjiko-taishikan, chuzenjiko-funanohama, 250]
+      - [chuzenjiko-taishikan, chuzenjiko-shobugahama, 850]
+      - [chuzenjiko-rinnoji, chuzenjiko-funanohama, 200]
+      - [chuzenjiko-rinnoji, chuzenjiko-shobugahama, 800]
+      - [chuzenjiko-rinnoji, chuzenjiko-taishikan, 1000]
 notes:
-  - 運航期間：4月中旬〜11月30日（12月〜4月中旬は休業）
+  - 運航期間：4月中旬〜11月30日（2026年度は11月30日で終了。2027年の営業再開は4月16日（金）の予定）
   - 所要時間約55分の周遊コース（名所おお廻り）
   - 寄港：船の駅中禅寺→(20分)菖蒲ヶ浜→(20分)大使館別荘記念公園→(10分)立木観音→(5分)船の駅中禅寺
   - 11月5日〜30日は9:00発・15:30発が運休（1日5便、他は通常どおり4港周遊）
@@ -27,38 +95,40 @@ ships:
   - けごん
   - アストリア
 ports:
-  chuzenjiko-funanohama: [ 139.4930, 36.7398 ]
-  chuzenjiko-shobugahama: [ 139.4546, 36.7525 ]
-  chuzenjiko-taishikan: [ 139.4840, 36.7240 ]
-  chuzenjiko-rinnoji: [ 139.4910, 36.7310 ]
+  chuzenjiko-funanohama: [ 139.492759, 36.739129 ]
+  chuzenjiko-shobugahama: [ 139.455117, 36.751298 ]
+  chuzenjiko-taishikan: [ 139.484455, 36.72458 ]
+  chuzenjiko-rinnoji: [ 139.490506, 36.731546 ]
 coords:
-  - - [ 139.493, 36.7398 ]
-    - [ 139.49273, 36.739 ]
-    - [ 139.49173, 36.7384 ]
-    - [ 139.4822, 36.73864 ]
-    - [ 139.46803, 36.74234 ]
-    - [ 139.4616, 36.7484 ]
-    - [ 139.45515, 36.75108 ]
-    - [ 139.4546, 36.7525 ]
-  - - [ 139.4546, 36.7525 ]
-    - [ 139.45515, 36.75108 ]
-    - [ 139.45551, 36.74977 ]
-    - [ 139.46482, 36.73751 ]
-    - [ 139.47722, 36.72647 ]
-    - [ 139.47867, 36.72364 ]
-    - [ 139.48265, 36.72357 ]
-    - [ 139.48396, 36.72401 ]
-  - - [ 139.48396, 36.72401 ]
-    - [ 139.48323, 36.72846 ]
-    - [ 139.48742, 36.73121 ]
-    - [ 139.49018, 36.7316 ]
-    - [ 139.491, 36.731 ]
-  - - [ 139.491, 36.731 ]
-    - [ 139.49018, 36.7316 ]
-    - [ 139.49041, 36.73452 ]
-    - [ 139.49213, 36.73698 ]
-    - [ 139.49273, 36.739 ]
-    - [ 139.493, 36.7398 ]
+  - - [ 139.492759, 36.739129 ]
+    - [ 139.46442, 36.74251 ]
+    - [ 139.45729, 36.74829 ]
+    - [ 139.45528, 36.75052 ]
+    - [ 139.45519, 36.75077 ]
+    - [ 139.45511, 36.75087 ]
+    - [ 139.45506, 36.75118 ]
+    - [ 139.45506, 36.75128 ]
+    - [ 139.455117, 36.751298 ]
+  - - [ 139.455117, 36.751298 ]
+    - [ 139.45506, 36.75128 ]
+    - [ 139.45515, 36.7508 ]
+    - [ 139.46751, 36.73216 ]
+    - [ 139.47515, 36.72666 ]
+    - [ 139.48034, 36.72507 ]
+    - [ 139.48446, 36.72463 ]
+    - [ 139.484455, 36.72458 ]
+  - - [ 139.484455, 36.72458 ]
+    - [ 139.48446, 36.72463 ]
+    - [ 139.4848, 36.72814 ]
+    - [ 139.48549, 36.72865 ]
+    - [ 139.49047, 36.73151 ]
+    - [ 139.490506, 36.731546 ]
+  - - [ 139.490506, 36.731546 ]
+    - [ 139.49047, 36.73151 ]
+    - [ 139.49038, 36.73147 ]
+    - [ 139.49025, 36.73158 ]
+    - [ 139.49274, 36.73914 ]
+    - [ 139.492759, 36.739129 ]
 stops:
   [
     chuzenjiko-funanohama,
@@ -86,7 +156,7 @@ timetables:
       - name: 7便
         stops: [ "15:30", "15:50", "16:10", "16:20", "16:25" ]
   dia1:
-    name: 晩秋ダイヤ（11月5日〜11月30日）
+    name: 9:00・15:30便運休ダイヤ（11月5日〜30日、営業再開〜4月19日）
     voyages:
       - name: 1便
         stops: [ "10:00", "10:20", "10:40", "10:50", "10:55" ]
@@ -98,7 +168,21 @@ timetables:
         stops: [ "13:30", "13:50", "14:10", "14:20", "14:25" ]
       - name: 5便
         stops: [ "14:30", "14:50", "15:10", "15:20", "15:25" ]
+  closed:
+    name: 運休（冬季休業）
+    voyages: []
 schedule:
-  "2026-11-05..2026-11-30": dia1
+  "2026-12-01..2027-04-15": closed
+  "2027-04-16..2027-04-19": dia1
+  nthMonth(12): closed
+  nthMonth(1): closed
+  nthMonth(2): closed
+  nthMonth(3): closed
+  nthMonth(11):
+    nthDay(1): dia0
+    nthDay(2): dia0
+    nthDay(3): dia0
+    nthDay(4): dia0
+    "*": dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger, seasonal ]

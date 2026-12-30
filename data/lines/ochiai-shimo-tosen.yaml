@@ -4,6 +4,7 @@ color: "#d99c26"
 source:
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011256.html
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011278.html
+  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000011/11278/20260819unkoujikokuhyou.pdf
 fare:
   - 無料（歩行者・自転車）
 notes:
@@ -22,8 +23,7 @@ ports:
   tsumori-gawa: [ 135.47973, 34.643286 ]
 coords:
   - - [ 135.478482, 34.643536 ]
-    - [ 135.4785, 34.64353 ]
-    - [ 135.4797, 34.64329 ]
+    - [ 135.47973, 34.64329 ]
     - [ 135.47973, 34.643286 ]
 stops: [ hirao-gawa, tsumori-gawa ]
 timetables:
@@ -362,9 +362,14 @@ timetables:
     name: 1月1日休航
     voyages: []
 schedule:
-  "2026-01-01": closed
+  nthMonth(1):
+    nthDay(1): closed
+    isHoliday: dia2
+    isSunday: dia2
+    isSaturday: dia1
+    "*": dia0
   isHoliday: dia2
   isSunday: dia2
   isSaturday: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

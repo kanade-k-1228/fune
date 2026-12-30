@@ -2,78 +2,547 @@ name: 神新汽船
 route: 下田〜伊豆諸島
 color: "#264bd9"
 source:
-  - https://shinshin-kisen.jp/service/index.html
+  - https://www.shinshin-kisen.jp/
+  - https://www.shinshin-kisen.jp/service/
+  - https://www.shinshin-kisen.jp/app/wp-content/uploads/2026/12/car_trans_2611.pdf
+  - https://www.shinshin-kisen.jp/archives/150
 fare:
-  - 大人2等 下田〜各島（利島・新島・式根島・神津島）5,100〜5,530円（2026年8月〜10月、燃料油価格変動調整金込み）
+  - こども（小学生）は大人運賃の半額
+  - 運賃には消費税・燃料油価格変動調整金を含み、月ごとに変動
+  - 自動車航送・オートバイ・自転車は完全予約制（下田営業所、乗船日 2 か月前の同日から受付）
+  - adult::ワンデークルージング（下田発着 4 島周遊・各島で下船不可） 7,690円（2026年12月）
+  - child::ワンデークルージング 3,850円（2026年12月）
+  - adult::ワンデークルージング（下田発着 4 島周遊・各島で下船不可） 7,930円（2027年1月）
+  - child::ワンデークルージング 3,970円（2027年1月）
+  - adult::ワンデークルージング（下田発着 4 島周遊・各島で下船不可） 7,800円（2027年2月）
+  - child::ワンデークルージング 3,910円（2027年2月）
+  - 団体（15名以上）10%・シルバー（65歳以上、繁忙期除く）10%・学生 20%・障害者 50% の割引あり
+fareTables:
+  - name: adult::oneway::2等
+    note: "2026年12月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 5490 ]
+      - [ shimoda, nijima, 5490 ]
+      - [ shimoda, izu-shikinejima, 5490 ]
+      - [ shimoda, kozushima, 5490 ]
+      - [ izu-toshima, nijima, 820 ]
+      - [ izu-toshima, izu-shikinejima, 1160 ]
+      - [ izu-toshima, kozushima, 1770 ]
+      - [ nijima, izu-shikinejima, 390 ]
+      - [ nijima, kozushima, 1190 ]
+      - [ izu-shikinejima, kozushima, 850 ]
+  - name: adult::oneway::2等
+    note: "2027年1月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 5660 ]
+      - [ shimoda, nijima, 5660 ]
+      - [ shimoda, izu-shikinejima, 5660 ]
+      - [ shimoda, kozushima, 5660 ]
+      - [ izu-toshima, nijima, 850 ]
+      - [ izu-toshima, izu-shikinejima, 1210 ]
+      - [ izu-toshima, kozushima, 1840 ]
+      - [ nijima, izu-shikinejima, 400 ]
+      - [ nijima, kozushima, 1240 ]
+      - [ izu-shikinejima, kozushima, 880 ]
+  - name: adult::oneway::2等
+    note: "2027年2月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 5570 ]
+      - [ shimoda, nijima, 5570 ]
+      - [ shimoda, izu-shikinejima, 5570 ]
+      - [ shimoda, kozushima, 5570 ]
+      - [ izu-toshima, nijima, 840 ]
+      - [ izu-toshima, izu-shikinejima, 1190 ]
+      - [ izu-toshima, kozushima, 1800 ]
+      - [ nijima, izu-shikinejima, 400 ]
+      - [ nijima, kozushima, 1220 ]
+      - [ izu-shikinejima, kozushima, 860 ]
+  - name: adult::oneway::特2等
+    note: "2026年12月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 8240 ]
+      - [ shimoda, nijima, 8240 ]
+      - [ shimoda, izu-shikinejima, 8240 ]
+      - [ shimoda, kozushima, 8240 ]
+      - [ izu-toshima, nijima, 1220 ]
+      - [ izu-toshima, izu-shikinejima, 1750 ]
+      - [ izu-toshima, kozushima, 2650 ]
+      - [ nijima, izu-shikinejima, 570 ]
+      - [ nijima, kozushima, 1790 ]
+      - [ izu-shikinejima, kozushima, 1260 ]
+  - name: adult::oneway::特2等
+    note: "2027年1月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 8500 ]
+      - [ shimoda, nijima, 8500 ]
+      - [ shimoda, izu-shikinejima, 8500 ]
+      - [ shimoda, kozushima, 8500 ]
+      - [ izu-toshima, nijima, 1270 ]
+      - [ izu-toshima, izu-shikinejima, 1820 ]
+      - [ izu-toshima, kozushima, 2770 ]
+      - [ nijima, izu-shikinejima, 600 ]
+      - [ nijima, kozushima, 1870 ]
+      - [ izu-shikinejima, kozushima, 1320 ]
+  - name: adult::oneway::特2等
+    note: "2027年2月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 8370 ]
+      - [ shimoda, nijima, 8370 ]
+      - [ shimoda, izu-shikinejima, 8370 ]
+      - [ shimoda, kozushima, 8370 ]
+      - [ izu-toshima, nijima, 1250 ]
+      - [ izu-toshima, izu-shikinejima, 1790 ]
+      - [ izu-toshima, kozushima, 2710 ]
+      - [ nijima, izu-shikinejima, 590 ]
+      - [ nijima, kozushima, 1830 ]
+      - [ izu-shikinejima, kozushima, 1290 ]
+  - name: adult::oneway::1等
+    note: "2026年12月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 11010 ]
+      - [ shimoda, nijima, 11010 ]
+      - [ shimoda, izu-shikinejima, 11010 ]
+      - [ shimoda, kozushima, 11010 ]
+      - [ izu-toshima, nijima, 1640 ]
+      - [ izu-toshima, izu-shikinejima, 2320 ]
+      - [ izu-toshima, kozushima, 3530 ]
+      - [ nijima, izu-shikinejima, 770 ]
+      - [ nijima, kozushima, 2380 ]
+      - [ izu-shikinejima, kozushima, 1690 ]
+  - name: adult::oneway::1等
+    note: "2027年1月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 11360 ]
+      - [ shimoda, nijima, 11360 ]
+      - [ shimoda, izu-shikinejima, 11360 ]
+      - [ shimoda, kozushima, 11360 ]
+      - [ izu-toshima, nijima, 1700 ]
+      - [ izu-toshima, izu-shikinejima, 2420 ]
+      - [ izu-toshima, kozushima, 3680 ]
+      - [ nijima, izu-shikinejima, 810 ]
+      - [ nijima, kozushima, 2480 ]
+      - [ izu-shikinejima, kozushima, 1760 ]
+  - name: adult::oneway::1等
+    note: "2027年2月乗船分"
+    fares:
+      - [ shimoda, izu-toshima, 11180 ]
+      - [ shimoda, nijima, 11180 ]
+      - [ shimoda, izu-shikinejima, 11180 ]
+      - [ shimoda, kozushima, 11180 ]
+      - [ izu-toshima, nijima, 1670 ]
+      - [ izu-toshima, izu-shikinejima, 2370 ]
+      - [ izu-toshima, kozushima, 3600 ]
+      - [ nijima, izu-shikinejima, 790 ]
+      - [ nijima, kozushima, 2430 ]
+      - [ izu-shikinejima, kozushima, 1730 ]
+  - name: car::oneway::3m未満
+    note: "2026年12月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 14860 ]
+      - [ shimoda, nijima, 14860 ]
+      - [ shimoda, izu-shikinejima, 14860 ]
+      - [ shimoda, kozushima, 14860 ]
+      - [ izu-toshima, nijima, 3570 ]
+      - [ izu-toshima, izu-shikinejima, 5370 ]
+      - [ izu-toshima, kozushima, 9170 ]
+      - [ nijima, izu-shikinejima, 3210 ]
+      - [ nijima, kozushima, 5590 ]
+      - [ izu-shikinejima, kozushima, 3810 ]
+  - name: car::oneway::3m未満
+    note: "2027年1月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 15330 ]
+      - [ shimoda, nijima, 15330 ]
+      - [ shimoda, izu-shikinejima, 15330 ]
+      - [ shimoda, kozushima, 15330 ]
+      - [ izu-toshima, nijima, 3680 ]
+      - [ izu-toshima, izu-shikinejima, 5540 ]
+      - [ izu-toshima, kozushima, 9460 ]
+      - [ nijima, izu-shikinejima, 3310 ]
+      - [ nijima, kozushima, 5760 ]
+      - [ izu-shikinejima, kozushima, 3930 ]
+  - name: car::oneway::3m未満
+    note: "2027年2月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 15090 ]
+      - [ shimoda, nijima, 15090 ]
+      - [ shimoda, izu-shikinejima, 15090 ]
+      - [ shimoda, kozushima, 15090 ]
+      - [ izu-toshima, nijima, 3620 ]
+      - [ izu-toshima, izu-shikinejima, 5460 ]
+      - [ izu-toshima, kozushima, 9310 ]
+      - [ nijima, izu-shikinejima, 3260 ]
+      - [ nijima, kozushima, 5680 ]
+      - [ izu-shikinejima, kozushima, 3870 ]
+  - name: car::oneway::3m以上4m未満
+    note: "2026年12月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 19810 ]
+      - [ shimoda, nijima, 19810 ]
+      - [ shimoda, izu-shikinejima, 19810 ]
+      - [ shimoda, kozushima, 19810 ]
+      - [ izu-toshima, nijima, 4750 ]
+      - [ izu-toshima, izu-shikinejima, 7150 ]
+      - [ izu-toshima, kozushima, 12220 ]
+      - [ nijima, izu-shikinejima, 4390 ]
+      - [ nijima, kozushima, 7440 ]
+      - [ izu-shikinejima, kozushima, 5070 ]
+  - name: car::oneway::3m以上4m未満
+    note: "2027年1月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 20440 ]
+      - [ shimoda, nijima, 20440 ]
+      - [ shimoda, izu-shikinejima, 20440 ]
+      - [ shimoda, kozushima, 20440 ]
+      - [ izu-toshima, nijima, 4900 ]
+      - [ izu-toshima, izu-shikinejima, 7380 ]
+      - [ izu-toshima, kozushima, 12600 ]
+      - [ nijima, izu-shikinejima, 4530 ]
+      - [ nijima, kozushima, 7680 ]
+      - [ izu-shikinejima, kozushima, 5230 ]
+  - name: car::oneway::3m以上4m未満
+    note: "2027年2月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 20120 ]
+      - [ shimoda, nijima, 20120 ]
+      - [ shimoda, izu-shikinejima, 20120 ]
+      - [ shimoda, kozushima, 20120 ]
+      - [ izu-toshima, nijima, 4820 ]
+      - [ izu-toshima, izu-shikinejima, 7260 ]
+      - [ izu-toshima, kozushima, 12410 ]
+      - [ nijima, izu-shikinejima, 4460 ]
+      - [ nijima, kozushima, 7560 ]
+      - [ izu-shikinejima, kozushima, 5150 ]
+  - name: car::oneway::4m以上5m未満
+    note: "2026年12月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 24770 ]
+      - [ shimoda, nijima, 24770 ]
+      - [ shimoda, izu-shikinejima, 24770 ]
+      - [ shimoda, kozushima, 24770 ]
+      - [ izu-toshima, nijima, 5940 ]
+      - [ izu-toshima, izu-shikinejima, 8930 ]
+      - [ izu-toshima, kozushima, 15270 ]
+      - [ nijima, izu-shikinejima, 5580 ]
+      - [ nijima, kozushima, 9300 ]
+      - [ izu-shikinejima, kozushima, 6310 ]
+  - name: car::oneway::4m以上5m未満
+    note: "2027年1月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 25550 ]
+      - [ shimoda, nijima, 25550 ]
+      - [ shimoda, izu-shikinejima, 25550 ]
+      - [ shimoda, kozushima, 25550 ]
+      - [ izu-toshima, nijima, 6130 ]
+      - [ izu-toshima, izu-shikinejima, 9210 ]
+      - [ izu-toshima, kozushima, 15750 ]
+      - [ nijima, izu-shikinejima, 5750 ]
+      - [ nijima, kozushima, 9590 ]
+      - [ izu-shikinejima, kozushima, 6510 ]
+  - name: car::oneway::4m以上5m未満
+    note: "2027年2月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 25160 ]
+      - [ shimoda, nijima, 25160 ]
+      - [ shimoda, izu-shikinejima, 25160 ]
+      - [ shimoda, kozushima, 25160 ]
+      - [ izu-toshima, nijima, 6040 ]
+      - [ izu-toshima, izu-shikinejima, 9070 ]
+      - [ izu-toshima, kozushima, 15510 ]
+      - [ nijima, izu-shikinejima, 5660 ]
+      - [ nijima, kozushima, 9440 ]
+      - [ izu-shikinejima, kozushima, 6410 ]
+  - name: car::oneway::5m以上6m未満
+    note: "2026年12月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 29720 ]
+      - [ shimoda, nijima, 29720 ]
+      - [ shimoda, izu-shikinejima, 29720 ]
+      - [ shimoda, kozushima, 29720 ]
+      - [ izu-toshima, nijima, 7120 ]
+      - [ izu-toshima, izu-shikinejima, 10720 ]
+      - [ izu-toshima, kozushima, 18330 ]
+      - [ nijima, izu-shikinejima, 6760 ]
+      - [ nijima, kozushima, 11150 ]
+      - [ izu-shikinejima, kozushima, 7570 ]
+  - name: car::oneway::5m以上6m未満
+    note: "2027年1月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 30650 ]
+      - [ shimoda, nijima, 30650 ]
+      - [ shimoda, izu-shikinejima, 30650 ]
+      - [ shimoda, kozushima, 30650 ]
+      - [ izu-toshima, nijima, 7350 ]
+      - [ izu-toshima, izu-shikinejima, 11060 ]
+      - [ izu-toshima, kozushima, 18900 ]
+      - [ nijima, izu-shikinejima, 6970 ]
+      - [ nijima, kozushima, 11500 ]
+      - [ izu-shikinejima, kozushima, 7810 ]
+  - name: car::oneway::5m以上6m未満
+    note: "2027年2月乗船分。運転者1人の2等運賃込み"
+    fares:
+      - [ shimoda, izu-toshima, 30190 ]
+      - [ shimoda, nijima, 30190 ]
+      - [ shimoda, izu-shikinejima, 30190 ]
+      - [ shimoda, kozushima, 30190 ]
+      - [ izu-toshima, nijima, 7240 ]
+      - [ izu-toshima, izu-shikinejima, 10890 ]
+      - [ izu-toshima, kozushima, 18610 ]
+      - [ nijima, izu-shikinejima, 6860 ]
+      - [ nijima, kozushima, 11330 ]
+      - [ izu-shikinejima, kozushima, 7690 ]
+  - name: bicycle::oneway
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 1800 ]
+      - [ shimoda, nijima, 1800 ]
+      - [ shimoda, izu-shikinejima, 1800 ]
+      - [ shimoda, kozushima, 1800 ]
+      - [ izu-toshima, nijima, 1800 ]
+      - [ izu-toshima, izu-shikinejima, 1800 ]
+      - [ izu-toshima, kozushima, 1800 ]
+      - [ nijima, izu-shikinejima, 1800 ]
+      - [ nijima, kozushima, 1800 ]
+      - [ izu-shikinejima, kozushima, 1800 ]
+  - name: moto::oneway::原付
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 2720 ]
+      - [ shimoda, nijima, 2720 ]
+      - [ shimoda, izu-shikinejima, 2720 ]
+      - [ shimoda, kozushima, 2720 ]
+      - [ izu-toshima, nijima, 2090 ]
+      - [ izu-toshima, izu-shikinejima, 2250 ]
+      - [ izu-toshima, kozushima, 2250 ]
+      - [ nijima, izu-shikinejima, 2090 ]
+      - [ nijima, kozushima, 2250 ]
+      - [ izu-shikinejima, kozushima, 2090 ]
+  - name: moto::oneway::50cc超125cc以下
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 5500 ]
+      - [ shimoda, nijima, 5500 ]
+      - [ shimoda, izu-shikinejima, 5500 ]
+      - [ shimoda, kozushima, 5500 ]
+      - [ izu-toshima, nijima, 4250 ]
+      - [ izu-toshima, izu-shikinejima, 4530 ]
+      - [ izu-toshima, kozushima, 4530 ]
+      - [ nijima, izu-shikinejima, 4250 ]
+      - [ nijima, kozushima, 4530 ]
+      - [ izu-shikinejima, kozushima, 4250 ]
+  - name: moto::oneway::125cc超250cc以下
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 8250 ]
+      - [ shimoda, nijima, 8250 ]
+      - [ shimoda, izu-shikinejima, 8250 ]
+      - [ shimoda, kozushima, 8250 ]
+      - [ izu-toshima, nijima, 6370 ]
+      - [ izu-toshima, izu-shikinejima, 6800 ]
+      - [ izu-toshima, kozushima, 6800 ]
+      - [ nijima, izu-shikinejima, 6370 ]
+      - [ nijima, kozushima, 6800 ]
+      - [ izu-shikinejima, kozushima, 6370 ]
+  - name: moto::oneway::250cc超750cc以下
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 11000 ]
+      - [ shimoda, nijima, 11000 ]
+      - [ shimoda, izu-shikinejima, 11000 ]
+      - [ shimoda, kozushima, 11000 ]
+      - [ izu-toshima, nijima, 8470 ]
+      - [ izu-toshima, izu-shikinejima, 9050 ]
+      - [ izu-toshima, kozushima, 9050 ]
+      - [ nijima, izu-shikinejima, 8470 ]
+      - [ nijima, kozushima, 9050 ]
+      - [ izu-shikinejima, kozushima, 8470 ]
+  - name: moto::oneway::751cc以上
+    note: "運転者の旅客運賃は別"
+    fares:
+      - [ shimoda, izu-toshima, 13730 ]
+      - [ shimoda, nijima, 13730 ]
+      - [ shimoda, izu-shikinejima, 13730 ]
+      - [ shimoda, kozushima, 13730 ]
+      - [ izu-toshima, nijima, 10570 ]
+      - [ izu-toshima, izu-shikinejima, 11280 ]
+      - [ izu-toshima, kozushima, 11280 ]
+      - [ nijima, izu-shikinejima, 10570 ]
+      - [ nijima, kozushima, 11280 ]
+      - [ izu-shikinejima, kozushima, 10570 ]
 notes:
   - 下田営業所 0558-22-2626
+  - 水曜日は運休（2026年12月30日は臨時便を火・金・日ダイヤで運航）
+  - 潮位等により一部の島で自動車航送ができない日あり（自動車輸送可能日程を参照）
 ships:
   - フェリーあぜりあ
 ports:
   shimoda: [ 138.949336, 34.670163 ]
-  toshima: [ 139.280347, 34.534168 ]
-  nijima: [ 139.246439, 34.369167 ]
-  izu-shikinejima: [ 139.219166, 34.319497 ]
+  izu-toshima: [ 139.280347, 34.534168 ]
+  nijima/ogata: [ 139.242294, 34.370078 ]
+  izu-shikinejima/ogata: [ 139.216077, 34.335127 ]
   kozushima: [ 139.128524, 34.209463 ]
 coords:
   - - [ 138.949336, 34.670163 ]
-    - [ 138.94937, 34.67026 ]
-    - [ 138.95046, 34.67077 ]
-    - [ 138.95369, 34.67084 ]
-    - [ 138.95541, 34.67014 ]
-    - [ 138.95537, 34.66807 ]
-    - [ 138.95042, 34.65716 ]
-    - [ 138.95179, 34.65344 ]
-    - [ 138.96562, 34.64221 ]
-    - [ 139.27663, 34.54123 ]
-    - [ 139.28014, 34.53672 ]
-    - [ 139.28011, 34.53445 ]
-    - [ 139.280347, 34.534168 ]
-    - [ 139.28011, 34.53445 ]
-    - [ 139.27963, 34.53592 ]
-    - [ 139.27687, 34.53885 ]
-    - [ 139.26815, 34.53712 ]
-    - [ 139.26264, 34.52966 ]
-    - [ 139.2479, 34.45629 ]
-    - [ 139.24315, 34.38801 ]
-    - [ 139.24315, 34.37027 ]
-    - [ 139.242085, 34.370134 ]
-    - [ 139.21499, 34.33378 ]
-    - [ 139.21662, 34.33403 ]
-    - [ 139.21907, 34.3361 ]
-    - [ 139.23815, 34.3726 ]
-    - [ 139.24017, 34.37264 ]
-    - [ 139.2453, 34.36928 ]
-    - [ 139.24634, 34.37036 ]
-    - [ 139.24686, 34.37003 ]
-    - [ 139.215827, 34.335238 ]
-    - [ 139.21623, 34.33504 ]
-    - [ 139.22296, 34.33439 ]
-    - [ 139.22944, 34.33134 ]
-    - [ 139.23188, 34.32168 ]
-    - [ 139.19163, 34.23031 ]
-    - [ 139.18515, 34.21334 ]
-    - [ 139.18159, 34.20307 ]
-    - [ 139.17136, 34.20056 ]
-    - [ 139.15822, 34.20154 ]
-    - [ 139.1565, 34.20129 ]
+    - [ 138.94933, 34.67028 ]
+    - [ 138.95001, 34.67056 ]
+    - [ 138.95448, 34.67056 ]
+    - [ 138.95551, 34.66985 ]
+    - [ 138.95551, 34.66872 ]
+    - [ 138.95328, 34.66406 ]
+    - [ 138.95139, 34.65912 ]
+    - [ 138.95104, 34.65644 ]
+    - [ 138.95122, 34.65616 ]
+    - [ 138.95122, 34.65517 ]
+    - [ 138.95293, 34.64825 ]
+    - [ 138.95499, 34.64133 ]
+    - [ 138.96358, 34.61859 ]
+    - [ 138.96976, 34.60276 ]
+    - [ 138.97044, 34.60079 ]
+    - [ 138.97044, 34.6005 ]
+    - [ 139.11807, 34.21741 ]
+    - [ 139.11996, 34.21471 ]
+    - [ 139.12133, 34.21343 ]
+    - [ 139.12339, 34.2123 ]
+    - [ 139.12459, 34.21187 ]
+    - [ 139.1258, 34.21131 ]
+    - [ 139.1282, 34.2106 ]
+    - [ 139.12854, 34.2096 ]
     - [ 139.128524, 34.209463 ]
-stops: [ shimoda, kozushima, izu-shikinejima, nijima, toshima ]
+  - - [ 139.128524, 34.209463 ]
+    - [ 139.12854, 34.2096 ]
+    - [ 139.1282, 34.2106 ]
+    - [ 139.12683, 34.21102 ]
+    - [ 139.1258, 34.21131 ]
+    - [ 139.12425, 34.21202 ]
+    - [ 139.12133, 34.21343 ]
+    - [ 139.11944, 34.21528 ]
+    - [ 139.11807, 34.21741 ]
+    - [ 139.11756, 34.21869 ]
+    - [ 139.11738, 34.22195 ]
+    - [ 139.11773, 34.2238 ]
+    - [ 139.11773, 34.22465 ]
+    - [ 139.1191, 34.23018 ]
+    - [ 139.12082, 34.23444 ]
+    - [ 139.12425, 34.2421 ]
+    - [ 139.12957, 34.25175 ]
+    - [ 139.13095, 34.25346 ]
+    - [ 139.1385, 34.26637 ]
+    - [ 139.14124, 34.27062 ]
+    - [ 139.14433, 34.27601 ]
+    - [ 139.14519, 34.27701 ]
+    - [ 139.15566, 34.29403 ]
+    - [ 139.16099, 34.30254 ]
+    - [ 139.16631, 34.31161 ]
+    - [ 139.17781, 34.32976 ]
+    - [ 139.17815, 34.33018 ]
+    - [ 139.1797, 34.33231 ]
+    - [ 139.18296, 34.33628 ]
+    - [ 139.1833, 34.33656 ]
+    - [ 139.18485, 34.33826 ]
+    - [ 139.18828, 34.3411 ]
+    - [ 139.19, 34.34223 ]
+    - [ 139.19051, 34.34237 ]
+    - [ 139.19206, 34.34308 ]
+    - [ 139.19309, 34.34337 ]
+    - [ 139.19686, 34.34422 ]
+    - [ 139.19824, 34.34436 ]
+    - [ 139.20081, 34.34436 ]
+    - [ 139.20356, 34.34422 ]
+    - [ 139.20768, 34.34308 ]
+    - [ 139.20854, 34.34266 ]
+    - [ 139.20991, 34.34209 ]
+    - [ 139.21248, 34.34053 ]
+    - [ 139.2154, 34.33741 ]
+    - [ 139.2166, 34.33585 ]
+    - [ 139.21626, 34.33529 ]
+    - [ 139.21609, 34.33514 ]
+    - [ 139.216077, 34.335127 ]
+  - - [ 139.216077, 34.335127 ]
+    - [ 139.21708, 34.33518 ]
+    - [ 139.21733, 34.33546 ]
+    - [ 139.23622, 34.36778 ]
+    - [ 139.23742, 34.36948 ]
+    - [ 139.23793, 34.37004 ]
+    - [ 139.23853, 34.37054 ]
+    - [ 139.23931, 34.37089 ]
+    - [ 139.23999, 34.37111 ]
+    - [ 139.24068, 34.37125 ]
+    - [ 139.24145, 34.37125 ]
+    - [ 139.2424, 34.37103 ]
+    - [ 139.2424, 34.37018 ]
+    - [ 139.24231, 34.37011 ]
+    - [ 139.242294, 34.370078 ]
+  - - [ 139.242294, 34.370078 ]
+    - [ 139.24235, 34.37015 ]
+    - [ 139.24304, 34.37072 ]
+    - [ 139.2439, 34.37057 ]
+    - [ 139.24373, 34.38517 ]
+    - [ 139.2439, 34.40117 ]
+    - [ 139.24476, 34.41689 ]
+    - [ 139.24716, 34.44918 ]
+    - [ 139.2487, 34.45993 ]
+    - [ 139.25162, 34.47578 ]
+    - [ 139.25317, 34.48258 ]
+    - [ 139.25523, 34.4939 ]
+    - [ 139.26158, 34.52105 ]
+    - [ 139.26295, 34.52558 ]
+    - [ 139.26415, 34.52784 ]
+    - [ 139.2657, 34.53039 ]
+    - [ 139.26776, 34.53237 ]
+    - [ 139.26982, 34.53407 ]
+    - [ 139.27308, 34.53562 ]
+    - [ 139.27583, 34.53633 ]
+    - [ 139.27857, 34.53647 ]
+    - [ 139.28029, 34.53421 ]
+    - [ 139.280347, 34.534168 ]
+  - - [ 138.949336, 34.670163 ]
+    - [ 138.94933, 34.67028 ]
+    - [ 138.95001, 34.67056 ]
+    - [ 138.95448, 34.67056 ]
+    - [ 138.95551, 34.66971 ]
+    - [ 138.95551, 34.66872 ]
+    - [ 138.95482, 34.66731 ]
+    - [ 138.9531, 34.6635 ]
+    - [ 138.95156, 34.65969 ]
+    - [ 138.95104, 34.65715 ]
+    - [ 138.95122, 34.65587 ]
+    - [ 138.95207, 34.65164 ]
+    - [ 138.95431, 34.64825 ]
+    - [ 138.95465, 34.64768 ]
+    - [ 138.9574, 34.64444 ]
+    - [ 138.95894, 34.64274 ]
+    - [ 138.96152, 34.64076 ]
+    - [ 138.96615, 34.63752 ]
+    - [ 138.97079, 34.63497 ]
+    - [ 138.98108, 34.63059 ]
+    - [ 138.99859, 34.62494 ]
+    - [ 139.27205, 34.54015 ]
+    - [ 139.2796, 34.5376 ]
+    - [ 139.28098, 34.53647 ]
+    - [ 139.28012, 34.53506 ]
+    - [ 139.28029, 34.53421 ]
+    - [ 139.280347, 34.534168 ]
+stops: [ shimoda, kozushima, izu-shikinejima/ogata, nijima/ogata, izu-toshima ]
 timetables:
   kozushima-first:
     name: 神津島先航（月・木・土）
     voyages:
-      - name: 下田→神津島→下田
-        stops: [ 16:30, 12:10, 13:10, 13:50, 14:45 ]
+      - name: 下田→神津島→式根島→新島→利島
+        stops: [ 09:30, [ 11:50, 12:10 ], [ 13:00, 13:10 ], [ 13:30, 13:50 ], 14:40 ]
+      - name: 利島→下田
+        stops: [ 16:30, null, null, null, 14:45 ]
   toshima-first:
     name: 利島先航（火・金・日）
     voyages:
-      - name: 下田→利島→下田
-        stops: [ 16:30, 14:10, 13:00, 12:25, 11:10 ]
+      - name: 下田→利島
+        stops: [ 09:30, null, null, null, 11:05 ]
+      - name: 利島→新島→式根島→神津島→下田
+        stops: [ 16:30, [ 13:50, 14:10 ], [ 12:45, 13:00 ], [ 12:10, 12:25 ], 11:10 ]
   closed:
     name: 水曜運休
     voyages: []
 schedule:
+  "2026-12-30": toshima-first
   isMonday: kozushima-first
   isThursday: kozushima-first
   isSaturday: kozushima-first
@@ -82,4 +551,4 @@ schedule:
   isSunday: toshima-first
   isWednesday: closed
   "*": closed
-flags: [ regional ]
+flags: [ ferry, regional ]

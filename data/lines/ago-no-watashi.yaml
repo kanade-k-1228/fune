@@ -3,7 +3,6 @@ route: 安居〜仏坂
 color: "#d92626"
 source:
   - https://www.town.shirahama.wakayama.jp/kanko/taiken/1452760025050.html
-  - https://ja.wikipedia.org/wiki/%E5%AE%89%E5%B1%85%E3%81%AE%E6%B8%A1%E3%81%97
 fare:
   - 大人1,000円（令和7年1月改定）
 notes:
@@ -14,17 +13,13 @@ notes:
   - "運航時間帯: 午前 9:00〜10:00 / 午後 13:30〜14:30"
   - 悪天候・増水時は運休
 ports:
-  ago:
-    - 135.484544
-    - 33.605094
-  hotokezaka:
-    - 135.484844
-    - 33.605094
+  ago: [ 135.484681, 33.604214 ]
+  hotokezaka: [ 135.484943, 33.603825 ]
 coords:
-  - - - 135.4847
-      - 33.60423
-    - - 135.48499
-      - 33.60389
+  - - [ 135.484681, 33.604214 ]
+    - [ 135.48484, 33.60402 ]
+    - [ 135.48492, 33.60384 ]
+    - [ 135.484943, 33.603825 ]
 stops:
   - ago
   - hotokezaka
@@ -37,8 +32,7 @@ timetables:
           - 09:00
           - 09:05
         schedule:
-          2025-12-29..2026-01-03: false
-          2026-08-13..2026-08-16: false
+          2026-12-29..2027-01-03: false
           isHoliday: true
           isWeekend: true
           "*": false
@@ -47,10 +41,10 @@ timetables:
           - 13:30
           - 13:35
         schedule:
-          2025-12-29..2026-01-03: false
-          2026-08-13..2026-08-16: false
+          2026-12-29..2027-01-03: false
           isHoliday: true
           isWeekend: true
           "*": false
 flags:
   - regional
+  - passenger

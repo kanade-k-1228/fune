@@ -5,37 +5,42 @@ source:
   - https://www.ohmitetudo.co.jp/marine/time-price/chikubushima/
   - https://www.ohmitetudo.co.jp/marine/
   - https://www.ohmitetudo.co.jp/file.jsp?id=20299
+  - https://www.ohmitetudo.co.jp/file.jsp?id=22081
+  - https://www.ohmitetudo.co.jp/marine/cruise/ship/
 fare:
-  - 乗船料（往復）：おとな（中学生以上）3,700円、こども（小学生）1,850円
-  - 竹生島では入島料が別途必要：おとな600円、こども300円
+  - adult::round::3,700円（彦根港〜竹生島〜彦根港・中学生以上）
+  - child::round::1,850円（彦根港〜竹生島〜彦根港・小学生）
+  - adult::600円（竹生島入島料・別途必要）
+  - child::300円（竹生島入島料・別途必要）
   - 未就学児はおとな1名につき1名無料（2人目からはこども料金）
-  - 西武プリンスクラブカード提示で乗船運賃1割引
+  - adult::round::3,330円（SEIBU PRINCE CLUB 会員証提示で1割引・本人のみ）
+  - child::round::1,670円（SEIBU PRINCE CLUB 会員証提示で1割引・本人のみ）
 notes:
-  - 船舶の安全点検のため2026年8月14日より琵琶湖航路全便（彦根〜竹生島・彦根〜多景島・彦根ミニクルーズ）運航休止中。再開時期未定（当面の間、下記時刻表は休止前の通常運航時のもの）
+  - 船舶の安全点検のため2026年8月14日より琵琶湖航路全便（彦根〜竹生島・彦根〜多景島・彦根ミニクルーズ）運航休止中。2026年12月30日時点でも再開時期未定（下記時刻表は休止前の参考）
+  - 休止の経緯：旅客船「Kirari」「第6わかあゆ」で船舶検査手帳と異なるプロペラの装着や無申請の改修が判明し、琵琶湖航路の旅客船3隻すべての使用を停止（2026年8月19日 近江トラベル発表）
+  - 2026年11月30日に近畿運輸局から輸送の安全確保に関する命令を受け、12月23日に改善報告書を提出（近江トラベル発表）
   - インターネット予約可。空席があれば予約なしでも乗船可能（満席時は乗船不可の場合あり）
   - 彦根駅西口から無料シャトルバス運行（土・日・祝のみ）、所要約8分
   - 問い合わせ：オーミマリン彦根港支店 TEL 0749-22-0619（受付8:30〜12:00・13:00〜17:00）
-  - 2026年7月13日〜9月3日は夏季特別ダイヤ。1便・3便は月〜木曜運休（8月12日・13日を除く）
 ships:
-  - 直政
-  - きらら
+  - Kirari
+  - 直政（第5わかあゆ）
+  - 第6わかあゆ
 ports:
   hikone: [ 136.247236, 35.285535 ]
   chikubushima: [ 136.143451, 35.420056 ]
 coords:
   - - [ 136.247236, 35.285535 ]
-    - [ 136.14367, 35.41981 ]
-    - [ 136.14506, 35.41635 ]
-    - [ 136.20498, 35.31286 ]
-    - [ 136.23916, 35.28331 ]
-    - [ 136.24296, 35.28341 ]
-    - [ 136.2461, 35.28545 ]
-    - [ 136.24711, 35.28547 ]
+    - [ 136.24721, 35.28549 ]
+    - [ 136.24652, 35.28549 ]
+    - [ 136.23244, 35.29768 ]
+    - [ 136.14387, 35.41962 ]
+    - [ 136.14352, 35.42004 ]
     - [ 136.143451, 35.420056 ]
 stops: [ hikone, chikubushima ]
 timetables:
   dia0:
-    name: 通常ダイヤ
+    name: 休止前の参考：通常ダイヤ（3/1〜3/27・4/16〜11/30）
     voyages:
       - name: 1便 彦根発
         stops: [ "09:00", "09:40" ]
@@ -54,7 +59,7 @@ timetables:
       - name: 4便 竹生島発
         stops: [ "16:30", "15:50" ]
   dia1:
-    name: 冬季ダイヤ
+    name: 休止前の参考：冬季ダイヤ（12月〜2月）
     voyages:
       - name: 1便 彦根発
         stops: [ "10:00", "10:40" ]
@@ -65,7 +70,7 @@ timetables:
       - name: 2便 竹生島発
         stops: [ "15:40", "15:00" ]
   dia2:
-    name: お正月ダイヤ
+    name: 休止前の参考：お正月ダイヤ（1/1〜1/12）
     voyages:
       - name: 1便 彦根発
         stops: [ "09:00", "09:40" ]
@@ -84,7 +89,7 @@ timetables:
       - name: 4便 竹生島発
         stops: [ "16:30", "15:50" ]
   dia3:
-    name: 特別ダイヤ（海津大崎桜花見船期間）
+    name: 休止前の参考：特別ダイヤ（海津大崎桜花見船期間）
     voyages:
       - name: 1便 彦根発
         stops: [ "09:00", "09:40" ]
@@ -94,100 +99,9 @@ timetables:
         stops: [ "12:00", "12:40" ]
       - name: 2便 竹生島発
         stops: [ "14:40", "14:00" ]
-  dia4:
-    name: 夏季特別ダイヤ
-    voyages:
-      - name: 1便 彦根発
-        stops: [ "09:00", "09:40" ]
-        schedule:
-          "2026-08-12..2026-08-13": true
-          isMonday: false
-          isTuesday: false
-          isWednesday: false
-          isThursday: false
-          "*": true
-      - name: 1便 竹生島発
-        stops: [ "11:40", "11:00" ]
-        schedule:
-          "2026-08-12..2026-08-13": true
-          isMonday: false
-          isTuesday: false
-          isWednesday: false
-          isThursday: false
-          "*": true
-      - name: 2便 彦根発
-        stops: [ "10:00", "10:40" ]
-      - name: 2便 竹生島発
-        stops: [ "12:40", "12:00" ]
-      - name: 3便 彦根発
-        stops: [ "12:00", "12:40" ]
-        schedule:
-          "2026-08-12..2026-08-13": true
-          isMonday: false
-          isTuesday: false
-          isWednesday: false
-          isThursday: false
-          "*": true
-      - name: 3便 竹生島発
-        stops: [ "14:40", "14:00" ]
-        schedule:
-          "2026-08-12..2026-08-13": true
-          isMonday: false
-          isTuesday: false
-          isWednesday: false
-          isThursday: false
-          "*": true
-      - name: 4便 彦根発
-        stops: [ "14:00", "14:40" ]
-      - name: 4便 竹生島発
-        stops: [ "16:30", "15:50" ]
+  closed:
+    name: 全便運休中（運航なし）
+    voyages: []
 schedule:
-  "2026-07-13..2026-09-03": dia4
-  nthMonth(1):
-    nthDay(1): dia2
-    nthDay(2): dia2
-    nthDay(3): dia2
-    nthDay(4): dia2
-    nthDay(5): dia2
-    nthDay(6): dia2
-    nthDay(7): dia2
-    nthDay(8): dia2
-    nthDay(9): dia2
-    nthDay(10): dia2
-    nthDay(11): dia2
-    nthDay(12): dia2
-    "*": dia1
-  nthMonth(2): dia1
-  nthMonth(3):
-    nthDay(28): dia3
-    nthDay(29): dia3
-    nthDay(30): dia3
-    nthDay(31): dia3
-    "*": dia0
-  nthMonth(4):
-    nthDay(1): dia3
-    nthDay(2): dia3
-    nthDay(3): dia3
-    nthDay(4): dia3
-    nthDay(5): dia3
-    nthDay(6): dia3
-    nthDay(7): dia3
-    nthDay(8): dia3
-    nthDay(9): dia3
-    nthDay(10): dia3
-    nthDay(11): dia3
-    nthDay(12): dia3
-    nthDay(13): dia3
-    nthDay(14): dia3
-    nthDay(15): dia3
-    "*": dia0
-  nthMonth(5): dia0
-  nthMonth(6): dia0
-  nthMonth(7): dia0
-  nthMonth(8): dia0
-  nthMonth(9): dia0
-  nthMonth(10): dia0
-  nthMonth(11): dia0
-  nthMonth(12): dia1
-  "*": dia0
-flags: [ regional, suspend ]
+  "*": closed
+flags: [ passenger, regional, suspend ]

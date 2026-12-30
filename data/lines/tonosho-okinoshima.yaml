@@ -4,7 +4,8 @@ route: 小江〜沖之島
 source:
   - https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kensetsu/4/1/464.html
   - https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kensetsu/2/1/2825.html
-  - https://www.pref.kagawa.lg.jp/documents/8266/p05-06.pdf
+  - https://www.town.tonosho.kagawa.jp/gyosei/soshiki/kensetsu/2/1/okinosima_meisyo.html
+  - https://www.town.tonosho.kagawa.jp/material/files/group/6/1_05924044.pdf
 fare:
   - 無料（町営渡船）
 notes:
@@ -15,15 +16,17 @@ notes:
   - スクールバス臨時便：中学校スクールバス最終便の運航時に限り、バス到着5分後に出航
   - 問い合わせ：土庄町建設課 0879-62-7006
   - 問い合わせ：土庄町企画課 0879-62-7014
-  - 沖之島離島架橋事業が進行中で、令和8年度中の開通を目指して工事中（開通後は渡船廃止の見込み）
+  - 沖之島離島架橋事業が進行中で、令和9年（2027年）3月の完成を目指して工事中（橋の名称は「沖之島橋」）
 ports:
-  koe-port: [ 134.169654, 34.520154 ]
-  okinoshima: [ 134.161385, 34.519699 ]
+  koe-port: [ 134.165173, 34.519221 ]
+  okinoshima: [ 134.162663, 34.518743 ]
 coords:
-  - - [ 134.169654, 34.520154 ]
-    - [ 134.1652, 34.51922 ]
-    - [ 134.16363, 34.51859 ]
-    - [ 134.161385, 34.519699 ]
+  - - [ 134.165173, 34.519221 ]
+    - [ 134.16515, 34.51913 ]
+    - [ 134.16322, 34.51892 ]
+    - [ 134.1627, 34.51877 ]
+    - [ 134.16266, 34.51874 ]
+    - [ 134.162663, 34.518743 ]
 stops: [ koe-port, okinoshima ]
 timetables:
   dia0:
@@ -98,13 +101,11 @@ timetables:
       - name: 17便 小江発 (※増発便 4/1〜9/30)
         stops: [ 17:20, 17:22 ]
         schedule:
-          "2026-04-01..2026-09-30": true
           "2027-04-01..2027-09-30": true
           "*": false
       - name: 18便 小江発 (※増発便 4/1〜9/30)
         stops: [ 18:00, 18:02 ]
         schedule:
-          "2026-04-01..2026-09-30": true
           "2027-04-01..2027-09-30": true
           "*": false
   dia1:
@@ -170,4 +171,4 @@ schedule:
   isHoliday: dia1
   isSunday: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

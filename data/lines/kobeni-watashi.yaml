@@ -3,21 +3,24 @@ route: 小紅の渡し
 color: "#26a1d9"
 source:
   - https://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00026
+  - https://www.pref.gifu.lg.jp/site/pressrelease/468939.html
 fare:
   - 料金：無料
 notes:
-  - 岐阜市が運営する長良川の渡し船（岐阜県道173号の一部）
+  - 長良川の県営渡船「小紅渡船」（岐阜県道173号文殊茶屋新田線の一部、約100m）。県（岐阜土木事務所）が岐阜市へ運航業務を委託
   - 小紅渡船船頭組合が運営（船頭は曜日ごとの担当制・3人体制）
   - 時刻表なし・随時出発（呼べばすぐ出航）
+  - 12:00〜13:00は昼休み（岐阜観光コンベンション協会の案内）
   - 月曜が祝日または21日の場合は翌日休航
   - 悪天候・増水時は欠航（渡船小屋に赤旗が上がる）
-  - 問い合わせ：岐阜市土木管理課 058-214-4719
+  - 問い合わせ：岐阜市土木管理課 058-214-4719／岐阜土木事務所施設管理課 058-214-9602
 ports:
-  kobeni-ichinichibazaar: [ 136.715128, 35.418049 ]
-  kobeni-kagashima: [ 136.715100, 35.416900 ]
+  kobeni-ichinichibazaar: [ 136.71533, 35.41768 ]
+  kobeni-kagashima: [ 136.7159, 35.41676 ]
 coords:
-  - - [ 136.715128, 35.418049 ]
-    - [ 136.7151, 35.4169 ]
+  - - [ 136.71533, 35.41768 ]
+    - [ 136.71591, 35.41681 ]
+    - [ 136.7159, 35.41676 ]
 stops: [ kobeni-ichinichibazaar, kobeni-kagashima ]
 timetables:
   spring-autumn:
@@ -143,4 +146,4 @@ schedule:
     "day(-1).nthDay(21)": closed
     "*": winter
   "*": winter
-flags: [ regional ]
+flags: [ regional, passenger ]

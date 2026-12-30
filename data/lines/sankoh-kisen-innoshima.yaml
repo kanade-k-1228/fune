@@ -3,6 +3,7 @@ route: 因島（金山）〜生口島（赤崎）
 color: "#2678d9"
 source:
   - https://sankohkisen.jp/fare_times/innoshima/
+  - https://sankohkisen.jp/news/notice/20260928-174/
 fare:
   - adult::oneway::80円
   - child::oneway::40円
@@ -15,6 +16,7 @@ fare:
   - 定期券（通勤/通学）旅客1,920円/1,280円、自転車(旅客込み)3,120円/2,080円、原付(旅客込み)3,840円/2,560円、二輪750cc未満(旅客込み)4,560円/3,040円、二輪750cc以上(旅客込み)5,040円/3,360円
 notes:
   - 所要時間約4分、20分間隔で運航（1日34往復）
+  - 土日祝と12月31日・1月1日〜3日は全便運休
 ships:
   - 第三いんのしま
 ports:
@@ -22,8 +24,10 @@ ports:
   kanayama: [ 133.15539, 34.29924 ]
 coords:
   - - [ 133.14984, 34.29886 ]
-    - [ 133.14984, 34.29886 ]
-    - [ 133.15539, 34.29924 ]
+    - [ 133.15037, 34.29887 ]
+    - [ 133.15089, 34.29894 ]
+    - [ 133.15526, 34.29926 ]
+    - [ 133.15539, 34.29926 ]
     - [ 133.15539, 34.29924 ]
 stops: [ akasaki, kanayama ]
 timetables:
@@ -185,4 +189,4 @@ schedule:
   isWeekend: closed
   isHoliday: closed
   "*": normal
-flags: [ regional ]
+flags: [ passenger, ferry, regional ]

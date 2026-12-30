@@ -5,16 +5,23 @@ export type {
   LineJson,
   LinePortJson,
   LinesJson,
+  PierJson,
   PortJson,
   PortsJson,
 } from "./json.js";
+// 港・桟橋の参照
+export { parsePortRef } from "./ref.js";
 // zod スキーマ (YAML をパース・検証)
-export { LineSchema, PortSchema } from "./schema.js";
+export { LineSchema, PierSchema, PortSchema } from "./schema.js";
 export type {
+  FareEntry,
+  FareTable,
   Flag,
   Line,
+  Pier,
   Port,
   PortLevel,
+  PortRef,
   SchedulePattern,
   Stop,
   Timetable,

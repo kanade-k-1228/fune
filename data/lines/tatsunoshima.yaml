@@ -4,6 +4,7 @@ color: "#d92648"
 source:
   - https://iki-tatsunoshima.com/
   - https://www.ikikankou.com/spot/10277
+  - https://www.ikikankou.com/feature/tatsunoshima
 fare:
   - adult::round::1,000円（渡船のみ）
   - child::round::500円（渡船のみ）
@@ -15,50 +16,48 @@ fare:
 notes:
   - 運航：勝本町漁業協同組合（JF勝本町観光案内所）
   - TEL 0920-42-2020（午前9時〜午後5時）
-  - 所要時間：遊覧 約40分
+  - 所要時間：遊覧 約40分、渡船 約10分（辰の島の到着時刻は約10分で記載）
   - 定員 60名／最少運行人員 3名
-  - 冬期（12月〜3月）運休
+  - 定期運航は4月〜11月、冬期（12月〜3月）運休
   - 勝本港発 3便・7便は「迎えのみ」につき勝本港からの乗船不可（辰の島発のみ運航）
   - 夏休み期間（7/20〜8/31）はシャトル便追加で30分おき発着
   - 天候不良時は欠航あり、団体予約や連休は事前予約推奨
 ports:
-  katsumoto-jf: [ 129.695696, 33.853756 ]
-  tatsunoshima: [ 129.678412, 33.863781 ]
+  katsumoto-jf: [ 129.69568, 33.854424 ]
+  tatsunoshima: [ 129.679023, 33.86369 ]
 coords:
-  - - [ 129.695696, 33.853756 ]
-    - [ 129.69557, 33.85445 ]
-    - [ 129.69495, 33.85472 ]
-    - [ 129.69251, 33.85771 ]
-    - [ 129.68514, 33.8597 ]
-    - [ 129.68142, 33.86174 ]
-    - [ 129.67944, 33.86349 ]
-    - [ 129.67907, 33.86372 ]
-    - [ 129.678412, 33.863781 ]
+  - - [ 129.69568, 33.854424 ]
+    - [ 129.6956, 33.85443 ]
+    - [ 129.69199, 33.85753 ]
+    - [ 129.67903, 33.86363 ]
+    - [ 129.67899, 33.86366 ]
+    - [ 129.67899, 33.8637 ]
+    - [ 129.679023, 33.86369 ]
 stops: [ katsumoto-jf, tatsunoshima ]
 timetables:
   normal:
     name: 通常ダイヤ
     voyages:
       - name: 勝本港発 1便
-        stops: [ 10:00, null ]
+        stops: [ 10:00, 10:10 ]
       - name: 勝本港発 2便
-        stops: [ 11:00, null ]
+        stops: [ 11:00, 11:10 ]
       - name: 勝本港発 4便
-        stops: [ 13:30, null ]
+        stops: [ 13:30, 13:40 ]
       - name: 勝本港発 6便
-        stops: [ 14:30, null ]
+        stops: [ 14:30, 14:40 ]
       - name: 辰の島発 1便
-        stops: [ null, 10:40 ]
+        stops: [ 10:50, 10:40 ]
       - name: 辰の島発 2便
-        stops: [ null, 11:40 ]
+        stops: [ 11:50, 11:40 ]
       - name: 辰の島発 3便
-        stops: [ null, 13:00 ]
+        stops: [ 13:10, 13:00 ]
       - name: 辰の島発 4便
-        stops: [ null, 14:10 ]
+        stops: [ 14:20, 14:10 ]
       - name: 辰の島発 6便
-        stops: [ null, 15:10 ]
+        stops: [ 15:20, 15:10 ]
       - name: 辰の島発 7便
-        stops: [ null, 16:10 ]
+        stops: [ 16:20, 16:10 ]
   closed:
     name: 冬期運休（12/1〜3/31）
     voyages: []
@@ -68,4 +67,4 @@ schedule:
   nthMonth(2): closed
   nthMonth(3): closed
   "*": normal
-flags: [ regional ]
+flags: [ regional, seasonal, passenger ]

@@ -3,6 +3,7 @@ route: 立石〜土生
 color: "#d9af26"
 source:
   - https://www.town.kamijima.lg.jp/site/access/5639.html
+  - https://www.town.kamijima.lg.jp/soshiki/kanko-senryaku/14428.html
 ships:
   - いきな
   - ゆめしま
@@ -29,15 +30,17 @@ notes:
   - 立石港務所 (上島町生名2111-2) TEL 0897-76-2224
   - 一部の早朝・夕方便は日曜日・祝日運休
   - 繁忙期には臨時便を運航
+  - かみじまサイクルフリー：上島町外在住でサイクリング目的の乗船は自転車料金無料（2027年3月31日まで。サイクルフリー券を記入して船員へ渡す。通勤・通学は対象外）
 ports:
-  tateishi: [ 133.177675, 34.277692 ]
-  habu: [ 133.178005, 34.283466 ]
+  tateishi: [ 133.178061, 34.278226 ]
+  habu/nagasaki-sambashi: [ 133.180143, 34.281218 ]
 coords:
-  - - [ 133.177869, 34.278226 ]
-    - [ 133.17815, 34.27831 ]
-    - [ 133.18005, 34.28115 ]
-    - [ 133.180085, 34.281193 ]
-stops: [ tateishi, habu ]
+  - - [ 133.178061, 34.278226 ]
+    - [ 133.17857, 34.27851 ]
+    - [ 133.18007, 34.28093 ]
+    - [ 133.18015, 34.28121 ]
+    - [ 133.180143, 34.281218 ]
+stops: [ tateishi, habu/nagasaki-sambashi ]
 timetables:
   normal:
     name: 通常ダイヤ
@@ -322,4 +325,4 @@ timetables:
         stops: [ 22:38, 22:35 ]
       - name: 南行 60便
         stops: [ 23:08, 23:05 ]
-flags: [ regional ]
+flags: [ regional, ferry ]

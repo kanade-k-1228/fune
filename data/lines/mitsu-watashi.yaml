@@ -20,8 +20,8 @@ ports:
   minatoyama-gawa: [ 132.712827, 33.867932 ]
 coords:
   - - [ 132.712776, 33.867176 ]
-    - [ 132.71281, 33.86721 ]
-    - [ 132.71282, 33.86793 ]
+    - [ 132.71281, 33.86783 ]
+    - [ 132.71285, 33.86794 ]
     - [ 132.712827, 33.867932 ]
 stops: [ mitsuzu-gawa, minatoyama-gawa ]
-flags: [ regional ]
+flags: [ regional, passenger ]

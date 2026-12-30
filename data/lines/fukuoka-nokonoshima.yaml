@@ -4,22 +4,35 @@ color: "#d9a626"
 source:
   - https://www.city.fukuoka.lg.jp/kowan/kyakusen/hakata-port/hyo.html
   - https://www.city.fukuoka.lg.jp/kowan/kyakusen/sennpakusyoukai.html
+  - https://www.city.fukuoka.lg.jp/kowan/kyakusen/shisei/oshirase.html
+  - https://www.city.fukuoka.lg.jp/kowan/kyakusen/shisei/documents/r8nenmatunensidaiya.pdf
 fare:
-  - 大人 230円
-  - 小児 120円
-  - 定期 1ヶ月 大人 8,280円 / 学生 4,140円 / 学生(小児) 2,160円
-  - 定期 3ヶ月 大人 23,600円 / 学生 12,010円 / 学生(小児) 6,270円
-  - 定期 6ヶ月 大人 44,720円 / 学生 23,190円 / 学生(小児) 12,100円
-  - 自転車 120円
-  - 原動機付自転車（0.125L以下） 240円
-  - 二輪自動車（0.125L超0.75L未満） 370円
-  - 二輪自動車（0.75L以上） 490円
-  - 自動車航送 3m未満 1,360円 / 3m以上4m未満 1,570円 / 4m以上5m以下 2,520円（5mを超える場合は超過1mごとに750円加算）
-  - 貨物 0.05立方メートルまたは10kgまでごと 110円
+  - adult::oneway::230円（中学生以上）
+  - child::oneway::120円（1歳以上小学生以下）
+  - infant::無料（1歳以上小学生未満、大人1人につき1人目）
+  - adult::8,280円（定期1ヶ月）
+  - student::4,140円（定期1ヶ月）
+  - student::2,160円（定期1ヶ月・学生（小児））
+  - adult::23,600円（定期3ヶ月）
+  - student::12,010円（定期3ヶ月）
+  - student::6,270円（定期3ヶ月・学生（小児））
+  - adult::44,720円（定期6ヶ月）
+  - student::23,190円（定期6ヶ月）
+  - student::12,100円（定期6ヶ月・学生（小児））
+  - bicycle::oneway::120円（自転車・リヤカー）
+  - moto::oneway::240円（原動機付自転車・0.125L以下）
+  - moto::oneway::370円（二輪自動車・0.125L超0.75L未満）
+  - moto::oneway::490円（二輪自動車・0.75L以上）
+  - car::oneway::1,360円（3m未満、運転者1人の片道運賃を含む）
+  - car::oneway::1,570円（3m以上4m未満、運転者1人の片道運賃を含む）
+  - car::oneway::2,520円（4m以上5m以下、運転者1人の片道運賃を含む）
+  - car::oneway::2,520円＋5mを超える部分1mまでごとに750円加算（5m超、運転者1人の片道運賃を含む）
+  - 貨物 110円（0.05立方メートルまたは10kgまでごと、片道）
 notes:
   - 姪浜旅客待合所 092-881-8709
   - 所要時間 約10分
   - 1日23往復（日祝日は21往復、1便・23便が運休）
+  - 年末年始は2027年1月1日〜2日は1〜3便と22・23便が運休、1月3日は1・2便と23便が運休。12月31日は通常運航
 ships:
   - フラワーのこ
   - レインボーのこ
@@ -28,12 +41,12 @@ ports:
   nokoto-tosemba: [ 130.310697, 33.611985 ]
 coords:
   - - [ 130.326902, 33.597573 ]
-    - [ 130.32687, 33.59759 ]
-    - [ 130.32638, 33.59773 ]
-    - [ 130.3253, 33.59867 ]
-    - [ 130.31089, 33.61098 ]
-    - [ 130.31063, 33.61149 ]
-    - [ 130.31069, 33.61193 ]
+    - [ 130.32536, 33.59857 ]
+    - [ 130.31146, 33.61015 ]
+    - [ 130.31111, 33.61058 ]
+    - [ 130.31068, 33.61122 ]
+    - [ 130.31051, 33.61187 ]
+    - [ 130.3106, 33.61201 ]
     - [ 130.310697, 33.611985 ]
 stops: [ meinohama, nokoto-tosemba ]
 timetables:
@@ -43,14 +56,21 @@ timetables:
       - name: 北行 1便
         stops: [ 05:15, 05:25 ]
         schedule:
+          "2027-01-01..2027-01-03": false
           isHoliday: false
           isSunday: false
           "*": true
         note: 日曜・祝日運休
       - name: 北行 2便
         stops: [ 06:15, 06:25 ]
+        schedule:
+          "2027-01-01..2027-01-03": false
+          "*": true
       - name: 北行 3便
         stops: [ 06:45, 06:55 ]
+        schedule:
+          "2027-01-01..2027-01-02": false
+          "*": true
       - name: 北行 4便
         stops: [ 07:15, 07:25 ]
       - name: 北行 5便
@@ -89,9 +109,13 @@ timetables:
         stops: [ 21:00, 21:10 ]
       - name: 北行 22便
         stops: [ 22:00, 22:10 ]
+        schedule:
+          "2027-01-01..2027-01-02": false
+          "*": true
       - name: 北行 23便
         stops: [ 23:00, 23:10 ]
         schedule:
+          "2027-01-01..2027-01-03": false
           isHoliday: false
           isSunday: false
           "*": true
@@ -99,14 +123,21 @@ timetables:
       - name: 南行 1便
         stops: [ 05:10, 05:00 ]
         schedule:
+          "2027-01-01..2027-01-03": false
           isHoliday: false
           isSunday: false
           "*": true
         note: 日曜・祝日運休
       - name: 南行 2便
         stops: [ 06:10, 06:00 ]
+        schedule:
+          "2027-01-01..2027-01-03": false
+          "*": true
       - name: 南行 3便
         stops: [ 06:40, 06:30 ]
+        schedule:
+          "2027-01-01..2027-01-02": false
+          "*": true
       - name: 南行 4便
         stops: [ 07:10, 07:00 ]
       - name: 南行 5便
@@ -145,11 +176,15 @@ timetables:
         stops: [ 20:55, 20:45 ]
       - name: 南行 22便
         stops: [ 21:55, 21:45 ]
+        schedule:
+          "2027-01-01..2027-01-02": false
+          "*": true
       - name: 南行 23便
         stops: [ 22:55, 22:45 ]
         schedule:
+          "2027-01-01..2027-01-03": false
           isHoliday: false
           isSunday: false
           "*": true
         note: 日曜・祝日運休
-flags: [ regional ]
+flags: [ regional, ferry ]

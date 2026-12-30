@@ -6,27 +6,51 @@ source:
   - https://www.watershuttle.co.jp/fare/
   - https://www.watershuttle.co.jp/fleet/
   - https://www.watershuttle.co.jp/common/cgi/dia/cal.cgi
+  - https://www.watershuttle.co.jp/4397/
+  - https://www.watershuttle.co.jp/4401/
 fare:
-  - みなとぴあ⇔朱鷺メッセ 大人500円 小児250円
-  - みなとぴあ⇔萬代橋西詰 大人500円 小児250円
-  - みなとぴあ⇔万代シティ 大人500円 小児250円
-  - みなとぴあ⇔県庁前 大人900円 小児450円
-  - みなとぴあ⇔ふるさと村 大人1,200円 小児600円
-  - 朱鷺メッセ⇔萬代橋西詰/万代シティ 大人500円 小児250円
-  - 朱鷺メッセ⇔県庁前 大人800円 小児400円
-  - 朱鷺メッセ⇔ふるさと村 大人1,100円 小児550円
-  - 萬代橋西詰⇔万代シティ 大人500円 小児250円
-  - 萬代橋西詰⇔県庁前 大人700円 小児350円
-  - 萬代橋西詰⇔ふるさと村 大人1,000円 小児500円
-  - 万代シティ⇔県庁前 大人600円 小児300円
-  - 万代シティ⇔ふるさと村 大人900円 小児450円
-  - 県庁前⇔ふるさと村 大人700円 小児350円
   - 座席指定料 150円
   - 自転車積載料 大人200円 / 小児・レンタサイクル100円
-  - 冬期(12月以降)はふるさと村寄航の貸切予約便のみ (合計運賃条件あり)
+fareTables:
+  - name: adult::oneway
+    fares:
+      - [ shinano-minatopia, shinano-tokimesse, 500 ]
+      - [ shinano-minatopia, shinano-bandaibashi-nishizume, 500 ]
+      - [ shinano-tokimesse, shinano-bandaibashi-nishizume, 500 ]
+      - [ shinano-minatopia, shinano-bandaicity, 500 ]
+      - [ shinano-tokimesse, shinano-bandaicity, 500 ]
+      - [ shinano-bandaibashi-nishizume, shinano-bandaicity, 500 ]
+      - [ shinano-minatopia, shinano-kenchomae, 900 ]
+      - [ shinano-tokimesse, shinano-kenchomae, 800 ]
+      - [ shinano-bandaibashi-nishizume, shinano-kenchomae, 700 ]
+      - [ shinano-bandaicity, shinano-kenchomae, 600 ]
+      - [ shinano-minatopia, shinano-furusatomura, 1200 ]
+      - [ shinano-tokimesse, shinano-furusatomura, 1100 ]
+      - [ shinano-bandaibashi-nishizume, shinano-furusatomura, 1000 ]
+      - [ shinano-bandaicity, shinano-furusatomura, 900 ]
+      - [ shinano-kenchomae, shinano-furusatomura, 700 ]
+  - name: child::oneway
+    fares:
+      - [ shinano-minatopia, shinano-tokimesse, 250 ]
+      - [ shinano-minatopia, shinano-bandaibashi-nishizume, 250 ]
+      - [ shinano-tokimesse, shinano-bandaibashi-nishizume, 250 ]
+      - [ shinano-minatopia, shinano-bandaicity, 250 ]
+      - [ shinano-tokimesse, shinano-bandaicity, 250 ]
+      - [ shinano-bandaibashi-nishizume, shinano-bandaicity, 250 ]
+      - [ shinano-minatopia, shinano-kenchomae, 450 ]
+      - [ shinano-tokimesse, shinano-kenchomae, 400 ]
+      - [ shinano-bandaibashi-nishizume, shinano-kenchomae, 350 ]
+      - [ shinano-bandaicity, shinano-kenchomae, 300 ]
+      - [ shinano-minatopia, shinano-furusatomura, 600 ]
+      - [ shinano-tokimesse, shinano-furusatomura, 550 ]
+      - [ shinano-bandaibashi-nishizume, shinano-furusatomura, 500 ]
+      - [ shinano-bandaicity, shinano-furusatomura, 450 ]
+      - [ shinano-kenchomae, shinano-furusatomura, 350 ]
 notes:
-  - シャトル便定期運航期間 3月最終土曜〜11月最終日曜 (2026年は3/20頃〜11/29頃)
-  - 上記期間中の土日祝のみ定期運航。平日は予約便・臨時便のみ
+  - シャトル便の定期運航期間は3月最終土曜日〜11月最終日曜日。期間中の土日祝のみ定期運航し、平日は予約便・臨時便のみ
+  - 冬期間（12月1日〜3月中旬）はシャトル便の定期運航なし。原則予約制の周遊便（合計運賃11,000円から受付）や貸切便のみ
+  - 2027年春の運航再開日と時刻は未発表。掲載している時刻表は2026年のダイヤ
+  - ニューイヤークルーズ 2027年1月1日〜3日 13:00〜16:00、朱鷺メッセ発着の25分間周遊便を30分毎に運航。大人1,500円・小学生以下750円、予約不要
   - チケット販売は船内
   - TEL 025-227-5200
   - 〒951-8052 新潟市中央区下大川前通二ノ町2230-33 万代橋ビルヂング11階
@@ -35,17 +59,39 @@ ships:
   - ベアトリス号
 ports:
   shinano-minatopia: [ 139.058644, 37.930329 ]
-  shinano-tokimesse: [ 139.059019, 37.926064 ]
+  shinano-tokimesse: [ 139.058643, 37.925335 ]
   shinano-bandaibashi-nishizume: [ 139.052721, 37.921113 ]
-  shinano-bandaicity: [ 139.05285, 37.91804 ]
+  shinano-bandaicity: [ 139.053135, 37.917681 ]
   shinano-kenchomae: [ 139.020728, 37.903456 ]
   shinano-furusatomura: [ 139.023603, 37.866587 ]
 coords:
   - - [ 139.058644, 37.930329 ]
-    - [ 139.059019, 37.926064 ]
+    - [ 139.05865, 37.92533 ]
+    - [ 139.058643, 37.925335 ]
+  - - [ 139.058643, 37.925335 ]
+    - [ 139.05286, 37.92106 ]
+    - [ 139.05282, 37.9211 ]
     - [ 139.052721, 37.921113 ]
-    - [ 139.05285, 37.91804 ]
+  - - [ 139.052721, 37.921113 ]
+    - [ 139.05282, 37.9211 ]
+    - [ 139.05312, 37.91768 ]
+    - [ 139.053135, 37.917681 ]
+  - - [ 139.053135, 37.917681 ]
+    - [ 139.04282, 37.9128 ]
+    - [ 139.03647, 37.91006 ]
+    - [ 139.02222, 37.90464 ]
+    - [ 139.02072, 37.90346 ]
     - [ 139.020728, 37.903456 ]
+  - - [ 139.020728, 37.903456 ]
+    - [ 139.01331, 37.89724 ]
+    - [ 139.01392, 37.88363 ]
+    - [ 139.01932, 37.87882 ]
+    - [ 139.02112, 37.87699 ]
+    - [ 139.02233, 37.87536 ]
+    - [ 139.02301, 37.87401 ]
+    - [ 139.02353, 37.87177 ]
+    - [ 139.0237, 37.86703 ]
+    - [ 139.02361, 37.86655 ]
     - [ 139.023603, 37.866587 ]
 stops:
   [
@@ -78,9 +124,9 @@ timetables:
     name: 運休（平日・冬期）
     voyages: []
 schedule:
-  "2026-03-20..2026-11-29":
+  "2027-03-27..2027-11-28":
     isHoliday: dia0
     isWeekend: dia0
     "*": closed
   "*": closed
-flags: [ regional ]
+flags: [ passenger, regional, seasonal ]

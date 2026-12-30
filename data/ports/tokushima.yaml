@@ -1,2 +1,5 @@
 name: [ "", 徳島 ]
 pos: [ 134.595861, 34.05366 ]
+piers:
+  higashi-okinosu: { name: 東沖洲, pos: [ 134.595861, 34.05366 ] }
+  minami-okinosu: { name: 南沖洲, pos: [ 134.583818, 34.056424 ] }

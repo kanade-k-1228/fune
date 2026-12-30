@@ -21,7 +21,12 @@
 name: [ "", 油津 ]              # [親エリア, 主名]。親エリアが無い場合は ""
 pos: [ 131.403192, 31.579824 ] # [経度, 緯度]
 level: minor                   # 任意: major / minor / local
+piers:                         # 任意: 乗り場が分かれる港だけ。桟橋ID → 名前と座標
+  kita: { name: 北桟橋, pos: [ 131.4035, 31.5802 ] }
+  minami: { name: 南桟橋, pos: [ 131.4029, 31.5790 ] }
 ```
+
+桟橋のある港は、航路の `ports` / `stops` で `aburatsu/kita` のように `<港ID>/<桟橋ID>` で指定します。
 
 ## 航路 (`data/lines/<id>.yaml`)
 

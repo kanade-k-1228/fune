@@ -5,7 +5,7 @@ source:
   - https://www.city.shizuoka.lg.jp/032_000005.html
   - https://www.city.shizuoka.lg.jp/s5796/s006226.html
 notes:
-  - 運航期間：4月27日〜12月22日（12月2日〜12月22日は土日のみ）
+  - 定期便の運航期間：4月27日〜12月22日（12月2日〜12月22日は土日のみ）。12月23日〜4月26日は運休
   - 乗船無料
   - 所要時間約15分
   - 大雨・強風等の悪天候、ダム湖の水位状況により運休あり
@@ -17,11 +17,16 @@ ships:
   - 赤石丸
   - 令和聖
 ports:
-  ikawa-dam: [ 138.2244, 35.2111 ]
-  ikawa-honson: [ 138.2403, 35.2209 ]
+  ikawa-dam: [ 138.224836, 35.210809 ]
+  ikawa-honson: [ 138.240988, 35.220389 ]
 coords:
-  - - [ 138.2403, 35.2209 ]
-    - [ 138.2244, 35.2111 ]
+  - - [ 138.240988, 35.220389 ]
+    - [ 138.24064, 35.21829 ]
+    - [ 138.23704, 35.2143 ]
+    - [ 138.23653, 35.21391 ]
+    - [ 138.2361, 35.2136 ]
+    - [ 138.22485, 35.21083 ]
+    - [ 138.224836, 35.210809 ]
 stops: [ ikawa-honson, ikawa-dam ]
 timetables:
   regular:
@@ -47,9 +52,9 @@ timetables:
     name: 運休期間
     voyages: []
 schedule:
-  "2026-04-27..2026-12-01": regular
-  "2026-12-02..2026-12-22":
+  "2027-04-27..2027-12-01": regular
+  "2027-12-02..2027-12-22":
     isWeekend: regular
     "*": closed
   "*": closed
-flags: [ regional, seasonal ]
+flags: [ passenger, regional, seasonal ]

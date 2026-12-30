@@ -4,6 +4,9 @@ color: "#c7d926"
 source:
   - https://www.jenova-line.co.jp/jikoku.php
   - https://www.jenova-line.co.jp/
+  - https://www.jenova-line.co.jp/news_info/news_20260303.php
+  - https://www.jenova-line.co.jp/news_info/news_20260929.php
+  - https://www.jenova-line.co.jp/news_info/news_20261128_nenshi.php
 fare:
   - 大人 700円
   - 小児 350円
@@ -18,7 +21,10 @@ notes:
   - 冬季の強風時はバイク搭乗をお断りする場合あり
   - 運賃は令和7年1月1日改定
   - 125cc以下のバイクを運搬できるのは「まりん・あわじ」のみ
-  - 平日は小型船（ジェノバI）運休。土日祝も通常は「まりん・あわじ」「まりーんふらわあ2」で運航
+  - 早朝便・深夜便は小型船（ジェノバI）で運航するためバイクの乗船不可。天候等により配船が変わる場合あり
+  - 時刻表は冬ダイヤ（11月1日〜3月31日）。土日祝の4〜10月は令和8年4月1日改正ダイヤを掲載（2027年分は未発表）
+  - 年末年始は12月30日が土日祝ダイヤ、12月31日〜1月3日は土日祝ダイヤで運航し22・23時台の深夜便は運休
+  - 年末年始の窓口営業は12月30日・31日が8:00〜15:45、1月1日は休み、1月2日・3日は8:00〜12:00
 ships:
   - まりん・あわじ
   - まりーんふらわあ2
@@ -28,13 +34,23 @@ ports:
   iwaya: [ 135.019912, 34.590981 ]
 coords:
   - - [ 134.990586, 34.644955 ]
-    - [ 134.99026, 34.64501 ]
-    - [ 134.99005, 34.64317 ]
-    - [ 134.99124, 34.64058 ]
-    - [ 135.01355, 34.60401 ]
-    - [ 135.01517, 34.5984 ]
-    - [ 135.01821, 34.59246 ]
-    - [ 135.01989, 34.591 ]
+    - [ 134.99009, 34.64369 ]
+    - [ 134.99, 34.64306 ]
+    - [ 134.9912, 34.64066 ]
+    - [ 134.99249, 34.636 ]
+    - [ 134.99343, 34.63367 ]
+    - [ 134.99446, 34.63155 ]
+    - [ 134.99618, 34.62872 ]
+    - [ 134.99893, 34.62519 ]
+    - [ 134.99953, 34.62449 ]
+    - [ 135.00013, 34.62378 ]
+    - [ 135.0027, 34.62025 ]
+    - [ 135.01103, 34.60831 ]
+    - [ 135.013, 34.60471 ]
+    - [ 135.01438, 34.60188 ]
+    - [ 135.01764, 34.5934 ]
+    - [ 135.01798, 34.59255 ]
+    - [ 135.01987, 34.591 ]
     - [ 135.019912, 34.590981 ]
 stops: [ akashi, iwaya ]
 timetables:
@@ -162,7 +178,7 @@ timetables:
       - name: 北行 30便
         stops: [ 23:33, 23:20 ]
   holiday:
-    name: 土日祝ダイヤ
+    name: 土日祝ダイヤ（4〜10月）
     voyages:
       - name: 南行 1便
         stops: [ 06:30, 06:43 ]
@@ -252,8 +268,196 @@ timetables:
         stops: [ 22:33, 22:20 ]
       - name: 北行 22便
         stops: [ 23:33, 23:20 ]
+  holiday-winter:
+    name: 土日祝ダイヤ（11〜3月）
+    voyages:
+      - name: 南行 1便
+        stops: [ 06:30, 06:43 ]
+      - name: 南行 2便
+        stops: [ 07:30, 07:43 ]
+      - name: 南行 3便
+        stops: [ 08:30, 08:43 ]
+      - name: 南行 4便
+        stops: [ 09:30, 09:43 ]
+      - name: 南行 5便
+        stops: [ 10:30, 10:43 ]
+      - name: 南行 6便
+        stops: [ 11:40, 11:53 ]
+      - name: 南行 7便
+        stops: [ 12:30, 12:43 ]
+      - name: 南行 8便
+        stops: [ 13:30, 13:43 ]
+      - name: 南行 9便
+        stops: [ 14:30, 14:43 ]
+      - name: 南行 10便
+        stops: [ 15:30, 15:43 ]
+      - name: 南行 11便
+        stops: [ 16:20, 16:33 ]
+      - name: 南行 12便
+        stops: [ 17:00, 17:13 ]
+      - name: 南行 13便
+        stops: [ 17:40, 17:53 ]
+      - name: 南行 14便
+        stops: [ 18:20, 18:33 ]
+      - name: 南行 15便
+        stops: [ 19:00, 19:13 ]
+      - name: 南行 16便
+        stops: [ 19:40, 19:53 ]
+      - name: 南行 17便
+        stops: [ 20:20, 20:33 ]
+      - name: 南行 18便
+        stops: [ 21:00, 21:13 ]
+      - name: 南行 19便
+        stops: [ 21:40, 21:53 ]
+      - name: 南行 20便
+        stops: [ 22:40, 22:53 ]
+      - name: 南行 21便
+        stops: [ 23:40, 23:53 ]
+      - name: 北行 1便
+        stops: [ 06:13, 06:00 ]
+      - name: 北行 2便
+        stops: [ 07:13, 07:00 ]
+      - name: 北行 3便
+        stops: [ 08:13, 08:00 ]
+      - name: 北行 4便
+        stops: [ 09:13, 09:00 ]
+      - name: 北行 5便
+        stops: [ 10:13, 10:00 ]
+      - name: 北行 6便
+        stops: [ 11:33, 11:20 ]
+      - name: 北行 7便
+        stops: [ 12:13, 12:00 ]
+      - name: 北行 8便
+        stops: [ 13:13, 13:00 ]
+      - name: 北行 9便
+        stops: [ 14:13, 14:00 ]
+      - name: 北行 10便
+        stops: [ 15:13, 15:00 ]
+      - name: 北行 11便
+        stops: [ 16:13, 16:00 ]
+      - name: 北行 12便
+        stops: [ 16:53, 16:40 ]
+      - name: 北行 13便
+        stops: [ 17:33, 17:20 ]
+      - name: 北行 14便
+        stops: [ 18:13, 18:00 ]
+      - name: 北行 15便
+        stops: [ 18:53, 18:40 ]
+      - name: 北行 16便
+        stops: [ 19:33, 19:20 ]
+      - name: 北行 17便
+        stops: [ 20:13, 20:00 ]
+      - name: 北行 18便
+        stops: [ 20:53, 20:40 ]
+      - name: 北行 19便
+        stops: [ 21:33, 21:20 ]
+      - name: 北行 20便
+        stops: [ 22:33, 22:20 ]
+      - name: 北行 21便
+        stops: [ 23:33, 23:20 ]
+  newyear:
+    name: 年末年始ダイヤ（12月31日〜1月3日）
+    voyages:
+      - name: 南行 1便
+        stops: [ 06:30, 06:43 ]
+      - name: 南行 2便
+        stops: [ 07:30, 07:43 ]
+      - name: 南行 3便
+        stops: [ 08:30, 08:43 ]
+      - name: 南行 4便
+        stops: [ 09:30, 09:43 ]
+      - name: 南行 5便
+        stops: [ 10:30, 10:43 ]
+      - name: 南行 6便
+        stops: [ 11:40, 11:53 ]
+      - name: 南行 7便
+        stops: [ 12:30, 12:43 ]
+      - name: 南行 8便
+        stops: [ 13:30, 13:43 ]
+      - name: 南行 9便
+        stops: [ 14:30, 14:43 ]
+      - name: 南行 10便
+        stops: [ 15:30, 15:43 ]
+      - name: 南行 11便
+        stops: [ 16:20, 16:33 ]
+      - name: 南行 12便
+        stops: [ 17:00, 17:13 ]
+      - name: 南行 13便
+        stops: [ 17:40, 17:53 ]
+      - name: 南行 14便
+        stops: [ 18:20, 18:33 ]
+      - name: 南行 15便
+        stops: [ 19:00, 19:13 ]
+      - name: 南行 16便
+        stops: [ 19:40, 19:53 ]
+      - name: 南行 17便
+        stops: [ 20:20, 20:33 ]
+      - name: 南行 18便
+        stops: [ 21:00, 21:13 ]
+      - name: 南行 19便
+        stops: [ 21:40, 21:53 ]
+      - name: 北行 1便
+        stops: [ 06:13, 06:00 ]
+      - name: 北行 2便
+        stops: [ 07:13, 07:00 ]
+      - name: 北行 3便
+        stops: [ 08:13, 08:00 ]
+      - name: 北行 4便
+        stops: [ 09:13, 09:00 ]
+      - name: 北行 5便
+        stops: [ 10:13, 10:00 ]
+      - name: 北行 6便
+        stops: [ 11:33, 11:20 ]
+      - name: 北行 7便
+        stops: [ 12:13, 12:00 ]
+      - name: 北行 8便
+        stops: [ 13:13, 13:00 ]
+      - name: 北行 9便
+        stops: [ 14:13, 14:00 ]
+      - name: 北行 10便
+        stops: [ 15:13, 15:00 ]
+      - name: 北行 11便
+        stops: [ 16:13, 16:00 ]
+      - name: 北行 12便
+        stops: [ 16:53, 16:40 ]
+      - name: 北行 13便
+        stops: [ 17:33, 17:20 ]
+      - name: 北行 14便
+        stops: [ 18:13, 18:00 ]
+      - name: 北行 15便
+        stops: [ 18:53, 18:40 ]
+      - name: 北行 16便
+        stops: [ 19:33, 19:20 ]
+      - name: 北行 17便
+        stops: [ 20:13, 20:00 ]
+      - name: 北行 18便
+        stops: [ 20:53, 20:40 ]
+      - name: 北行 19便
+        stops: [ 21:33, 21:20 ]
 schedule:
+  "2026-12-30": holiday-winter
+  "2026-12-31..2027-01-03": newyear
+  nthMonth(11):
+    isWeekend: holiday-winter
+    isHoliday: holiday-winter
+    "*": weekday
+  nthMonth(12):
+    isWeekend: holiday-winter
+    isHoliday: holiday-winter
+    "*": weekday
+  nthMonth(1):
+    isWeekend: holiday-winter
+    isHoliday: holiday-winter
+    "*": weekday
+  nthMonth(2):
+    isWeekend: holiday-winter
+    isHoliday: holiday-winter
+    "*": weekday
+  nthMonth(3):
+    isWeekend: holiday-winter
+    isHoliday: holiday-winter
+    "*": weekday
   isWeekend: holiday
   isHoliday: holiday
   "*": weekday
-flags: [ regional ]
+flags: [ passenger, rapid, regional ]

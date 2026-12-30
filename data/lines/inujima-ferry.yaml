@@ -5,12 +5,18 @@ source:
   - https://www.city.okayama.jp/higashiku/0000011372.html
   - https://www.akebonomaritime.com/
   - https://drive.google.com/file/d/1wT9PRhygNjQovEJM47AIUVBEt0E05kbi/view
+  - https://drive.google.com/file/d/1XhsGBDjaXlo_PZESbYgMh58k3KIEmDHu/view
+  - https://benesse-artsite.jp/calendar/
+  - https://benesse-artsite.jp/news/20260630-3558.html
 fare:
-  - 大人 400円 (片道)。2026年10月1日から600円に改定予定
-  - 小人 (小学生) 200円 (片道)。2026年10月1日から300円に改定予定
-  - 幼児は大人1名につき1名無料 (2人目から小人料金)
-  - 荷物 10kg未満 100円 / 10kg以上20kg未満 200円 / 20kg以上30kg未満 300円 (改定後も据え置き)
-  - 貸切 (チャーター) 10名まで5,000円・11名以上1人500円増 (前日までに要予約・年末年始不可)。2026年10月1日から10名まで7,000円・11名以上1人700円増に改定予定
+  - adult::oneway::600円（2026年10月1日改定）
+  - child::oneway::300円（小学生。2026年10月1日改定）
+  - infant::無料（大人1名につき1名。2人目から小人運賃）
+  - 荷物 片道 100円（10kg未満・1個につき）
+  - 荷物 片道 200円（10kg以上20kg未満・1個につき）
+  - 荷物 片道 300円（20kg以上30kg未満・1個につき）
+  - 貸切（チャーター）片道 7,000円（10名まで。前日までに要予約・年末年始不可。2026年10月1日改定）
+  - 貸切（チャーター）11名から1名につき700円増し
   - 支払いは現金のみ・往復券なし・宝伝港にて支払い
 notes:
   - "所要時間: 約10分"
@@ -18,6 +24,7 @@ notes:
   - 車は渡れません
   - 6便 (宝伝15:15発・犬島15:35発) は犬島精錬所美術館の閉館日は運休
   - 6便は3月1日〜11月30日の毎週火・水・木曜日も運休 (祝日を除く)
+  - 犬島のアート施設が冬季休館の12月〜2月末は、6便が全日運休
   - 8便 (宝伝18:30発・犬島18:45発) は日曜日運休
   - 12月30日〜1月4日は特別ダイヤで運航 (1月1日は運休)
   - 10名以上の団体や荷物が多い場合は事前連絡が必要 (定期便では対応不可)
@@ -31,11 +38,16 @@ ports:
   inujima: [ 134.104846, 34.566718 ]
 coords:
   - - [ 134.101019, 34.587198 ]
-    - [ 134.10027, 34.58597 ]
-    - [ 134.10083, 34.58516 ]
-    - [ 134.10109, 34.58451 ]
-    - [ 134.10401, 34.56772 ]
-    - [ 134.10464, 34.56682 ]
+    - [ 134.10097, 34.58718 ]
+    - [ 134.10105, 34.58676 ]
+    - [ 134.10071, 34.58634 ]
+    - [ 134.10062, 34.58591 ]
+    - [ 134.10148, 34.5821 ]
+    - [ 134.10303, 34.57404 ]
+    - [ 134.10371, 34.57065 ]
+    - [ 134.10397, 34.5681 ]
+    - [ 134.10397, 34.56704 ]
+    - [ 134.10483, 34.56676 ]
     - [ 134.104846, 34.566718 ]
 stops: [ hoden, inujima ]
 timetables:
@@ -54,6 +66,16 @@ timetables:
         stops: [ 13:45, 13:55 ]
       - name: 南行 6便
         stops: [ 15:15, 15:25 ]
+        note: 犬島精錬所美術館の閉館日は運休
+        schedule:
+          nthMonth(12): false
+          nthMonth(1): false
+          nthMonth(2): false
+          isHoliday: true
+          isTuesday: false
+          isWednesday: false
+          isThursday: false
+          "*": true
       - name: 南行 7便
         stops: [ 17:00, 17:10 ]
       - name: 南行 8便
@@ -73,6 +95,16 @@ timetables:
         stops: [ 14:10, 14:00 ]
       - name: 北行 6便
         stops: [ 15:45, 15:35 ]
+        note: 犬島精錬所美術館の閉館日は運休
+        schedule:
+          nthMonth(12): false
+          nthMonth(1): false
+          nthMonth(2): false
+          isHoliday: true
+          isTuesday: false
+          isWednesday: false
+          isThursday: false
+          "*": true
       - name: 北行 7便
         stops: [ 17:25, 17:15 ]
       - name: 北行 8便
@@ -80,4 +112,74 @@ timetables:
         schedule:
           isSunday: false
           "*": true
-flags: [ regional ]
+  ny1230:
+    name: 年末年始ダイヤ（12月30日）
+    voyages:
+      - name: 南行 1便
+        stops: [ 08:00, 08:10 ]
+      - name: 南行 2便
+        stops: [ 11:00, 11:10 ]
+      - name: 南行 3便
+        stops: [ 13:00, 13:10 ]
+      - name: 南行 4便
+        stops: [ 13:45, 13:55 ]
+      - name: 南行 5便
+        stops: [ 17:00, 17:10 ]
+      - name: 北行 1便
+        stops: [ 08:30, 08:20 ]
+      - name: 北行 2便
+        stops: [ 11:25, 11:15 ]
+      - name: 北行 3便
+        stops: [ 13:30, 13:20 ]
+      - name: 北行 4便
+        stops: [ 14:10, 14:00 ]
+      - name: 北行 5便
+        stops: [ 17:25, 17:15 ]
+  ny1231:
+    name: 年末年始ダイヤ（12月31日）
+    voyages:
+      - name: 南行 1便
+        stops: [ 08:00, 08:10 ]
+      - name: 南行 2便
+        stops: [ 11:00, 11:10 ]
+      - name: 南行 3便
+        stops: [ 13:00, 13:10 ]
+      - name: 南行 4便
+        stops: [ 13:45, 13:55 ]
+      - name: 北行 1便
+        stops: [ 08:30, 08:20 ]
+      - name: 北行 2便
+        stops: [ 11:25, 11:15 ]
+      - name: 北行 3便
+        stops: [ 13:30, 13:20 ]
+      - name: 北行 4便
+        stops: [ 14:10, 14:00 ]
+  closed:
+    name: 運休（1月1日）
+    voyages: []
+  ny0102:
+    name: 年末年始ダイヤ（1月2日〜4日）
+    voyages:
+      - name: 南行 1便
+        stops: [ 08:00, 08:10 ]
+      - name: 南行 2便
+        stops: [ 11:00, 11:10 ]
+      - name: 南行 3便
+        stops: [ 13:00, 13:10 ]
+      - name: 南行 4便
+        stops: [ 17:00, 17:10 ]
+      - name: 北行 1便
+        stops: [ 08:30, 08:20 ]
+      - name: 北行 2便
+        stops: [ 11:25, 11:15 ]
+      - name: 北行 3便
+        stops: [ 13:30, 13:20 ]
+      - name: 北行 4便
+        stops: [ 17:25, 17:15 ]
+schedule:
+  "2026-12-30": ny1230
+  "2026-12-31": ny1231
+  "2027-01-01": closed
+  "2027-01-02..2027-01-04": ny0102
+  "*": normal
+flags: [ passenger, regional ]

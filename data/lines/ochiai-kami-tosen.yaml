@@ -21,8 +21,10 @@ ports:
   kitatsumori-gawa: [ 135.479243, 34.649669 ]
 coords:
   - - [ 135.478416, 34.649798 ]
-    - [ 135.47843, 34.64979 ]
-    - [ 135.47922, 34.64968 ]
+    - [ 135.47866, 34.64978 ]
+    - [ 135.47891, 34.64975 ]
+    - [ 135.47917, 34.64971 ]
+    - [ 135.47926, 34.64968 ]
     - [ 135.479243, 34.649669 ]
 stops: [ chishima-gawa, kitatsumori-gawa ]
 timetables:
@@ -316,4 +318,4 @@ schedule:
   isHoliday: dia1
   isWeekend: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

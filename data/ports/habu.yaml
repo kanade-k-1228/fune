@@ -1,2 +1,5 @@
-name: [ 向島, 土生港 ]
+name: [ 因島, 土生港 ]
 pos: [ 133.178005, 34.283466 ]
+piers:
+  chuo-sambashi: { name: 中央桟橋, pos: [ 133.178005, 34.283466 ] }
+  nagasaki-sambashi: { name: 長崎桟橋, pos: [ 133.180143, 34.281218 ] }

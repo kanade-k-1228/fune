@@ -5,22 +5,31 @@ source:
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011249.html
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011278.html
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011242.html
+  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000011/11278/20260819unkoujikokuhyou.pdf
+  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000030/30851/2025yakkn.pdf
+  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000030/30851/20260828houkoku.pdf
 fare:
   - 無料（大阪市の渡船はすべて無料）
 notes:
   - 天保山渡船場 06-6571-5919
   - 大阪市建設局 河川・渡船管理事務所 06-6536-5295
   - 所要時間は約3分（岸壁間約400m）
+  - 掲載時刻は天保山（築港）側の出航時刻。桜島側は到着後、乗客が乗り次第すぐに折り返し出航
   - 1月1日は休航
   - 台風・大雨などの荒天時は運休する場合あり
-  - 自転車・125cc以下の二輪車も乗船可
+  - 自転車は乗船可（原動機付自転車は不可・運送約款による）
+ships:
+  - 桜
+  - 海桜
 ports:
   tempozan-sakurajima: [ 135.429109, 34.659465 ]
   tempozan-chikko: [ 135.433214, 34.658396 ]
 coords:
   - - [ 135.429109, 34.659465 ]
-    - [ 135.42917, 34.65934 ]
-    - [ 135.4331, 34.65851 ]
+    - [ 135.42913, 34.65939 ]
+    - [ 135.43291, 34.65829 ]
+    - [ 135.43312, 34.65843 ]
+    - [ 135.43321, 34.6584 ]
     - [ 135.433214, 34.658396 ]
 stops: [ tempozan-sakurajima, tempozan-chikko ]
 timetables:
@@ -28,154 +37,154 @@ timetables:
     name: 平日ダイヤ
     voyages:
       - name: 6:15発
-        stops: [ 06:15, 06:20 ]
+        stops: [ 06:20, 06:15 ]
       - name: 6:30発
-        stops: [ 06:30, 06:35 ]
+        stops: [ 06:35, 06:30 ]
       - name: 6:45発
-        stops: [ 06:45, 06:50 ]
+        stops: [ 06:50, 06:45 ]
       - name: 7:00発
-        stops: [ 07:00, 07:05 ]
+        stops: [ 07:05, 07:00 ]
       - name: 7:15発
-        stops: [ 07:15, 07:20 ]
+        stops: [ 07:20, 07:15 ]
       - name: 7:30発
-        stops: [ 07:30, 07:35 ]
+        stops: [ 07:35, 07:30 ]
       - name: 7:45発
-        stops: [ 07:45, 07:50 ]
+        stops: [ 07:50, 07:45 ]
       - name: 8:00発
-        stops: [ 08:00, 08:05 ]
+        stops: [ 08:05, 08:00 ]
       - name: 8:20発
-        stops: [ 08:20, 08:25 ]
+        stops: [ 08:25, 08:20 ]
       - name: 8:40発
-        stops: [ 08:40, 08:45 ]
+        stops: [ 08:45, 08:40 ]
       - name: 9:00発
-        stops: [ 09:00, 09:05 ]
+        stops: [ 09:05, 09:00 ]
       - name: 9:30発
-        stops: [ 09:30, 09:35 ]
+        stops: [ 09:35, 09:30 ]
       - name: 10:00発
-        stops: [ 10:00, 10:05 ]
+        stops: [ 10:05, 10:00 ]
       - name: 10:30発
-        stops: [ 10:30, 10:35 ]
+        stops: [ 10:35, 10:30 ]
       - name: 11:00発
-        stops: [ 11:00, 11:05 ]
+        stops: [ 11:05, 11:00 ]
       - name: 11:30発
-        stops: [ 11:30, 11:35 ]
+        stops: [ 11:35, 11:30 ]
       - name: 12:00発
-        stops: [ 12:00, 12:05 ]
+        stops: [ 12:05, 12:00 ]
       - name: 12:30発
-        stops: [ 12:30, 12:35 ]
+        stops: [ 12:35, 12:30 ]
       - name: 13:00発
-        stops: [ 13:00, 13:05 ]
+        stops: [ 13:05, 13:00 ]
       - name: 13:30発
-        stops: [ 13:30, 13:35 ]
+        stops: [ 13:35, 13:30 ]
       - name: 14:00発
-        stops: [ 14:00, 14:05 ]
+        stops: [ 14:05, 14:00 ]
       - name: 14:30発
-        stops: [ 14:30, 14:35 ]
+        stops: [ 14:35, 14:30 ]
       - name: 15:00発
-        stops: [ 15:00, 15:05 ]
+        stops: [ 15:05, 15:00 ]
       - name: 15:30発
-        stops: [ 15:30, 15:35 ]
+        stops: [ 15:35, 15:30 ]
       - name: 16:00発
-        stops: [ 16:00, 16:05 ]
+        stops: [ 16:05, 16:00 ]
       - name: 16:20発
-        stops: [ 16:20, 16:25 ]
+        stops: [ 16:25, 16:20 ]
       - name: 16:40発
-        stops: [ 16:40, 16:45 ]
+        stops: [ 16:45, 16:40 ]
       - name: 17:00発
-        stops: [ 17:00, 17:05 ]
+        stops: [ 17:05, 17:00 ]
       - name: 17:15発
-        stops: [ 17:15, 17:20 ]
+        stops: [ 17:20, 17:15 ]
       - name: 17:30発
-        stops: [ 17:30, 17:35 ]
+        stops: [ 17:35, 17:30 ]
       - name: 17:45発
-        stops: [ 17:45, 17:50 ]
+        stops: [ 17:50, 17:45 ]
       - name: 18:00発
-        stops: [ 18:00, 18:05 ]
+        stops: [ 18:05, 18:00 ]
       - name: 18:30発
-        stops: [ 18:30, 18:35 ]
+        stops: [ 18:35, 18:30 ]
       - name: 19:00発
-        stops: [ 19:00, 19:05 ]
+        stops: [ 19:05, 19:00 ]
       - name: 19:30発
-        stops: [ 19:30, 19:35 ]
+        stops: [ 19:35, 19:30 ]
       - name: 20:00発
-        stops: [ 20:00, 20:05 ]
+        stops: [ 20:05, 20:00 ]
       - name: 20:30発
-        stops: [ 20:30, 20:35 ]
+        stops: [ 20:35, 20:30 ]
   dia1:
     name: 土日祝ダイヤ
     voyages:
       - name: 6:30発
-        stops: [ 06:30, 06:35 ]
+        stops: [ 06:35, 06:30 ]
       - name: 6:45発
-        stops: [ 06:45, 06:50 ]
+        stops: [ 06:50, 06:45 ]
       - name: 7:00発
-        stops: [ 07:00, 07:05 ]
+        stops: [ 07:05, 07:00 ]
       - name: 7:15発
-        stops: [ 07:15, 07:20 ]
+        stops: [ 07:20, 07:15 ]
       - name: 7:30発
-        stops: [ 07:30, 07:35 ]
+        stops: [ 07:35, 07:30 ]
       - name: 7:45発
-        stops: [ 07:45, 07:50 ]
+        stops: [ 07:50, 07:45 ]
       - name: 8:00発
-        stops: [ 08:00, 08:05 ]
+        stops: [ 08:05, 08:00 ]
       - name: 8:20発
-        stops: [ 08:20, 08:25 ]
+        stops: [ 08:25, 08:20 ]
       - name: 8:40発
-        stops: [ 08:40, 08:45 ]
+        stops: [ 08:45, 08:40 ]
       - name: 9:00発
-        stops: [ 09:00, 09:05 ]
+        stops: [ 09:05, 09:00 ]
       - name: 9:30発
-        stops: [ 09:30, 09:35 ]
+        stops: [ 09:35, 09:30 ]
       - name: 10:00発
-        stops: [ 10:00, 10:05 ]
+        stops: [ 10:05, 10:00 ]
       - name: 10:30発
-        stops: [ 10:30, 10:35 ]
+        stops: [ 10:35, 10:30 ]
       - name: 11:00発
-        stops: [ 11:00, 11:05 ]
+        stops: [ 11:05, 11:00 ]
       - name: 11:30発
-        stops: [ 11:30, 11:35 ]
+        stops: [ 11:35, 11:30 ]
       - name: 12:00発
-        stops: [ 12:00, 12:05 ]
+        stops: [ 12:05, 12:00 ]
       - name: 12:30発
-        stops: [ 12:30, 12:35 ]
+        stops: [ 12:35, 12:30 ]
       - name: 13:00発
-        stops: [ 13:00, 13:05 ]
+        stops: [ 13:05, 13:00 ]
       - name: 13:30発
-        stops: [ 13:30, 13:35 ]
+        stops: [ 13:35, 13:30 ]
       - name: 14:00発
-        stops: [ 14:00, 14:05 ]
+        stops: [ 14:05, 14:00 ]
       - name: 14:30発
-        stops: [ 14:30, 14:35 ]
+        stops: [ 14:35, 14:30 ]
       - name: 15:00発
-        stops: [ 15:00, 15:05 ]
+        stops: [ 15:05, 15:00 ]
       - name: 15:30発
-        stops: [ 15:30, 15:35 ]
+        stops: [ 15:35, 15:30 ]
       - name: 16:00発
-        stops: [ 16:00, 16:05 ]
+        stops: [ 16:05, 16:00 ]
       - name: 16:20発
-        stops: [ 16:20, 16:25 ]
+        stops: [ 16:25, 16:20 ]
       - name: 16:40発
-        stops: [ 16:40, 16:45 ]
+        stops: [ 16:45, 16:40 ]
       - name: 17:00発
-        stops: [ 17:00, 17:05 ]
+        stops: [ 17:05, 17:00 ]
       - name: 17:15発
-        stops: [ 17:15, 17:20 ]
+        stops: [ 17:20, 17:15 ]
       - name: 17:30発
-        stops: [ 17:30, 17:35 ]
+        stops: [ 17:35, 17:30 ]
       - name: 17:45発
-        stops: [ 17:45, 17:50 ]
+        stops: [ 17:50, 17:45 ]
       - name: 18:00発
-        stops: [ 18:00, 18:05 ]
+        stops: [ 18:05, 18:00 ]
       - name: 18:30発
-        stops: [ 18:30, 18:35 ]
+        stops: [ 18:35, 18:30 ]
       - name: 19:00発
-        stops: [ 19:00, 19:05 ]
+        stops: [ 19:05, 19:00 ]
       - name: 19:30発
-        stops: [ 19:30, 19:35 ]
+        stops: [ 19:35, 19:30 ]
       - name: 20:00発
-        stops: [ 20:00, 20:05 ]
+        stops: [ 20:05, 20:00 ]
       - name: 20:30発
-        stops: [ 20:30, 20:35 ]
+        stops: [ 20:35, 20:30 ]
   closed:
     name: 1月1日 休航
     voyages: []
@@ -188,4 +197,4 @@ schedule:
   isHoliday: dia1
   isWeekend: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

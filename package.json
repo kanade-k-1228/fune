@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "description": "船旅データ (航路・港) と TypeScript 型/zod スキーマ",
   "type": "module",
+  "sideEffects": false,
   "main": "./dist/types/index.js",
   "types": "./dist/types/index.d.ts",
   "exports": {

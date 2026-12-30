@@ -5,124 +5,749 @@ source:
   - https://www.snf.jp/guide/time_schedule/
   - https://www.snf.jp/guide/fare/
   - https://www.snf.jp/ship/
-  - https://www.snf.jp/timetable1001/
-  - https://www.snf.jp/cms/wp-content/uploads/2026.09_%E9%85%8D%E8%88%B9%E8%A1%A8.pdf
+  - https://www.snf.jp/cms/wp-content/uploads/2026.12_%E9%85%8D%E8%88%B9%E8%A1%A83.pdf
+  - https://www.snf.jp/cms/wp-content/uploads/2027.1_%E9%85%8D%E8%88%B9%E8%A1%A83.pdf
+  - https://www.snf.jp/cms/wp-content/uploads/2027.2_%E9%85%8D%E8%88%B9%E8%A1%A8.pdf
+  - https://www.snf.jp/cms/wp-content/uploads/2027.3_%E9%85%8D%E8%88%B9%E8%A1%A8.pdf
+  - https://www.snf.jp/cms/wp-content/uploads/2027.4_%E9%85%8D%E8%88%B9%E8%A1%A84.10%E3%81%BE%E3%81%A7.pdf
 ships:
   - らいらっく
   - ゆうかり
 fare:
-  - "旅客 ツーリスト 期間A 12,000円 / 期間B 13,500円 / 期間C 20,000円 / 期間D 20,500円"
-  - "旅客 ステート 期間A 22,500円 / 期間B 25,000円 / 期間C 32,000円 / 期間D 33,000円"
   - 小学生は大人の半額、未就学児は大人1名につき1名添い寝で無料
-  - "乗用車 3m未満（運転手込） 期間A 33,400円 / 期間B 36,400円 / 期間C 41,600円 / 期間D 42,800円"
-  - "乗用車 4m未満（運転手込） 期間A 35,800円 / 期間B 39,200円 / 期間C 45,600円 / 期間D 47,000円"
-  - "乗用車 5m未満（運転手込） 期間A 37,500円 / 期間B 43,000円 / 期間C 49,000円 / 期間D 50,500円"
-  - "乗用車 6m未満（運転手込） 期間A 45,400円 / 期間B 50,200円 / 期間C 57,800円 / 期間D 59,400円"
-  - "自転車 期間A 3,600円 / 期間B 3,800円 / 期間C 3,800円 / 期間D 4,000円"
-  - "原付自転車 期間A 12,000円 / 期間B 13,000円 / 期間C 15,500円 / 期間D 16,500円"
-  - "二輪自動車 期間A 21,500円 / 期間B 24,500円 / 期間C 28,000円 / 期間D 32,000円"
-  - 2026年6月1日ご乗船分より運賃改定
+  - 2026年12月1日〜2027年4月10日乗船分は全日期間A（4月11日以降の期間設定は未発表）
+fareTables:
+  - name: adult::oneway::ツーリスト 期間A
+    fares:
+      - [ tsuruga, tomakomai-higashi, 12000 ]
+      - [ nigatako, tomakomai-higashi, 10500 ]
+      - [ akitako, tomakomai-higashi, 7400 ]
+      - [ tsuruga, nigatako, 8600 ]
+      - [ nigatako, akitako, 6400 ]
+      - [ tsuruga, akitako, 11400 ]
+  - name: adult::oneway::ツーリスト 期間B
+    fares:
+      - [ tsuruga, tomakomai-higashi, 13500 ]
+      - [ nigatako, tomakomai-higashi, 11500 ]
+      - [ akitako, tomakomai-higashi, 8600 ]
+      - [ tsuruga, nigatako, 9000 ]
+      - [ nigatako, akitako, 6800 ]
+      - [ tsuruga, akitako, 12000 ]
+  - name: adult::oneway::ツーリスト 期間C
+    fares:
+      - [ tsuruga, tomakomai-higashi, 20000 ]
+      - [ nigatako, tomakomai-higashi, 16500 ]
+      - [ akitako, tomakomai-higashi, 11600 ]
+      - [ tsuruga, nigatako, 11000 ]
+      - [ nigatako, akitako, 8600 ]
+      - [ tsuruga, akitako, 14400 ]
+  - name: adult::oneway::ツーリスト 期間D
+    fares:
+      - [ tsuruga, tomakomai-higashi, 20500 ]
+      - [ nigatako, tomakomai-higashi, 17000 ]
+      - [ akitako, tomakomai-higashi, 11800 ]
+      - [ tsuruga, nigatako, 11200 ]
+      - [ nigatako, akitako, 9000 ]
+      - [ tsuruga, akitako, 15000 ]
+  - name: adult::oneway::ステート 期間A
+    fares:
+      - [ tsuruga, tomakomai-higashi, 22500 ]
+      - [ nigatako, tomakomai-higashi, 15500 ]
+      - [ akitako, tomakomai-higashi, 10400 ]
+      - [ tsuruga, nigatako, 12000 ]
+      - [ nigatako, akitako, 9600 ]
+      - [ tsuruga, akitako, 16400 ]
+  - name: adult::oneway::ステート 期間B
+    fares:
+      - [ tsuruga, tomakomai-higashi, 25000 ]
+      - [ nigatako, tomakomai-higashi, 18000 ]
+      - [ akitako, tomakomai-higashi, 12200 ]
+      - [ tsuruga, nigatako, 12600 ]
+      - [ nigatako, akitako, 10200 ]
+      - [ tsuruga, akitako, 17000 ]
+  - name: adult::oneway::ステート 期間C
+    fares:
+      - [ tsuruga, tomakomai-higashi, 32000 ]
+      - [ nigatako, tomakomai-higashi, 25000 ]
+      - [ akitako, tomakomai-higashi, 17200 ]
+      - [ tsuruga, nigatako, 15800 ]
+      - [ nigatako, akitako, 12600 ]
+      - [ tsuruga, akitako, 21000 ]
+  - name: adult::oneway::ステート 期間D
+    fares:
+      - [ tsuruga, tomakomai-higashi, 33000 ]
+      - [ nigatako, tomakomai-higashi, 26000 ]
+      - [ akitako, tomakomai-higashi, 18000 ]
+      - [ tsuruga, nigatako, 16400 ]
+      - [ nigatako, akitako, 13200 ]
+      - [ tsuruga, akitako, 21800 ]
+  - name: car::oneway::3m未満 期間A
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 33400 ]
+      - [ nigatako, tomakomai-higashi, 23500 ]
+      - [ akitako, tomakomai-higashi, 17000 ]
+      - [ tsuruga, nigatako, 16000 ]
+      - [ nigatako, akitako, 10000 ]
+      - [ tsuruga, akitako, 24500 ]
+  - name: car::oneway::3m未満 期間B
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 36400 ]
+      - [ nigatako, tomakomai-higashi, 25000 ]
+      - [ akitako, tomakomai-higashi, 18500 ]
+      - [ tsuruga, nigatako, 17500 ]
+      - [ nigatako, akitako, 10500 ]
+      - [ tsuruga, akitako, 25500 ]
+  - name: car::oneway::3m未満 期間C
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 41600 ]
+      - [ nigatako, tomakomai-higashi, 31000 ]
+      - [ akitako, tomakomai-higashi, 22000 ]
+      - [ tsuruga, nigatako, 20000 ]
+      - [ nigatako, akitako, 12000 ]
+      - [ tsuruga, akitako, 28500 ]
+  - name: car::oneway::3m未満 期間D
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 42800 ]
+      - [ nigatako, tomakomai-higashi, 34000 ]
+      - [ akitako, tomakomai-higashi, 23500 ]
+      - [ tsuruga, nigatako, 21000 ]
+      - [ nigatako, akitako, 13000 ]
+      - [ tsuruga, akitako, 30000 ]
+  - name: car::oneway::4m未満 期間A
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 35800 ]
+      - [ nigatako, tomakomai-higashi, 26000 ]
+      - [ akitako, tomakomai-higashi, 20500 ]
+      - [ tsuruga, nigatako, 18500 ]
+      - [ nigatako, akitako, 11000 ]
+      - [ tsuruga, akitako, 27000 ]
+  - name: car::oneway::4m未満 期間B
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 39200 ]
+      - [ nigatako, tomakomai-higashi, 28000 ]
+      - [ akitako, tomakomai-higashi, 22500 ]
+      - [ tsuruga, nigatako, 20000 ]
+      - [ nigatako, akitako, 11500 ]
+      - [ tsuruga, akitako, 28000 ]
+  - name: car::oneway::4m未満 期間C
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 45600 ]
+      - [ nigatako, tomakomai-higashi, 35000 ]
+      - [ akitako, tomakomai-higashi, 27000 ]
+      - [ tsuruga, nigatako, 22000 ]
+      - [ nigatako, akitako, 13000 ]
+      - [ tsuruga, akitako, 32500 ]
+  - name: car::oneway::4m未満 期間D
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 47000 ]
+      - [ nigatako, tomakomai-higashi, 38000 ]
+      - [ akitako, tomakomai-higashi, 28500 ]
+      - [ tsuruga, nigatako, 23000 ]
+      - [ nigatako, akitako, 14000 ]
+      - [ tsuruga, akitako, 34500 ]
+  - name: car::oneway::5m未満 期間A
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 37500 ]
+      - [ nigatako, tomakomai-higashi, 29500 ]
+      - [ akitako, tomakomai-higashi, 25500 ]
+      - [ tsuruga, nigatako, 22000 ]
+      - [ nigatako, akitako, 13000 ]
+      - [ tsuruga, akitako, 31000 ]
+  - name: car::oneway::5m未満 期間B
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 43000 ]
+      - [ nigatako, tomakomai-higashi, 32000 ]
+      - [ akitako, tomakomai-higashi, 28500 ]
+      - [ tsuruga, nigatako, 23500 ]
+      - [ nigatako, akitako, 14000 ]
+      - [ tsuruga, akitako, 33000 ]
+  - name: car::oneway::5m未満 期間C
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 49000 ]
+      - [ nigatako, tomakomai-higashi, 40500 ]
+      - [ akitako, tomakomai-higashi, 34000 ]
+      - [ tsuruga, nigatako, 26000 ]
+      - [ nigatako, akitako, 16000 ]
+      - [ tsuruga, akitako, 37500 ]
+  - name: car::oneway::5m未満 期間D
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 50500 ]
+      - [ nigatako, tomakomai-higashi, 43000 ]
+      - [ akitako, tomakomai-higashi, 36000 ]
+      - [ tsuruga, nigatako, 28000 ]
+      - [ nigatako, akitako, 17000 ]
+      - [ tsuruga, akitako, 40000 ]
+  - name: car::oneway::6m未満 期間A
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 45400 ]
+      - [ nigatako, tomakomai-higashi, 35000 ]
+      - [ akitako, tomakomai-higashi, 31000 ]
+      - [ tsuruga, nigatako, 26000 ]
+      - [ nigatako, akitako, 16000 ]
+      - [ tsuruga, akitako, 36000 ]
+  - name: car::oneway::6m未満 期間B
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 50200 ]
+      - [ nigatako, tomakomai-higashi, 39500 ]
+      - [ akitako, tomakomai-higashi, 35000 ]
+      - [ tsuruga, nigatako, 28000 ]
+      - [ nigatako, akitako, 17000 ]
+      - [ tsuruga, akitako, 38000 ]
+  - name: car::oneway::6m未満 期間C
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 57800 ]
+      - [ nigatako, tomakomai-higashi, 49000 ]
+      - [ akitako, tomakomai-higashi, 41000 ]
+      - [ tsuruga, nigatako, 32000 ]
+      - [ nigatako, akitako, 19000 ]
+      - [ tsuruga, akitako, 42500 ]
+  - name: car::oneway::6m未満 期間D
+    note: "運転手込"
+    fares:
+      - [ tsuruga, tomakomai-higashi, 59400 ]
+      - [ nigatako, tomakomai-higashi, 52000 ]
+      - [ akitako, tomakomai-higashi, 43500 ]
+      - [ tsuruga, nigatako, 34000 ]
+      - [ nigatako, akitako, 20500 ]
+      - [ tsuruga, akitako, 45500 ]
+  - name: bicycle::oneway::期間A
+    fares:
+      - [ tsuruga, tomakomai-higashi, 3600 ]
+      - [ nigatako, tomakomai-higashi, 2400 ]
+      - [ akitako, tomakomai-higashi, 1800 ]
+      - [ tsuruga, nigatako, 1800 ]
+      - [ nigatako, akitako, 1200 ]
+      - [ tsuruga, akitako, 2400 ]
+  - name: bicycle::oneway::期間B
+    fares:
+      - [ tsuruga, tomakomai-higashi, 3800 ]
+      - [ nigatako, tomakomai-higashi, 2400 ]
+      - [ akitako, tomakomai-higashi, 1800 ]
+      - [ tsuruga, nigatako, 2000 ]
+      - [ nigatako, akitako, 1400 ]
+      - [ tsuruga, akitako, 2600 ]
+  - name: bicycle::oneway::期間C
+    fares:
+      - [ tsuruga, tomakomai-higashi, 3800 ]
+      - [ nigatako, tomakomai-higashi, 2600 ]
+      - [ akitako, tomakomai-higashi, 2000 ]
+      - [ tsuruga, nigatako, 2000 ]
+      - [ nigatako, akitako, 1400 ]
+      - [ tsuruga, akitako, 2800 ]
+  - name: bicycle::oneway::期間D
+    fares:
+      - [ tsuruga, tomakomai-higashi, 4000 ]
+      - [ nigatako, tomakomai-higashi, 2600 ]
+      - [ akitako, tomakomai-higashi, 2000 ]
+      - [ tsuruga, nigatako, 2200 ]
+      - [ nigatako, akitako, 1400 ]
+      - [ tsuruga, akitako, 3000 ]
+  - name: moto::oneway::原付自転車 期間A
+    fares:
+      - [ tsuruga, tomakomai-higashi, 12000 ]
+      - [ nigatako, tomakomai-higashi, 9000 ]
+      - [ akitako, tomakomai-higashi, 7000 ]
+      - [ tsuruga, nigatako, 6300 ]
+      - [ nigatako, akitako, 4500 ]
+      - [ tsuruga, akitako, 9000 ]
+  - name: moto::oneway::原付自転車 期間B
+    fares:
+      - [ tsuruga, tomakomai-higashi, 13000 ]
+      - [ nigatako, tomakomai-higashi, 11000 ]
+      - [ akitako, tomakomai-higashi, 8000 ]
+      - [ tsuruga, nigatako, 6900 ]
+      - [ nigatako, akitako, 5000 ]
+      - [ tsuruga, akitako, 9600 ]
+  - name: moto::oneway::原付自転車 期間C
+    fares:
+      - [ tsuruga, tomakomai-higashi, 15500 ]
+      - [ nigatako, tomakomai-higashi, 13000 ]
+      - [ akitako, tomakomai-higashi, 10000 ]
+      - [ tsuruga, nigatako, 9300 ]
+      - [ nigatako, akitako, 6000 ]
+      - [ tsuruga, akitako, 11000 ]
+  - name: moto::oneway::原付自転車 期間D
+    fares:
+      - [ tsuruga, tomakomai-higashi, 16500 ]
+      - [ nigatako, tomakomai-higashi, 13500 ]
+      - [ akitako, tomakomai-higashi, 11000 ]
+      - [ tsuruga, nigatako, 9600 ]
+      - [ nigatako, akitako, 6500 ]
+      - [ tsuruga, akitako, 11500 ]
+  - name: moto::oneway::二輪自動車 期間A
+    fares:
+      - [ tsuruga, tomakomai-higashi, 21500 ]
+      - [ nigatako, tomakomai-higashi, 15000 ]
+      - [ akitako, tomakomai-higashi, 11000 ]
+      - [ tsuruga, nigatako, 10000 ]
+      - [ nigatako, akitako, 6500 ]
+      - [ tsuruga, akitako, 15500 ]
+  - name: moto::oneway::二輪自動車 期間B
+    fares:
+      - [ tsuruga, tomakomai-higashi, 24500 ]
+      - [ nigatako, tomakomai-higashi, 18000 ]
+      - [ akitako, tomakomai-higashi, 13000 ]
+      - [ tsuruga, nigatako, 11000 ]
+      - [ nigatako, akitako, 7000 ]
+      - [ tsuruga, akitako, 18000 ]
+  - name: moto::oneway::二輪自動車 期間C
+    fares:
+      - [ tsuruga, tomakomai-higashi, 28000 ]
+      - [ nigatako, tomakomai-higashi, 23500 ]
+      - [ akitako, tomakomai-higashi, 16000 ]
+      - [ tsuruga, nigatako, 13000 ]
+      - [ nigatako, akitako, 9000 ]
+      - [ tsuruga, akitako, 21500 ]
+  - name: moto::oneway::二輪自動車 期間D
+    fares:
+      - [ tsuruga, tomakomai-higashi, 32000 ]
+      - [ nigatako, tomakomai-higashi, 24500 ]
+      - [ akitako, tomakomai-higashi, 16500 ]
+      - [ tsuruga, nigatako, 13500 ]
+      - [ nigatako, akitako, 9500 ]
+      - [ tsuruga, akitako, 23000 ]
 notes:
-  - 2026年9月19日苫小牧東港発の南行便、9月21日敦賀発の北行便は臨時運休
   - 予約センター 0570-002-921（9:00〜17:45、土日祝を除く）
-  - 2026年9月30日出港便まで：北行（敦賀発）は毎週月曜日運航、南行（苫小牧東港発）は毎週土曜日運航、所要時間は北行31時間15分・南行34時間
-  - 2026年10月1日出港便より：北行（敦賀発）は火・木・日曜日運航、南行（苫小牧東港発）は火・木・土曜日運航、所要時間は北行46時間15分・南行34時間30分
-  - 2026年10月1日ダイヤ改正後、敦賀→秋田・苫小牧東港まで乗船の場合は新潟で一時下船可（新潟停泊 約16時間半）
-  - 2026年10月1日出港の北行き便は、船舶繰りのため新潟22:30始発で運航（敦賀発なし）
-  - 2026年10月1日より敦賀発着の連絡バス運航開始：乗船時 JR敦賀駅16:00発→敦賀フェリーターミナル（18:30出港日のみ）、下船後 敦賀フェリーターミナル6:20発→JR敦賀駅（6:00入港日のみ）
+  - 通常ダイヤは北行（敦賀発）が火・木・日曜日運航、南行（苫小牧東港発）が火・木・土曜日運航。所要時間は北行46時間15分・南行34時間30分
+  - 通常ダイヤの北行は新潟で一時下船可（敦賀→秋田・苫小牧東港の乗船客、新潟停泊 約16時間半）。ドック期間ダイヤは一時下船不可
+  - 年末年始の運休：敦賀発 2026年12月31日・2027年1月3日・7日、苫小牧東港発 2026年12月31日・2027年1月5日・9日
+  - 2027年1月12日〜3月31日出港便はドック期間ダイヤ。敦賀発は月曜9:30発、苫小牧東港発敦賀行は主に土曜（敦賀着は翌々5:30）。ほかの日は新潟〜秋田〜苫小牧東港間のみ運航
+  - 2027年2月11日〜4月2日は新潟〜苫小牧東港の直行便も運航（新潟12:00発→翌4:30着、苫小牧東港16:45発→翌9:15着）
+  - 2027年4月1日苫小牧東港発の南行は新潟止まり
+  - 運航日は2027年4月10日出港便まで反映（以降は未発表）。整備・荒天などで変わる場合あり
+  - 2027年1月1日は予約センター・フェリーターミナルがすべて休業
+  - 敦賀発着の連絡バス：乗船時 JR敦賀駅16:00発→敦賀フェリーターミナル（18:30出港日のみ）、下船後 敦賀フェリーターミナル6:20発→JR敦賀駅（6:00入港日のみ）
+  - 2026年12月1日以降出港の全便で無人車航送（車両のみの航送）サービス終了
   - 使用船舶 らいらっく / ゆうかり（旅客定員846名、18,229トン）
 ports:
-  tsuruga: [ 136.073, 35.678 ]
-  nigatako: [ 139.061461, 37.931032 ]
+  tsuruga: [ 136.072425, 35.678243 ]
+  nigatako/yamanoshita: [ 139.068434, 37.938177 ]
   akitako: [ 140.058593, 39.75496 ]
   tomakomai-higashi: [ 141.819, 42.61 ]
 coords:
-  - - [ 136.073, 35.678 ]
-    - [ 136.07283, 35.67787 ]
-    - [ 136.0578, 35.67533 ]
-    - [ 136.05037, 35.68333 ]
-    - [ 136.06389, 35.71108 ]
-    - [ 136.06069, 35.77596 ]
-    - [ 135.97948, 35.85271 ]
-    - [ 135.92234, 35.97223 ]
-    - [ 136.06971, 36.30412 ]
-    - [ 136.68892, 37.36544 ]
-    - [ 137.15755, 37.54697 ]
-    - [ 138.31869, 37.77073 ]
-    - [ 139.01583, 37.98567 ]
-    - [ 139.07786, 37.98586 ]
-    - [ 139.08077, 37.97426 ]
-    - [ 139.07207, 37.96282 ]
-    - [ 139.0663, 37.94631 ]
-    - [ 139.06565, 37.94049 ]
-    - [ 139.06791, 37.93812 ]
-    - [ 139.069226, 37.936909 ]
-    - [ 139.06791, 37.93812 ]
-    - [ 139.06599, 37.94048 ]
-    - [ 139.06669, 37.9462 ]
-    - [ 139.0727, 37.96251 ]
-    - [ 139.0901, 37.98478 ]
-    - [ 139.97348, 39.78366 ]
-    - [ 140.00136, 39.78612 ]
-    - [ 140.03354, 39.76157 ]
-    - [ 140.05261, 39.75769 ]
-    - [ 140.05816, 39.75455 ]
-    - [ 140.059, 39.755 ]
-    - [ 140.05816, 39.75455 ]
-    - [ 140.05291, 39.75843 ]
-    - [ 140.03447, 39.76299 ]
-    - [ 140.00215, 39.7887 ]
-    - [ 139.72323, 39.82155 ]
-    - [ 139.62597, 39.94406 ]
-    - [ 139.79805, 40.65481 ]
-    - [ 140.3201, 41.31616 ]
-    - [ 140.90009, 41.62103 ]
-    - [ 141.24173, 41.74541 ]
-    - [ 141.77163, 42.58281 ]
-    - [ 141.79951, 42.59158 ]
-    - [ 141.81979, 42.61135 ]
+  - - [ 136.072425, 35.678243 ]
+    - [ 136.07263, 35.67828 ]
+    - [ 136.07263, 35.67801 ]
+    - [ 136.0716, 35.67745 ]
+    - [ 136.0661, 35.67633 ]
+    - [ 136.05786, 35.67564 ]
+    - [ 136.05649, 35.67591 ]
+    - [ 136.05512, 35.67633 ]
+    - [ 136.05443, 35.67675 ]
+    - [ 136.05237, 35.67856 ]
+    - [ 136.05168, 35.67954 ]
+    - [ 136.05048, 35.68177 ]
+    - [ 136.04997, 35.684 ]
+    - [ 136.05168, 35.69292 ]
+    - [ 136.05529, 35.70631 ]
+    - [ 136.05632, 35.71188 ]
+    - [ 136.05666, 35.713 ]
+    - [ 136.05786, 35.72526 ]
+    - [ 136.05855, 35.7353 ]
+    - [ 136.05855, 35.73753 ]
+    - [ 136.05872, 35.73864 ]
+    - [ 136.05855, 35.74198 ]
+    - [ 136.05855, 35.74463 ]
+    - [ 136.05838, 35.74533 ]
+    - [ 136.05838, 35.74644 ]
+    - [ 136.05803, 35.74937 ]
+    - [ 136.05889, 35.74979 ]
+    - [ 136.04782, 35.77437 ]
+    - [ 136.03958, 35.78997 ]
+    - [ 136.00388, 35.82338 ]
+    - [ 135.91599, 35.88126 ]
+    - [ 135.88028, 35.91686 ]
+    - [ 135.87479, 35.92798 ]
+    - [ 135.85281, 35.97467 ]
+    - [ 135.85281, 35.98356 ]
+    - [ 135.85831, 36.02356 ]
+    - [ 136.16318, 36.86754 ]
+    - [ 136.18515, 36.92245 ]
+    - [ 136.34995, 37.36033 ]
+    - [ 136.39114, 37.47595 ]
+    - [ 136.72348, 38.01239 ]
+    - [ 136.7482, 38.03187 ]
+    - [ 136.79214, 38.0535 ]
+    - [ 136.82236, 38.06431 ]
+    - [ 136.9075, 38.08377 ]
+    - [ 136.92947, 38.08593 ]
+    - [ 136.96518, 38.09026 ]
+    - [ 136.99814, 38.09026 ]
+    - [ 137.08603, 38.08809 ]
+    - [ 137.13547, 38.07728 ]
+    - [ 137.17667, 38.06647 ]
+    - [ 137.2728, 38.02321 ]
+    - [ 137.41013, 37.92362 ]
+    - [ 137.68478, 37.70664 ]
+    - [ 137.75894, 37.6523 ]
+    - [ 137.81937, 37.61967 ]
+    - [ 137.84958, 37.60879 ]
+    - [ 137.89078, 37.60009 ]
+    - [ 137.95944, 37.59356 ]
+    - [ 138.05557, 37.59356 ]
+    - [ 138.16544, 37.60444 ]
+    - [ 138.2341, 37.61532 ]
+    - [ 138.32474, 37.6349 ]
+    - [ 138.44009, 37.67404 ]
+    - [ 138.50876, 37.70664 ]
+    - [ 138.64609, 37.787 ]
+    - [ 138.80539, 37.88894 ]
+    - [ 138.85208, 37.91278 ]
+    - [ 138.90427, 37.93878 ]
+    - [ 138.9895, 37.97133 ]
+    - [ 138.99259, 37.97377 ]
+    - [ 139.0161, 37.98108 ]
+    - [ 139.01662, 37.98108 ]
+    - [ 139.02795, 37.98324 ]
+    - [ 139.02864, 37.98324 ]
+    - [ 139.03584, 37.98392 ]
+    - [ 139.03722, 37.98378 ]
+    - [ 139.04752, 37.98338 ]
+    - [ 139.06468, 37.9804 ]
+    - [ 139.06983, 37.97918 ]
+    - [ 139.0755, 37.97729 ]
+    - [ 139.07653, 37.97648 ]
+    - [ 139.07704, 37.97553 ]
+    - [ 139.07704, 37.97499 ]
+    - [ 139.0767, 37.97364 ]
+    - [ 139.0767, 37.97323 ]
+    - [ 139.07447, 37.96958 ]
+    - [ 139.07241, 37.96552 ]
+    - [ 139.07069, 37.96146 ]
+    - [ 139.06486, 37.94427 ]
+    - [ 139.06486, 37.94251 ]
+    - [ 139.06589, 37.93939 ]
+    - [ 139.06674, 37.93844 ]
+    - [ 139.06726, 37.93804 ]
+    - [ 139.06829, 37.93804 ]
+    - [ 139.068434, 37.938177 ]
+  - - [ 139.068434, 37.938177 ]
+    - [ 139.06829, 37.93804 ]
+    - [ 139.06726, 37.93804 ]
+    - [ 139.06589, 37.93939 ]
+    - [ 139.06503, 37.94183 ]
+    - [ 139.06486, 37.94278 ]
+    - [ 139.06486, 37.94427 ]
+    - [ 139.06983, 37.95888 ]
+    - [ 139.07035, 37.96078 ]
+    - [ 139.07413, 37.96917 ]
+    - [ 139.0743, 37.96931 ]
+    - [ 139.07739, 37.97445 ]
+    - [ 139.07996, 37.97972 ]
+    - [ 139.08305, 37.98825 ]
+    - [ 139.08545, 38.0011 ]
+    - [ 139.0858, 38.00881 ]
+    - [ 139.09378, 38.03836 ]
+    - [ 139.15146, 38.5836 ]
+    - [ 139.17343, 38.86217 ]
+    - [ 139.21188, 39.27798 ]
+    - [ 139.21463, 39.33324 ]
+    - [ 139.21738, 39.36085 ]
+    - [ 139.21738, 39.3842 ]
+    - [ 139.22012, 39.38845 ]
+    - [ 139.22562, 39.44362 ]
+    - [ 139.22836, 39.45634 ]
+    - [ 139.24484, 39.47967 ]
+    - [ 139.26407, 39.49874 ]
+    - [ 139.28055, 39.51358 ]
+    - [ 139.36569, 39.57923 ]
+    - [ 139.47556, 39.6406 ]
+    - [ 139.57993, 39.685 ]
+    - [ 139.72549, 39.72303 ]
+    - [ 139.80515, 39.73993 ]
+    - [ 139.93973, 39.7526 ]
+    - [ 139.96539, 39.75399 ]
+    - [ 139.96573, 39.75425 ]
+    - [ 140.03423, 39.76309 ]
+    - [ 140.03972, 39.76125 ]
+    - [ 140.04624, 39.75979 ]
+    - [ 140.04985, 39.75887 ]
+    - [ 140.05345, 39.75729 ]
+    - [ 140.05654, 39.75504 ]
+    - [ 140.05826, 39.75478 ]
+    - [ 140.058593, 39.75496 ]
+  - - [ 140.058593, 39.75496 ]
+    - [ 140.05826, 39.75478 ]
+    - [ 140.05654, 39.75504 ]
+    - [ 140.05397, 39.75702 ]
+    - [ 140.04951, 39.759 ]
+    - [ 140.03903, 39.76151 ]
+    - [ 140.03629, 39.7623 ]
+    - [ 139.98136, 39.76365 ]
+    - [ 139.96711, 39.76164 ]
+    - [ 139.96522, 39.76019 ]
+    - [ 139.87656, 39.76949 ]
+    - [ 139.81613, 39.78005 ]
+    - [ 139.78317, 39.78427 ]
+    - [ 139.75571, 39.7906 ]
+    - [ 139.69528, 39.80537 ]
+    - [ 139.63486, 39.82225 ]
+    - [ 139.57169, 39.84545 ]
+    - [ 139.53873, 39.86232 ]
+    - [ 139.46732, 39.91079 ]
+    - [ 139.42062, 39.95923 ]
+    - [ 139.37668, 40.01394 ]
+    - [ 139.34372, 40.06021 ]
+    - [ 139.32175, 40.11064 ]
+    - [ 139.32175, 40.15264 ]
+    - [ 139.34372, 40.29105 ]
+    - [ 139.36844, 40.47516 ]
+    - [ 139.39316, 40.64418 ]
+    - [ 139.42886, 40.70459 ]
+    - [ 139.45908, 40.75038 ]
+    - [ 139.49203, 40.79614 ]
+    - [ 139.52774, 40.84187 ]
+    - [ 139.57718, 40.9021 ]
+    - [ 139.62662, 40.9519 ]
+    - [ 139.65958, 40.97886 ]
+    - [ 139.70352, 41.01617 ]
+    - [ 140.19791, 41.26852 ]
+    - [ 140.31876, 41.33248 ]
+    - [ 140.43961, 41.39432 ]
+    - [ 140.50003, 41.42728 ]
+    - [ 140.6813, 41.51578 ]
+    - [ 140.74173, 41.54662 ]
+    - [ 140.86258, 41.60209 ]
+    - [ 140.98343, 41.64316 ]
+    - [ 141.04385, 41.66163 ]
+    - [ 141.10428, 41.68419 ]
+    - [ 141.2059, 41.73545 ]
+    - [ 141.24161, 41.76209 ]
+    - [ 141.26633, 41.79486 ]
+    - [ 141.75462, 42.55795 ]
+    - [ 141.75548, 42.55795 ]
+    - [ 141.75616, 42.55883 ]
+    - [ 141.76406, 42.57122 ]
+    - [ 141.7723, 42.58361 ]
+    - [ 141.77402, 42.58475 ]
+    - [ 141.77659, 42.58576 ]
+    - [ 141.77711, 42.58576 ]
+    - [ 141.78432, 42.58677 ]
+    - [ 141.78964, 42.58778 ]
+    - [ 141.79513, 42.58993 ]
+    - [ 141.80114, 42.59372 ]
+    - [ 141.80234, 42.59461 ]
+    - [ 141.80972, 42.60143 ]
+    - [ 141.81693, 42.60901 ]
+    - [ 141.8183, 42.61002 ]
+    - [ 141.81899, 42.61002 ]
     - [ 141.819, 42.61 ]
-stops: [tsuruga, nigatako, akitako, tomakomai-higashi]
+  - - [ 139.068434, 37.938177 ]
+    - [ 139.06829, 37.93804 ]
+    - [ 139.06726, 37.93804 ]
+    - [ 139.06589, 37.93939 ]
+    - [ 139.06503, 37.94183 ]
+    - [ 139.06486, 37.94278 ]
+    - [ 139.06486, 37.94427 ]
+    - [ 139.06983, 37.95888 ]
+    - [ 139.07035, 37.96078 ]
+    - [ 139.07413, 37.96917 ]
+    - [ 139.0743, 37.96931 ]
+    - [ 139.07739, 37.97445 ]
+    - [ 139.07996, 37.97972 ]
+    - [ 139.08305, 37.98825 ]
+    - [ 139.08442, 37.99582 ]
+    - [ 139.08563, 38.00151 ]
+    - [ 139.08563, 38.00583 ]
+    - [ 139.09378, 38.03836 ]
+    - [ 139.14047, 38.47402 ]
+    - [ 139.22836, 39.46694 ]
+    - [ 139.38492, 40.59414 ]
+    - [ 139.39316, 40.64001 ]
+    - [ 139.41238, 40.67751 ]
+    - [ 139.45908, 40.75246 ]
+    - [ 139.54697, 40.86887 ]
+    - [ 139.57443, 40.89794 ]
+    - [ 139.61014, 40.93738 ]
+    - [ 139.70078, 41.0141 ]
+    - [ 140.14297, 41.23961 ]
+    - [ 140.25009, 41.29741 ]
+    - [ 140.66208, 41.50755 ]
+    - [ 140.82413, 41.58361 ]
+    - [ 140.85159, 41.59799 ]
+    - [ 140.90927, 41.61852 ]
+    - [ 140.99442, 41.64521 ]
+    - [ 141.10153, 41.68214 ]
+    - [ 141.2059, 41.73545 ]
+    - [ 141.24161, 41.76209 ]
+    - [ 141.29654, 41.83785 ]
+    - [ 141.45035, 42.08497 ]
+    - [ 141.75445, 42.55795 ]
+    - [ 141.75548, 42.55795 ]
+    - [ 141.75616, 42.55883 ]
+    - [ 141.76406, 42.57122 ]
+    - [ 141.7723, 42.58361 ]
+    - [ 141.77402, 42.58475 ]
+    - [ 141.77659, 42.58576 ]
+    - [ 141.77711, 42.58576 ]
+    - [ 141.78432, 42.58677 ]
+    - [ 141.78964, 42.58778 ]
+    - [ 141.79513, 42.58993 ]
+    - [ 141.80114, 42.59372 ]
+    - [ 141.80234, 42.59461 ]
+    - [ 141.80972, 42.60143 ]
+    - [ 141.81693, 42.60901 ]
+    - [ 141.8183, 42.61002 ]
+    - [ 141.81899, 42.61002 ]
+    - [ 141.819, 42.61 ]
+stops: [tsuruga, nigatako/yamanoshita, akitako, tomakomai-higashi]
 timetables:
-  normal:
-    name: 通常ダイヤ（〜2026年9月30日出港便）
-    voyages:
-      - name: 北行
-        stops: [09:30, [21:30, 22:30], [1:05:05, 1:06:15], 1:16:45]
-        schedule:
-          "2026-09-21": false
-          isMonday: true
-          "*": false
-      - name: 南行
-        stops: [2:05:30, [1:15:30, 1:16:30], [1:07:35, 1:08:35], 19:30]
-        schedule:
-          "2026-09-19": false
-          isSaturday: true
-          "*": false
   dia2026-10:
-    name: 新ダイヤ（2026年10月1日出港便〜）
+    name: 通常ダイヤ
     voyages:
       - name: 北行
         stops: [18:30, [1:06:00, 1:22:30], [2:05:05, 2:06:15], 2:16:45]
         schedule:
-          "2026-10-01": false
+          "2026-12-31": false
+          "2027-01-03": false
+          "2027-01-07": false
+          "2027-04-01": false
+          "2027-04-04": false
           isTuesday: true
           isThursday: true
           isSunday: true
           "*": false
-      - name: 北行（10月1日新潟始発）
+      - name: 北行（新潟始発）
         stops: [null, "22:30", ["1:05:05", "1:06:15"], "1:16:45"]
         schedule:
-          "2026-10-01": true
+          "2027-04-02": true
+          "2027-04-05": true
           "*": false
       - name: 南行
         stops: [2:06:00, [1:15:30, 1:17:30], [1:07:35, 1:08:35], 19:30]
         schedule:
+          "2026-12-31": false
+          "2027-01-05": false
+          "2027-01-09": false
+          "2027-04-01": false
           isTuesday: true
           isThursday: true
           isSaturday: true
           "*": false
+      - name: 南行（新潟止）
+        stops: [null, 1:15:30, [1:07:35, 1:08:35], 19:30]
+        schedule:
+          "2027-04-01": true
+          "*": false
+      - name: 北行 直行（新潟→苫小牧東港）
+        stops: [null, "12:00", null, "1:04:30"]
+        schedule:
+          "2027-04-01": true
+          "*": false
+      - name: 南行 直行（苫小牧東港→新潟）
+        stops: [null, "1:09:15", null, "16:45"]
+        schedule:
+          "2027-04-02": true
+          "*": false
+  dock2027-01:
+    name: ドック期間ダイヤ（2027年1月12日〜3月31日出港便）
+    voyages:
+      - name: 北行（敦賀発）
+        stops: [09:30, [21:30, 22:30], [1:05:05, 1:06:15], 1:16:45]
+        schedule:
+          "2027-02-01": false
+          "2027-02-15": false
+          "2027-03-01": false
+          "2027-03-22": false
+          isMonday: true
+          "*": false
+      - name: 北行（新潟始発）
+        stops: [null, 22:30, [1:05:05, 1:06:15], 1:16:45]
+        schedule:
+          "2027-02-01": true
+          "2027-02-15": true
+          "2027-03-01": true
+          "2027-03-22": true
+          isWednesday: true
+          isFriday: true
+          "*": false
+      - name: 南行（敦賀行）
+        stops: [2:05:30, [1:15:30, 1:16:30], [1:07:35, 1:08:35], 19:30]
+        schedule:
+          "2027-01-19": true
+          "2027-01-30": false
+          "2027-02-13": false
+          "2027-02-27": false
+          "2027-03-20": false
+          isSaturday: true
+          "*": false
+      - name: 南行（新潟止）
+        stops: [null, 1:15:30, [1:07:35, 1:08:35], 19:30]
+        schedule:
+          "2027-01-19": false
+          "2027-01-30": true
+          "2027-02-13": true
+          "2027-02-27": true
+          "2027-03-20": true
+          isTuesday: true
+          isThursday: true
+          "*": false
+      - name: 北行 直行（新潟→苫小牧東港）
+        stops: [null, "12:00", null, "1:04:30"]
+        schedule:
+          "2027-02-11": true
+          "2027-02-13": true
+          "2027-02-16": true
+          "2027-02-18": true
+          "2027-02-20": true
+          "2027-02-23": true
+          "2027-02-25": true
+          "2027-02-27": true
+          "2027-03-02": true
+          "2027-03-04": true
+          "2027-03-06": true
+          "2027-03-09": true
+          "2027-03-11": true
+          "2027-03-13": true
+          "2027-03-16": true
+          "2027-03-18": true
+          "2027-03-20": true
+          "2027-03-23": true
+          "2027-03-25": true
+          "2027-03-27": true
+          "2027-03-30": true
+          "*": false
+      - name: 南行 直行（苫小牧東港→新潟）
+        stops: [null, "1:09:15", null, "16:45"]
+        schedule:
+          "2027-02-12": true
+          "2027-02-15": true
+          "2027-02-17": true
+          "2027-02-19": true
+          "2027-02-22": true
+          "2027-02-24": true
+          "2027-02-26": true
+          "2027-03-01": true
+          "2027-03-03": true
+          "2027-03-05": true
+          "2027-03-08": true
+          "2027-03-10": true
+          "2027-03-12": true
+          "2027-03-15": true
+          "2027-03-17": true
+          "2027-03-19": true
+          "2027-03-22": true
+          "2027-03-24": true
+          "2027-03-26": true
+          "2027-03-29": true
+          "2027-03-31": true
+          "*": false
 schedule:
-  "2026-10-01..2099-12-31": dia2026-10
-  "*": normal
-flags: [national]
+  "2027-01-12..2027-03-31": dock2027-01
+  "*": dia2026-10
+flags: [ferry, national]

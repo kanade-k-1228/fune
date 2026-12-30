@@ -4,6 +4,7 @@ color: "#d92d26"
 source:
   - https://www.city.kure.lg.jp/soshiki/28/kouro-mikado.html
   - https://www.city.kure.lg.jp/uploaded/attachment/52184.pdf
+  - https://www.city.kure.lg.jp/soshiki/28/keieikenzen.html
 fare:
   - 大人 130円 / 小人 70円
   - 回数券（11枚綴り）大人 1,300円
@@ -16,16 +17,22 @@ notes:
   - 荒天時は運休の場合あり
   - "問い合わせ: 斎島汽船 0823-68-2215"
 ships:
-  - 第八同栄丸
+  - みかど
 ports:
   sankakujima: [ 132.819, 34.19063 ]
   kubi: [ 132.83164, 34.18796 ]
 coords:
   - - [ 132.819, 34.19063 ]
-    - [ 132.819, 34.19063 ]
-    - [ 132.81958, 34.19021 ]
-    - [ 132.82845, 34.18784 ]
-    - [ 132.83164, 34.18796 ]
+    - [ 132.81962, 34.19017 ]
+    - [ 132.82142, 34.18964 ]
+    - [ 132.8276, 34.188 ]
+    - [ 132.82765, 34.18797 ]
+    - [ 132.82876, 34.1879 ]
+    - [ 132.82992, 34.18811 ]
+    - [ 132.83018, 34.18815 ]
+    - [ 132.83044, 34.18815 ]
+    - [ 132.83052, 34.18818 ]
+    - [ 132.83164, 34.18797 ]
     - [ 132.83164, 34.18796 ]
 stops: [ sankakujima, kubi ]
 timetables:
@@ -52,6 +59,8 @@ timetables:
     name: 1月1日運休
     voyages: []
 schedule:
-  "2026-01-01": closed
+  nthMonth(1):
+    nthDay(1): closed
+    "*": normal
   "*": normal
-flags: [ regional ]
+flags: [ ferry, regional ]

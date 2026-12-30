@@ -3,70 +3,106 @@ route: 阿寒湖まりも桟橋〜チュウルイ島
 color: "#26bbd9"
 source:
   - https://www.akankisen.com/exBoat1.html
+  - https://www.akankisen.com/pdfs/leaf.pdf
+  - https://www.akankisen.com/pdfs/lakesideMap.pdf
 notes:
   - 運航期間：4月15日〜11月30日（4月15日〜30日は不定期運行、要問合せ）
-  - まりもの里桟橋発着、幸運の森桟橋（5分後出発）経由で湖を一周（約18km・約85分）
-  - チュウルイ島のマリモ展示観察センターに約15分停泊
+  - まりもの里桟橋発着で湖を一周（約18km、マリモ観覧を含み約85分。帰着は出航の約85分後）
+  - 幸運の森桟橋からも乗船可（まりもの里桟橋の5分後に出航し、5分早く帰着）
+  - 全便がチュウルイ島のマリモ展示観察センターに約15分停泊（島の着発時刻は公式に公表がないため、時刻表では「──」表示）
   - TEL：0154-67-2511（阿寒観光汽船株式会社）
   - 所在地：〒085-0467 北海道釧路市阿寒町阿寒湖温泉1丁目5番20号
 fare:
   - 大人 2,700円（団体 2,370円）
   - 小児 1,390円（団体 1,230円）
 ports:
-  akan-ko-marimo-sambashi: [ 144.107, 43.447 ]
-  akan-ko-churui-to: [ 144.097, 43.46 ]
+  akan-ko-marimo-sambashi: [ 144.098353, 43.434551 ]
+  akan-ko-churui-to: [ 144.107909, 43.470162 ]
 coords:
-  - - [ 144.107, 43.447 ]
-    - [ 144.097, 43.46 ]
-stops: [ akan-ko-marimo-sambashi, akan-ko-churui-to ]
+  - - [ 144.098353, 43.434551 ]
+    - [ 144.09777, 43.43549 ]
+    - [ 144.09692, 43.43754 ]
+    - [ 144.09709, 43.4377 ]
+    - [ 144.10151, 43.43873 ]
+    - [ 144.10241, 43.43888 ]
+    - [ 144.10481, 43.43888 ]
+    - [ 144.10558, 43.43832 ]
+    - [ 144.10554, 43.43829 ]
+    - [ 144.11528, 43.43692 ]
+    - [ 144.11734, 43.43598 ]
+    - [ 144.12657, 43.4381 ]
+    - [ 144.13142, 43.43764 ]
+    - [ 144.12172, 43.4401 ]
+    - [ 144.1137, 43.44652 ]
+    - [ 144.10919, 43.45237 ]
+    - [ 144.10644, 43.46932 ]
+    - [ 144.10666, 43.46957 ]
+    - [ 144.10696, 43.46982 ]
+    - [ 144.10722, 43.47004 ]
+    - [ 144.1076, 43.46997 ]
+    - [ 144.10769, 43.46997 ]
+    - [ 144.10794, 43.47016 ]
+    - [ 144.107909, 43.470162 ]
+  - - [ 144.107909, 43.470162 ]
+    - [ 144.10797, 43.47014 ]
+    - [ 144.10728, 43.46971 ]
+    - [ 144.09921, 43.4393 ]
+    - [ 144.09681, 43.43756 ]
+    - [ 144.09792, 43.43482 ]
+    - [ 144.09835, 43.43457 ]
+    - [ 144.098353, 43.434551 ]
+stops: [ akan-ko-marimo-sambashi, akan-ko-churui-to, akan-ko-marimo-sambashi ]
 timetables:
   dia0:
     name: 通常ダイヤ（5月〜10月20日）
     voyages:
       - name: 1便
-        stops: [ "08:00", null ]
+        stops: [ "08:00", null, "09:25" ]
       - name: 2便
-        stops: [ "09:00", null ]
+        stops: [ "09:00", null, "10:25" ]
       - name: 3便
-        stops: [ "10:00", null ]
+        stops: [ "10:00", null, "11:25" ]
       - name: 4便
-        stops: [ "11:00", null ]
+        stops: [ "11:00", null, "12:25" ]
       - name: 5便
-        stops: [ "13:00", null ]
+        stops: [ "13:00", null, "14:25" ]
       - name: 6便
-        stops: [ "14:00", null ]
+        stops: [ "14:00", null, "15:25" ]
       - name: 7便
-        stops: [ "15:00", null ]
+        stops: [ "15:00", null, "16:25" ]
       - name: 8便
-        stops: [ "16:00", null ]
+        stops: [ "16:00", null, "17:25" ]
   dia1:
     name: 秋季ダイヤ（10月21日〜11月10日）
     voyages:
       - name: 1便
-        stops: [ "08:00", null ]
+        stops: [ "08:00", null, "09:25" ]
       - name: 2便
-        stops: [ "09:00", null ]
+        stops: [ "09:00", null, "10:25" ]
       - name: 3便
-        stops: [ "10:00", null ]
+        stops: [ "10:00", null, "11:25" ]
       - name: 4便
-        stops: [ "11:00", null ]
+        stops: [ "11:00", null, "12:25" ]
       - name: 5便
-        stops: [ "13:00", null ]
+        stops: [ "13:00", null, "14:25" ]
       - name: 6便
-        stops: [ "14:00", null ]
+        stops: [ "14:00", null, "15:25" ]
       - name: 7便
-        stops: [ "15:00", null ]
+        stops: [ "15:00", null, "16:25" ]
   dia2:
     name: 晩秋ダイヤ（11月11日〜30日）
     voyages:
       - name: 1便
-        stops: [ "09:00", null ]
+        stops: [ "09:00", null, "10:25" ]
       - name: 2便
-        stops: [ "11:00", null ]
+        stops: [ "11:00", null, "12:25" ]
       - name: 3便
-        stops: [ "13:00", null ]
+        stops: [ "13:00", null, "14:25" ]
       - name: 4便
-        stops: [ "15:00", null ]
+        stops: [ "15:00", null, "16:25" ]
+  april:
+    name: 4月（4/14まで運休、4/15〜30は不定期運航・時刻は要問合せ）
+    voyages: []
   closed:
     name: 冬季運休（12月1日〜4月14日）
     voyages: []
@@ -75,8 +111,31 @@ schedule:
   nthMonth(1): closed
   nthMonth(2): closed
   nthMonth(3): closed
-  "2027-04-01..2027-04-14": closed
-  "2026-10-21..2026-11-10": dia1
-  "2026-11-11..2026-11-30": dia2
+  nthMonth(4): april
+  nthMonth(10):
+    nthDay(21): dia1
+    nthDay(22): dia1
+    nthDay(23): dia1
+    nthDay(24): dia1
+    nthDay(25): dia1
+    nthDay(26): dia1
+    nthDay(27): dia1
+    nthDay(28): dia1
+    nthDay(29): dia1
+    nthDay(30): dia1
+    nthDay(31): dia1
+    "*": dia0
+  nthMonth(11):
+    nthDay(1): dia1
+    nthDay(2): dia1
+    nthDay(3): dia1
+    nthDay(4): dia1
+    nthDay(5): dia1
+    nthDay(6): dia1
+    nthDay(7): dia1
+    nthDay(8): dia1
+    nthDay(9): dia1
+    nthDay(10): dia1
+    "*": dia2
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger, seasonal ]

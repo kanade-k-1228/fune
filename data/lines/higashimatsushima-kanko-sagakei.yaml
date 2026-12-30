@@ -4,10 +4,11 @@ color: "#d99826"
 source:
   - https://higashimatsushima-kanko.com/pleasure_boat/
 fare:
-  - 大人（中学生以上）片道 750 円
-  - 小児（小学生）片道 400 円
+  - adult::oneway::750円（中学生以上）
+  - child::oneway::400円（小学生）
 notes:
-  - 松島〜奥松島定期便は毎週日曜日のみ運航（往復1便）
+  - 2026年8月現在、松島〜奥松島の定期航路は運休中（公式サイト掲載。理由・再開時期の記載なし。下記時刻表は運休前のもの）
+  - 松島〜奥松島定期便は毎週日曜日のみ運航（往復1便、所要25〜35分、到着時刻は前後する場合あり）。臨時便の予約も相談可
   - 平日は前日までの完全予約制（大人3名以上で運航）
   - 嵯峨渓外海コースは乗合遊覧（定期時刻表なし、大人2,000円/小児1,500円）
   - 奥松島遊覧船案内所 TEL 0225-88-3997（8:30〜17:00 年中無休）
@@ -17,10 +18,14 @@ ships:
   - 嵯峨みらい
 ports:
   matsushima-senzuihama: [ 141.0651, 38.3683 ]
-  okumatsushima-kawahara: [ 141.0363, 38.3879 ]
+  okumatsushima-kawahara: [ 141.149366, 38.342384 ]
 coords:
   - - [ 141.0651, 38.3683 ]
-    - [ 141.0363, 38.3879 ]
+    - [ 141.07651, 38.36229 ]
+    - [ 141.13428, 38.35334 ]
+    - [ 141.14672, 38.34378 ]
+    - [ 141.14938, 38.34243 ]
+    - [ 141.149366, 38.342384 ]
 stops: [ matsushima-senzuihama, okumatsushima-kawahara ]
 timetables:
   normal:
@@ -36,4 +41,4 @@ timetables:
 schedule:
   isSunday: normal
   "*": closed
-flags: [ regional ]
+flags: [ regional, suspend, passenger ]

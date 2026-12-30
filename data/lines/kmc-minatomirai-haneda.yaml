@@ -3,27 +3,39 @@ color: "#a926d9"
 route: みなとみらいぷかりさん橋〜羽田空港船着場
 source:
   - https://reservedcruise.com/yokohama-cruise/teikibin/
-  - https://www.gotokyo.org/shuun/jp/course/015.html
+  - https://reservedcruise.com/yokohama-cruise/
 fare:
-  - 大人 片道3,500円
-  - 大人 往復7,000円
-  - 小学生 片道2,000円
-  - 小学生 往復4,000円
-  - 未就学児 大人1名につき1名無料（2名以上は小学生料金）
+  - adult::oneway::3,500円
+  - adult::round::7,000円
+  - child::oneway::2,000円（小学生）
+  - child::round::4,000円（小学生）
+  - infant::無料（未就学児、大人1名につき1名。2名以上は小学生料金）
 notes:
   - ケーエムシーコーポレーション運航（MM⇔羽田ジェットライン）
-  - 月2回程度・日曜日のみ運航（要予約）
+  - 月2回程度・日曜日のみ運航（Web予約可。当日券は各乗船桟橋で出航15分前ごろから販売）
+  - 公表済みの運航日：2027年1月10日（以降の運航日は前月1日前後に公表・販売開始）
   - 所要約90分
+  - 悪天候や羽田空港船着場周辺の潮汐の影響により欠航となる場合あり
   - TEL 045-290-8377
   - 運休判断は昼便が前日18時まで、夕便が当日12時までに決定
 ships:
   - ジェットセイラー
 ports:
-  minatomirai-pukarisan: [ 139.638458, 35.458347 ]
-  haneda-funatsukiba: [ 139.761663, 35.54468 ]
+  minatomirai-pukarisan: [ 139.638418, 35.458304 ]
+  haneda-funatsukiba: [ 139.76145, 35.54433 ]
 coords:
-  - - [ 139.638458, 35.458347 ]
-    - [ 139.761663, 35.54468 ]
+  - - [ 139.638418, 35.458304 ]
+    - [ 139.69172, 35.47217 ]
+    - [ 139.70228, 35.48077 ]
+    - [ 139.70365, 35.48168 ]
+    - [ 139.74897, 35.50683 ]
+    - [ 139.7494, 35.50844 ]
+    - [ 139.74828, 35.51969 ]
+    - [ 139.75335, 35.52451 ]
+    - [ 139.76476, 35.53436 ]
+    - [ 139.76708, 35.53673 ]
+    - [ 139.76141, 35.54434 ]
+    - [ 139.76145, 35.54433 ]
 stops: [ minatomirai-pukarisan, haneda-funatsukiba ]
 timetables:
   normal:
@@ -33,4 +45,10 @@ timetables:
         stops: [ "10:30", "12:00" ]
       - name: 羽田発
         stops: [ "16:45", "18:15" ]
-flags: [ regional ]
+  closed:
+    name: 運航日以外（日曜のみ月2回程度運航）
+    voyages: []
+schedule:
+  "2027-01-10": normal
+  "*": closed
+flags: [ passenger, regional ]

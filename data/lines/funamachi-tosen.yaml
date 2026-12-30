@@ -17,18 +17,19 @@ notes:
   - 船町側発着所：大阪市大正区船町1丁目3-117
   - 詰所電話（鶴町側）：06-6551-6158
   - 運航管理：建設局西部方面管理事務所河川・渡船管理事務所 06-6536-5295
-  - 1日平均利用者数 約175人（令和6年度）
+  - 1日平均利用者数 約178人（令和7年度）
 ships:
   - ふなづる
   - しおかぜ
 ports:
-  funamachi-tosemba: [ 135.458039, 34.6332 ]
-  tsurumachi-tosemba: [ 135.458006, 34.6327 ]
+  funamachi-tosemba: [ 135.457998, 34.632683 ]
+  tsurumachi-tosemba: [ 135.458025, 34.63319 ]
 coords:
-  - - [ 135.458039, 34.6332 ]
-    - [ 135.45803, 34.63318 ]
-    - [ 135.45801, 34.63271 ]
-    - [ 135.458006, 34.6327 ]
+  - - [ 135.457998, 34.632683 ]
+    - [ 135.45797, 34.63291 ]
+    - [ 135.45801, 34.63312 ]
+    - [ 135.45801, 34.63319 ]
+    - [ 135.458025, 34.63319 ]
 stops: [ funamachi-tosemba, tsurumachi-tosemba ]
 timetables:
   normal:
@@ -241,8 +242,18 @@ timetables:
         stops: [ 20:22, 20:20 ]
       - name: 20:40発
         stops: [ 20:42, 20:40 ]
+  closed:
+    name: 年始休航（1/1〜1/3）
+    voyages: []
 schedule:
+  nthMonth(1):
+    nthDay(1): closed
+    nthDay(2): closed
+    nthDay(3): closed
+    isHoliday: weekend
+    isWeekend: weekend
+    "*": normal
   isHoliday: weekend
   isWeekend: weekend
   "*": normal
-flags: [ regional ]
+flags: [ regional, passenger ]

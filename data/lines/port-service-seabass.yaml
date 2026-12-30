@@ -2,21 +2,41 @@ name: 横浜シーバス
 color: "#d9265b"
 route: 横浜駅東口〜ハンマーヘッド〜ピア赤レンガ〜山下公園
 source:
-  - https://www.yokohama-cruising.jp/contents/seabass.html
-  - https://yokohama-cruising.jp/seabass/
+  - https://yokohama-cruising.jp/seabass/timetable/
+  - https://yokohama-cruising.jp/seabass/faq/
+  - https://yokohama-cruising.jp/operation/000345.php
+  - https://yokohama-cruising.jp/operation/000297.php
+  - https://yokohama-cruising.jp/operation/000352.php
 fare:
-  - 横浜駅東口⇔ハンマーヘッド 大人 1,300円 / 小児 650円
-  - 横浜駅東口⇔ピア赤レンガ 大人 1,300円 / 小児 650円
-  - 横浜駅東口⇔山下公園 大人 1,500円 / 小児 750円
-  - ハンマーヘッド⇔ピア赤レンガ 大人 1,000円 / 小児 500円
-  - ハンマーヘッド⇔山下公園 大人 1,300円 / 小児 650円
-  - ピア赤レンガ⇔山下公園 大人 1,300円 / 小児 650円
   - 小児は3歳〜小学生。2歳以下は大人1名につき1名まで無料
+  - 障がい者手帳をお持ちの本人と介助者1名は半額
+fareTables:
+  - name: adult
+    fares:
+      - [ yokohama-bayquarter, hammerhead-pier, 1300 ]
+      - [ yokohama-bayquarter, pier-akarenga, 1300 ]
+      - [ yokohama-bayquarter, yamashita-koen, 1500 ]
+      - [ hammerhead-pier, pier-akarenga, 1000 ]
+      - [ hammerhead-pier, yamashita-koen, 1300 ]
+      - [ pier-akarenga, yamashita-koen, 1300 ]
+  - name: child
+    fares:
+      - [ yokohama-bayquarter, hammerhead-pier, 650 ]
+      - [ yokohama-bayquarter, pier-akarenga, 650 ]
+      - [ yokohama-bayquarter, yamashita-koen, 750 ]
+      - [ hammerhead-pier, pier-akarenga, 500 ]
+      - [ hammerhead-pier, yamashita-koen, 650 ]
+      - [ pier-akarenga, yamashita-koen, 650 ]
 notes:
   - 横浜港の水上バス（横浜駅東口は横浜ベイクォーター発着）
   - 便によりハンマーヘッド寄港なし（HH無）またはピア赤レンガ寄港なし（赤無）あり
   - 一部便は直行（横浜駅東口〜山下公園）
-  - 所要時間 横浜駅東口〜ハンマーヘッド 約10分、〜ピア赤レンガ 約15分、〜山下公園 約25分
+  - 所要時間 横浜駅東口〜ハンマーヘッド 約15分、ハンマーヘッド〜ピア赤レンガ 約10分、ピア赤レンガ〜山下公園 約10分、横浜駅東口〜山下公園の直行便 約20分
+  - 時刻表の公式掲載は各乗り場の出航時刻のみ。終点の時刻は公式の所要時間などから算出した目安（寄港を飛ばす区間は推定）
+  - 2026-12-26〜2027-01-15は土日祝も2隻ダイヤ（平日ダイヤ）で運航
+  - 2027-01-01は11時台から運航し、ハンマーヘッドは終日発着なし（元日専用の時刻表は未公表。2隻ダイヤからハンマーヘッド寄港と11時前の便を除いて表示）
+  - 2027-01-12〜03-19の平日は冬期ダイヤ（17時台終了）。詳細時刻は未公表のため、平日ダイヤから18時以降の便を除いて表示
+  - 2026-12-28〜30は18:15ピア赤レンガ発と18:20ハンマーヘッド発が運休、18:00横浜駅東口発は山下公園直行、18:00山下公園発はピア赤レンガ止まり
   - 運航 Y Cruise 株式会社 代表 TEL 045-662-6125
   - 横浜駅東口乗り場 TEL 045-453-7047
   - ハンマーヘッド乗り場 TEL 045-307-4815
@@ -28,248 +48,274 @@ ships:
   - シーバス5号
   - シーバスACE
 ports:
-  yokohama-bayquarter: [ 139.6321, 35.4699 ]
-  hammerhead-pier: [ 139.6453, 35.4572 ]
-  pier-akarenga: [ 139.6476, 35.4564 ]
-  yamashita-koen: [ 139.6538, 35.4481 ]
+  yokohama-bayquarter: [ 139.627126, 35.46594 ]
+  hammerhead-pier: [ 139.642341, 35.455247 ]
+  pier-akarenga: [ 139.644918, 35.452249 ]
+  yamashita-koen: [ 139.651245, 35.446049 ]
 coords:
-  - - [ 139.6321, 35.4699 ]
-    - [ 139.62713, 35.46592 ]
-    - [ 139.62805, 35.46556 ]
-    - [ 139.63066, 35.46694 ]
-    - [ 139.6319, 35.4673 ]
-    - [ 139.63274, 35.46678 ]
-    - [ 139.63359, 35.46488 ]
-    - [ 139.63495, 35.46447 ]
-    - [ 139.63912, 35.46447 ]
-    - [ 139.64313, 35.46197 ]
-    - [ 139.64431, 35.45788 ]
-    - [ 139.64229, 35.45529 ]
-    - [ 139.6453, 35.4572 ]
-  - - [ 139.6453, 35.4572 ]
-    - [ 139.64504, 35.45214 ]
-    - [ 139.648, 35.45583 ]
-    - [ 139.64747, 35.45764 ]
-    - [ 139.64586, 35.45873 ]
-    - [ 139.64431, 35.45788 ]
-    - [ 139.64229, 35.45529 ]
-    - [ 139.6476, 35.4564 ]
-  - - [ 139.6476, 35.4564 ]
-    - [ 139.64504, 35.45214 ]
-    - [ 139.648, 35.45583 ]
-    - [ 139.65043, 35.45595 ]
-    - [ 139.65254, 35.4534 ]
-    - [ 139.65265, 35.4479 ]
-    - [ 139.65122, 35.44612 ]
-    - [ 139.6538, 35.4481 ]
+  - - [ 139.627126, 35.46594 ]
+    - [ 139.62741, 35.4659 ]
+    - [ 139.63132, 35.46701 ]
+    - [ 139.6323, 35.46687 ]
+    - [ 139.63411, 35.46541 ]
+    - [ 139.63823, 35.46397 ]
+    - [ 139.63853, 35.46373 ]
+    - [ 139.64338, 35.45852 ]
+    - [ 139.64338, 35.45607 ]
+    - [ 139.64235, 35.45523 ]
+    - [ 139.642341, 35.455247 ]
+  - - [ 139.642341, 35.455247 ]
+    - [ 139.64548, 35.45786 ]
+    - [ 139.64586, 35.45779 ]
+    - [ 139.64689, 35.45716 ]
+    - [ 139.64977, 35.45317 ]
+    - [ 139.65174, 35.44688 ]
+    - [ 139.65157, 35.44646 ]
+    - [ 139.65127, 35.44621 ]
+    - [ 139.65119, 35.44611 ]
+    - [ 139.65123, 35.44604 ]
+    - [ 139.651245, 35.446049 ]
+  - - [ 139.627126, 35.46594 ]
+    - [ 139.62745, 35.4659 ]
+    - [ 139.63127, 35.46701 ]
+    - [ 139.6323, 35.46687 ]
+    - [ 139.63411, 35.46541 ]
+    - [ 139.63913, 35.46348 ]
+    - [ 139.64707, 35.45702 ]
+    - [ 139.64492, 35.45226 ]
+    - [ 139.644918, 35.452249 ]
+  - - [ 139.644918, 35.452249 ]
+    - [ 139.64878, 35.45384 ]
+    - [ 139.64956, 35.45345 ]
+    - [ 139.64977, 35.45328 ]
+    - [ 139.65174, 35.44688 ]
+    - [ 139.65166, 35.44653 ]
+    - [ 139.65127, 35.44621 ]
+    - [ 139.65119, 35.44611 ]
+    - [ 139.65123, 35.44604 ]
+    - [ 139.651245, 35.446049 ]
+  - - [ 139.642341, 35.455247 ]
+    - [ 139.64548, 35.45786 ]
+    - [ 139.64586, 35.45779 ]
+    - [ 139.64689, 35.45716 ]
+    - [ 139.64707, 35.45702 ]
+    - [ 139.64492, 35.45226 ]
+    - [ 139.644918, 35.452249 ]
+  - - [ 139.627126, 35.46594 ]
+    - [ 139.62754, 35.4659 ]
+    - [ 139.6314, 35.46701 ]
+    - [ 139.6323, 35.46687 ]
+    - [ 139.63411, 35.46541 ]
+    - [ 139.6387, 35.46383 ]
+    - [ 139.64805, 35.45621 ]
+    - [ 139.64977, 35.45328 ]
+    - [ 139.65174, 35.44688 ]
+    - [ 139.65174, 35.4466 ]
+    - [ 139.65127, 35.44621 ]
+    - [ 139.65119, 35.44611 ]
+    - [ 139.65123, 35.44604 ]
+    - [ 139.651245, 35.446049 ]
 stops: [ yokohama-bayquarter, hammerhead-pier, pier-akarenga, yamashita-koen ]
 timetables:
   dia0:
-    name: 平日ダイヤ
+    name: 平日ダイヤ（2隻）
     voyages:
       - name: 横浜駅東口発 1便 (赤無)
-        stops: [ "10:30", null, null, null ]
+        stops: [ "10:30", "10:50", null, "11:00" ]
       - name: 横浜駅東口発 2便 (HH無)
-        stops: [ "11:20", null, null, null ]
+        stops: [ "11:20", null, "11:40", "11:50" ]
       - name: 横浜駅東口発 3便 (赤無)
-        stops: [ "11:50", null, null, null ]
+        stops: [ "11:50", "12:10", null, "12:20" ]
       - name: 横浜駅東口発 4便
-        stops: [ "13:10", null, null, null ]
+        stops: [ "13:10", "13:30", "13:45", "13:55" ]
       - name: 横浜駅東口発 5便 (赤無)
-        stops: [ "14:10", null, null, null ]
+        stops: [ "14:10", "14:30", null, "14:40" ]
       - name: 横浜駅東口発 6便 (赤無)
-        stops: [ "14:45", null, null, null ]
+        stops: [ "14:45", "15:05", null, "15:15" ]
       - name: 横浜駅東口発 7便 (赤無)
-        stops: [ "15:40", null, null, null ]
+        stops: [ "15:40", "16:00", null, "16:10" ]
       - name: 横浜駅東口発 8便 (HH無)
-        stops: [ "16:10", null, null, null ]
+        stops: [ "16:10", null, "16:30", "16:40" ]
       - name: 横浜駅東口発 9便
-        stops: [ "17:00", null, null, null ]
+        stops: [ "17:00", "17:20", "17:35", "17:45" ]
       - name: 横浜駅東口発 10便 (赤無)
-        stops: [ "18:00", null, null, null ]
-      - name: ハンマーヘッド発 1便 (赤無・山下行)
-        stops: [ null, "10:50", null, null ]
-      - name: ハンマーヘッド発 2便 (赤無・山下行)
-        stops: [ null, "12:10", null, null ]
-      - name: ハンマーヘッド発 3便 (山下行)
-        stops: [ null, "13:30", null, null ]
-      - name: ハンマーヘッド発 4便 (赤無・山下行)
-        stops: [ null, "14:30", null, null ]
-      - name: ハンマーヘッド発 5便 (赤無・山下行)
-        stops: [ null, "15:05", null, null ]
-      - name: ハンマーヘッド発 6便 (赤無・山下行)
-        stops: [ null, "16:00", null, null ]
-      - name: ハンマーヘッド発 7便 (山下行)
-        stops: [ null, "17:20", null, null ]
-      - name: ハンマーヘッド発 8便 (赤無・山下行)
-        stops: [ null, "18:20", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 1便
-        stops: [ null, "11:25", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 2便
-        stops: [ null, "13:40", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 3便
-        stops: [ null, "14:20", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 4便
-        stops: [ null, "15:15", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 5便
-        stops: [ null, "16:35", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 6便
-        stops: [ null, "17:30", null, null ]
-      - name: ピア赤レンガ発 横浜駅行 1便 (HH無)
-        stops: [ null, null, "10:55", null ]
-      - name: ピア赤レンガ発 横浜駅行 2便
-        stops: [ null, null, "13:25", null ]
-      - name: ピア赤レンガ発 横浜駅行 3便 (HH無)
-        stops: [ null, null, "15:45", null ]
-      - name: ピア赤レンガ発 横浜駅行 4便
-        stops: [ null, null, "17:15", null ]
-      - name: ピア赤レンガ発 横浜駅行 5便 (HH無)
-        stops: [ null, null, "18:15", null ]
-      - name: ピア赤レンガ発 山下行 1便
-        stops: [ null, null, "11:40", null ]
-      - name: ピア赤レンガ発 山下行 2便
-        stops: [ null, null, "13:45", null ]
-      - name: ピア赤レンガ発 山下行 3便
-        stops: [ null, null, "16:30", null ]
-      - name: ピア赤レンガ発 山下行 4便
-        stops: [ null, null, "17:35", null ]
+        stops: [ "18:00", "18:20", null, "18:30" ]
       - name: 山下公園発 1便 (HH無)
-        stops: [ null, null, null, "10:40" ]
+        stops: [ "11:15", null, "10:55", "10:40" ]
       - name: 山下公園発 2便 (赤無)
-        stops: [ null, null, null, "11:10" ]
+        stops: [ "11:40", "11:25", null, "11:10" ]
       - name: 山下公園発 3便 (直行)
-        stops: [ null, null, null, "12:00" ]
+        stops: [ "12:20", null, null, "12:00" ]
       - name: 山下公園発 4便
-        stops: [ null, null, null, "13:10" ]
+        stops: [ "13:55", "13:40", "13:25", "13:10" ]
       - name: 山下公園発 5便 (赤無)
-        stops: [ null, null, null, "14:05" ]
+        stops: [ "14:35", "14:20", null, "14:05" ]
       - name: 山下公園発 6便 (赤無)
-        stops: [ null, null, null, "15:00" ]
+        stops: [ "15:30", "15:15", null, "15:00" ]
       - name: 山下公園発 7便 (HH無)
-        stops: [ null, null, null, "15:30" ]
+        stops: [ "16:05", null, "15:45", "15:30" ]
       - name: 山下公園発 8便 (赤無)
-        stops: [ null, null, null, "16:20" ]
+        stops: [ "16:50", "16:35", null, "16:20" ]
       - name: 山下公園発 9便
-        stops: [ null, null, null, "17:00" ]
+        stops: [ "17:45", "17:30", "17:15", "17:00" ]
       - name: 山下公園発 10便 (HH無)
-        stops: [ null, null, null, "18:00" ]
+        stops: [ "18:35", null, "18:15", "18:00" ]
   dia1:
-    name: 土日祝ダイヤ
+    name: 土日祝ダイヤ（3隻）
     voyages:
       - name: 横浜駅東口発 1便 (直行)
-        stops: [ "10:10", null, null, null ]
+        stops: [ "10:10", null, null, "10:30" ]
       - name: 横浜駅東口発 2便 (赤無)
-        stops: [ "10:30", null, null, null ]
+        stops: [ "10:30", "10:50", null, "11:00" ]
       - name: 横浜駅東口発 3便 (直行)
-        stops: [ "11:00", null, null, null ]
+        stops: [ "11:00", null, null, "11:20" ]
       - name: 横浜駅東口発 4便 (HH無)
-        stops: [ "11:20", null, null, null ]
+        stops: [ "11:20", null, "11:40", "11:50" ]
       - name: 横浜駅東口発 5便 (赤無)
-        stops: [ "11:50", null, null, null ]
+        stops: [ "11:50", "12:10", null, "12:20" ]
       - name: 横浜駅東口発 6便 (直行)
-        stops: [ "12:00", null, null, null ]
+        stops: [ "12:00", null, null, "12:20" ]
       - name: 横浜駅東口発 7便
-        stops: [ "13:10", null, null, null ]
+        stops: [ "13:10", "13:30", "13:45", "13:55" ]
       - name: 横浜駅東口発 8便 (直行)
-        stops: [ "13:55", null, null, null ]
+        stops: [ "13:55", null, null, "14:15" ]
       - name: 横浜駅東口発 9便 (赤無)
-        stops: [ "14:10", null, null, null ]
+        stops: [ "14:10", "14:30", null, "14:40" ]
       - name: 横浜駅東口発 10便 (赤無)
-        stops: [ "14:45", null, null, null ]
+        stops: [ "14:45", "15:05", null, "15:15" ]
       - name: 横浜駅東口発 11便 (直行)
-        stops: [ "15:10", null, null, null ]
+        stops: [ "15:10", null, null, "15:30" ]
       - name: 横浜駅東口発 12便 (赤無)
-        stops: [ "15:40", null, null, null ]
+        stops: [ "15:40", "16:00", null, "16:10" ]
       - name: 横浜駅東口発 13便 (HH無)
-        stops: [ "16:10", null, null, null ]
+        stops: [ "16:10", null, "16:30", "16:40" ]
       - name: 横浜駅東口発 14便 (直行)
-        stops: [ "16:30", null, null, null ]
+        stops: [ "16:30", null, null, "16:50" ]
       - name: 横浜駅東口発 15便
-        stops: [ "17:00", null, null, null ]
+        stops: [ "17:00", "17:20", "17:35", "17:45" ]
       - name: 横浜駅東口発 16便 (直行)
-        stops: [ "17:40", null, null, null ]
+        stops: [ "17:40", null, null, "18:00" ]
       - name: 横浜駅東口発 17便 (赤無)
-        stops: [ "18:00", null, null, null ]
-      - name: ハンマーヘッド発 1便 (赤無・山下行)
-        stops: [ null, "10:50", null, null ]
-      - name: ハンマーヘッド発 2便 (赤無・山下行)
-        stops: [ null, "12:10", null, null ]
-      - name: ハンマーヘッド発 3便 (山下行)
-        stops: [ null, "13:30", null, null ]
-      - name: ハンマーヘッド発 4便 (赤無・山下行)
-        stops: [ null, "14:30", null, null ]
-      - name: ハンマーヘッド発 5便 (赤無・山下行)
-        stops: [ null, "15:05", null, null ]
-      - name: ハンマーヘッド発 6便 (赤無・山下行)
-        stops: [ null, "16:00", null, null ]
-      - name: ハンマーヘッド発 7便 (山下行)
-        stops: [ null, "17:20", null, null ]
-      - name: ハンマーヘッド発 8便 (赤無・山下行)
-        stops: [ null, "18:20", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 1便
-        stops: [ null, "11:25", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 2便
-        stops: [ null, "13:40", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 3便
-        stops: [ null, "14:20", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 4便
-        stops: [ null, "15:15", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 5便
-        stops: [ null, "16:35", null, null ]
-      - name: ハンマーヘッド発 横浜駅行 6便
-        stops: [ null, "17:30", null, null ]
-      - name: ピア赤レンガ発 横浜駅行 1便 (HH無)
-        stops: [ null, null, "10:55", null ]
-      - name: ピア赤レンガ発 横浜駅行 2便
-        stops: [ null, null, "13:25", null ]
-      - name: ピア赤レンガ発 横浜駅行 3便 (HH無)
-        stops: [ null, null, "15:45", null ]
-      - name: ピア赤レンガ発 横浜駅行 4便
-        stops: [ null, null, "17:15", null ]
-      - name: ピア赤レンガ発 横浜駅行 5便 (HH無)
-        stops: [ null, null, "18:15", null ]
-      - name: ピア赤レンガ発 山下行 1便
-        stops: [ null, null, "11:40", null ]
-      - name: ピア赤レンガ発 山下行 2便
-        stops: [ null, null, "13:45", null ]
-      - name: ピア赤レンガ発 山下行 3便
-        stops: [ null, null, "16:30", null ]
-      - name: ピア赤レンガ発 山下行 4便
-        stops: [ null, null, "17:35", null ]
+        stops: [ "18:00", "18:20", null, "18:30" ]
       - name: 山下公園発 1便 (HH無)
-        stops: [ null, null, null, "10:40" ]
+        stops: [ "11:15", null, "10:55", "10:40" ]
       - name: 山下公園発 2便 (赤無)
-        stops: [ null, null, null, "11:10" ]
+        stops: [ "11:40", "11:25", null, "11:10" ]
       - name: 山下公園発 3便 (直行)
-        stops: [ null, null, null, "11:30" ]
+        stops: [ "11:50", null, null, "11:30" ]
       - name: 山下公園発 4便 (直行)
-        stops: [ null, null, null, "12:00" ]
+        stops: [ "12:20", null, null, "12:00" ]
       - name: 山下公園発 5便
-        stops: [ null, null, null, "13:10" ]
+        stops: [ "13:55", "13:40", "13:25", "13:10" ]
       - name: 山下公園発 6便 (直行)
-        stops: [ null, null, null, "13:25" ]
+        stops: [ "13:45", null, null, "13:25" ]
       - name: 山下公園発 7便 (赤無)
-        stops: [ null, null, null, "14:05" ]
+        stops: [ "14:35", "14:20", null, "14:05" ]
       - name: 山下公園発 8便 (直行)
-        stops: [ null, null, null, "14:30" ]
+        stops: [ "14:50", null, null, "14:30" ]
       - name: 山下公園発 9便 (赤無)
-        stops: [ null, null, null, "15:00" ]
+        stops: [ "15:30", "15:15", null, "15:00" ]
       - name: 山下公園発 10便 (HH無)
-        stops: [ null, null, null, "15:30" ]
+        stops: [ "16:05", null, "15:45", "15:30" ]
       - name: 山下公園発 11便 (直行)
-        stops: [ null, null, null, "15:50" ]
+        stops: [ "16:10", null, null, "15:50" ]
       - name: 山下公園発 12便 (赤無)
-        stops: [ null, null, null, "16:20" ]
+        stops: [ "16:50", "16:35", null, "16:20" ]
       - name: 山下公園発 13便
-        stops: [ null, null, null, "17:00" ]
+        stops: [ "17:45", "17:30", "17:15", "17:00" ]
       - name: 山下公園発 14便 (直行)
-        stops: [ null, null, null, "17:10" ]
+        stops: [ "17:30", null, null, "17:10" ]
       - name: 山下公園発 15便 (HH無)
-        stops: [ null, null, null, "18:00" ]
+        stops: [ "18:35", null, "18:15", "18:00" ]
       - name: 山下公園発 16便 (直行)
-        stops: [ null, null, null, "18:40" ]
+        stops: [ "19:00", null, null, "18:40" ]
+  winter:
+    name: 冬期平日ダイヤ（17時台終了・詳細未公表）
+    voyages:
+      - name: 横浜駅東口発 1便 (赤無)
+        stops: [ "10:30", "10:50", null, "11:00" ]
+      - name: 横浜駅東口発 2便 (HH無)
+        stops: [ "11:20", null, "11:40", "11:50" ]
+      - name: 横浜駅東口発 3便 (赤無)
+        stops: [ "11:50", "12:10", null, "12:20" ]
+      - name: 横浜駅東口発 4便
+        stops: [ "13:10", "13:30", "13:45", "13:55" ]
+      - name: 横浜駅東口発 5便 (赤無)
+        stops: [ "14:10", "14:30", null, "14:40" ]
+      - name: 横浜駅東口発 6便 (赤無)
+        stops: [ "14:45", "15:05", null, "15:15" ]
+      - name: 横浜駅東口発 7便 (赤無)
+        stops: [ "15:40", "16:00", null, "16:10" ]
+      - name: 横浜駅東口発 8便 (HH無)
+        stops: [ "16:10", null, "16:30", "16:40" ]
+      - name: 横浜駅東口発 9便
+        stops: [ "17:00", "17:20", "17:35", "17:45" ]
+      - name: 山下公園発 1便 (HH無)
+        stops: [ "11:15", null, "10:55", "10:40" ]
+      - name: 山下公園発 2便 (赤無)
+        stops: [ "11:40", "11:25", null, "11:10" ]
+      - name: 山下公園発 3便 (直行)
+        stops: [ "12:20", null, null, "12:00" ]
+      - name: 山下公園発 4便
+        stops: [ "13:55", "13:40", "13:25", "13:10" ]
+      - name: 山下公園発 5便 (赤無)
+        stops: [ "14:35", "14:20", null, "14:05" ]
+      - name: 山下公園発 6便 (赤無)
+        stops: [ "15:30", "15:15", null, "15:00" ]
+      - name: 山下公園発 7便 (HH無)
+        stops: [ "16:05", null, "15:45", "15:30" ]
+      - name: 山下公園発 8便 (赤無)
+        stops: [ "16:50", "16:35", null, "16:20" ]
+      - name: 山下公園発 9便
+        stops: [ "17:45", "17:30", "17:15", "17:00" ]
+  new-year:
+    name: 元日ダイヤ（11時台から・ハンマーヘッド抜港）
+    voyages:
+      - name: 横浜駅東口発 1便 (HH無)
+        stops: [ "11:20", null, "11:40", "11:50" ]
+      - name: 横浜駅東口発 2便 (直行)
+        stops: [ "11:50", null, null, "12:10" ]
+      - name: 横浜駅東口発 3便 (HH無)
+        stops: [ "13:10", null, "13:45", "13:55" ]
+      - name: 横浜駅東口発 4便 (直行)
+        stops: [ "14:10", null, null, "14:30" ]
+      - name: 横浜駅東口発 5便 (直行)
+        stops: [ "14:45", null, null, "15:05" ]
+      - name: 横浜駅東口発 6便 (直行)
+        stops: [ "15:40", null, null, "16:00" ]
+      - name: 横浜駅東口発 7便 (HH無)
+        stops: [ "16:10", null, "16:30", "16:40" ]
+      - name: 横浜駅東口発 8便 (HH無)
+        stops: [ "17:00", null, "17:35", "17:45" ]
+      - name: 横浜駅東口発 9便 (直行)
+        stops: [ "18:00", null, null, "18:20" ]
+      - name: 山下公園発 1便 (直行)
+        stops: [ "11:30", null, null, "11:10" ]
+      - name: 山下公園発 2便 (直行)
+        stops: [ "12:20", null, null, "12:00" ]
+      - name: 山下公園発 3便 (HH無)
+        stops: [ "13:55", null, "13:25", "13:10" ]
+      - name: 山下公園発 4便 (直行)
+        stops: [ "14:25", null, null, "14:05" ]
+      - name: 山下公園発 5便 (直行)
+        stops: [ "15:20", null, null, "15:00" ]
+      - name: 山下公園発 6便 (HH無)
+        stops: [ "16:05", null, "15:45", "15:30" ]
+      - name: 山下公園発 7便 (直行)
+        stops: [ "16:40", null, null, "16:20" ]
+      - name: 山下公園発 8便 (HH無)
+        stops: [ "17:45", null, "17:15", "17:00" ]
+      - name: 山下公園発 9便 (HH無)
+        stops: [ "18:35", null, "18:15", "18:00" ]
 schedule:
+  "2027-01-01": new-year
+  "2027-01-12..2027-01-15": winter
+  "2026-12-26..2027-01-15": dia0
+  "2027-01-16..2027-03-19":
+    isHoliday: dia1
+    isWeekend: dia1
+    "*": winter
   isHoliday: dia1
   isWeekend: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ regional, passenger ]

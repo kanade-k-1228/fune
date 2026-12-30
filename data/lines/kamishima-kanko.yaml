@@ -6,8 +6,10 @@ source:
 ships:
   - かみしま
 fare:
-  - 大人 片道 1,800円 / 往復 3,500円
-  - 子供 片道 900円 / 往復 1,700円
+  - adult::oneway::1,800円
+  - adult::round::3,500円
+  - child::oneway::900円
+  - child::round::1,700円
 notes:
   - 電話 090-1989-7423 (池田)
   - 1人で運営しているため電話に出られないことが多い
@@ -15,20 +17,50 @@ notes:
   - 伊良湖港・神島港に乗船客がいない場合や悪天候時は運航しない
   - 所要時間 約15分
 ports:
-  irako: [ 137.020237, 34.583873 ]
+  irako/higashi: [ 137.0213, 34.58435 ]
   kamishima: [ 136.980288, 34.550494 ]
 coords:
-  - - [ 137.020237, 34.583873 ]
-    - [ 137.02119, 34.58447 ]
-    - [ 137.02064, 34.58938 ]
-    - [ 137.01995, 34.58961 ]
-    - [ 136.98805, 34.56275 ]
-    - [ 136.97577, 34.55014 ]
-    - [ 136.97577, 34.5494 ]
-    - [ 136.97974, 34.55073 ]
-    - [ 136.98019, 34.55065 ]
+  - - [ 137.0213, 34.58435 ]
+    - [ 137.02058, 34.58612 ]
+    - [ 137.02153, 34.58938 ]
+    - [ 137.02067, 34.58994 ]
+    - [ 137.02041, 34.58994 ]
+    - [ 137.01964, 34.59008 ]
+    - [ 137.01938, 34.59001 ]
+    - [ 137.01835, 34.5898 ]
+    - [ 137.01775, 34.58959 ]
+    - [ 137.01732, 34.58938 ]
+    - [ 137.01423, 34.58768 ]
+    - [ 136.98127, 34.56648 ]
+    - [ 136.98024, 34.56577 ]
+    - [ 136.9793, 34.56499 ]
+    - [ 136.97835, 34.56415 ]
+    - [ 136.97758, 34.5633 ]
+    - [ 136.97672, 34.56245 ]
+    - [ 136.97612, 34.56181 ]
+    - [ 136.97604, 34.5616 ]
+    - [ 136.97535, 34.56075 ]
+    - [ 136.97355, 34.55821 ]
+    - [ 136.97209, 34.55566 ]
+    - [ 136.97175, 34.55482 ]
+    - [ 136.97132, 34.55397 ]
+    - [ 136.97106, 34.55312 ]
+    - [ 136.97097, 34.55298 ]
+    - [ 136.97089, 34.55227 ]
+    - [ 136.97072, 34.55156 ]
+    - [ 136.9708, 34.55142 ]
+    - [ 136.9708, 34.55057 ]
+    - [ 136.97114, 34.54973 ]
+    - [ 136.97166, 34.54895 ]
+    - [ 136.9726, 34.54817 ]
+    - [ 136.97278, 34.54817 ]
+    - [ 136.97338, 34.54796 ]
+    - [ 136.97449, 34.5481 ]
+    - [ 136.97595, 34.54923 ]
+    - [ 136.97827, 34.55043 ]
+    - [ 136.98033, 34.5505 ]
     - [ 136.980288, 34.550494 ]
-stops: [ irako, kamishima ]
+stops: [ irako/higashi, kamishima ]
 timetables:
   summer:
     name: 4/16〜8/31 ダイヤ
@@ -149,22 +181,42 @@ timetables:
     name: 運休日
     voyages: []
 schedule:
-  "2026-04-16..2026-08-31": summer
-  "2026-09-01..2026-10-31": spring-autumn
-  "2026-11-01..2026-11-30": november
-  "2026-12-01..2027-01-05": winter-mid
-  "2026-01-06..2026-02-28":
+  nthMonth(1):
+    nthDay(1): winter-mid
+    nthDay(2): winter-mid
+    nthDay(3): winter-mid
+    nthDay(4): winter-mid
+    nthDay(5): winter-mid
     isFriday: winter-late
     isWeekend: winter-late
     isHoliday: winter-late
     "*": closed
-  "2026-03-01..2026-04-15": spring-autumn
-  "2027-01-06..2027-02-28":
+  nthMonth(2):
     isFriday: winter-late
     isWeekend: winter-late
     isHoliday: winter-late
     "*": closed
-  "2027-03-01..2027-04-15": spring-autumn
-  "2027-04-16..2027-08-31": summer
+  nthMonth(3): spring-autumn
+  nthMonth(4):
+    nthDay(1): spring-autumn
+    nthDay(2): spring-autumn
+    nthDay(3): spring-autumn
+    nthDay(4): spring-autumn
+    nthDay(5): spring-autumn
+    nthDay(6): spring-autumn
+    nthDay(7): spring-autumn
+    nthDay(8): spring-autumn
+    nthDay(9): spring-autumn
+    nthDay(10): spring-autumn
+    nthDay(11): spring-autumn
+    nthDay(12): spring-autumn
+    nthDay(13): spring-autumn
+    nthDay(14): spring-autumn
+    nthDay(15): spring-autumn
+    "*": summer
+  nthMonth(9): spring-autumn
+  nthMonth(10): spring-autumn
+  nthMonth(11): november
+  nthMonth(12): winter-mid
   "*": summer
-flags: [ regional ]
+flags: [ regional, passenger ]

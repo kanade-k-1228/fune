@@ -3,8 +3,9 @@ route: 兼吉渡し
 color: "#d9b326"
 source:
   - https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html
+  - https://www.city.onomichi.hiroshima.jp/uploaded/life/85564_236780_misc.pdf
   - https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf
-  - https://www.ononavi.jp/playing/cruising/detail.html?detail_id=468
+  - https://www.city.onomichi.hiroshima.jp/soshiki/32/5963.html
 fare:
   - adult::oneway::100円
   - child::oneway::50円
@@ -18,7 +19,9 @@ fare:
 notes:
   - 運航：おのみち渡し船株式会社（広島県尾道市土堂二丁目10番3号 / TEL 0848-38-7761）
   - 区間：尾道（土堂）～向島（兼吉）
-  - 運航時間 6:00～22:10、5～11分間隔で運航・所要4分
+  - 運航時間 尾道（土堂）発 始発 6:05／最終 22:00（平日・日祝とも。尾道市「尾道港時刻表」2025年10月10日作成）
+  - 12月28日〜1月3日は日祝の運航ダイヤ（始発・最終は平日と同じ）
+  - 5～11分間隔で運航・所要4分
   - 車両乗船可
   - 時刻表なし（乗客の乗り込みを待って随時出航）
   - 船内現金払いのみ（電子マネー・クレジットカード不可）
@@ -26,15 +29,14 @@ ships:
   - にゅうしまなみ
   - 第一しまなみ
 ports:
-  onomichi: [ 133.193246, 34.403109 ]
-  mukaishima-kenkichi-sambashi: [ 133.17746, 34.39878 ]
+  onomichi/tsuchido: [ 133.200683, 34.406653 ]
+  mukaishima-kenkichi-sambashi: [ 133.202705, 34.405166 ]
 coords:
-  - - [ 133.19328, 34.4031 ]
-    - [ 133.19328, 34.4031 ]
-    - [ 133.19302, 34.40208 ]
-    - [ 133.18728, 34.39972 ]
-    - [ 133.17937, 34.39807 ]
-    - [ 133.17746, 34.39878 ]
-    - [ 133.17746, 34.39878 ]
-stops: [ onomichi, mukaishima-kenkichi-sambashi ]
-flags: [ regional ]
+  - - [ 133.200683, 34.406653 ]
+    - [ 133.20088, 34.40643 ]
+    - [ 133.20243, 34.40544 ]
+    - [ 133.20268, 34.40526 ]
+    - [ 133.20268, 34.40516 ]
+    - [ 133.202705, 34.405166 ]
+stops: [ onomichi/tsuchido, mukaishima-kenkichi-sambashi ]
+flags: [ regional, ferry ]

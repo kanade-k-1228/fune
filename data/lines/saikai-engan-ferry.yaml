@@ -2,66 +2,201 @@ name: 西海沿岸商船フェリー（松島〜神浦航路）「フェリー�
 color: "#26d961"
 route: 松島〜瀬戸〜池島〜神浦
 source:
+  - https://www.saryokyo.com/member/member-01.html
+  - https://www.saryokyo.com/dcms_media/other/timeses.pdf
   - https://www.city.saikai.nagasaki.jp/kurashi/kotsu/2/3947.html
-  - https://www.city.saikai.nagasaki.jp/material/files/group/5/saikaienganferi-.pdf
-  - https://www.city.saikai.nagasaki.jp/material/files/group/5/ryokakuuntinhyo.pdf
-  - https://www.city.saikai.nagasaki.jp/material/files/group/5/kousouuntinhyo.pdf
+  - https://www.city.saikai.nagasaki.jp/material/files/group/41/saikaienngannferi-jikokuhyou.pdf
+  - https://www.city.saikai.nagasaki.jp/material/files/group/41/saikaienngannryokakuunntinnhyou.pdf
 fare:
-  - 旅客運賃（フェリー・片道、大人 / 小人）
-  - 松島〜瀬戸：240円 / 120円
-  - 松島〜池島：800円 / 410円
-  - 松島〜神浦：960円 / 480円
-  - 瀬戸〜池島：650円 / 330円
-  - 瀬戸〜神浦：720円 / 360円
-  - 池島〜神浦：500円 / 250円
-  - 自動車航送運賃（瀬戸〜松島・3M未満〜12M未満：880〜8,490円、1M増す毎に1,840円加算）
-  - 自動車航送運賃（池島〜松島・3M未満〜12M未満：2,160〜14,370円、1M増す毎に2,300円加算）
-  - 自動車航送運賃（神浦〜松島・3M未満〜12M未満：3,380〜25,080円、1M増す毎に4,600円加算）
   - 自転車240円、原付（125cc以下）480円、自動二輪（126〜750cc）730円、自動二輪（750cc超）960円
-  - 身障・知的・精神障害者・介護者は5割引き
-  - 運賃改定日：令和6年10月1日施行
+  - 第1種身体障害者・知的障害者・第1級精神障害者およびその介護者の旅客運賃は5割引
+  - student::13,500円（定期券、瀬戸〜池島）
+fareTables:
+  - name: adult::oneway
+    note: "令和8年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 500 ]
+      - [ seto, konoura-saikai, 720 ]
+      - [ ikeshima, konoura-saikai, 470 ]
+  - name: child::oneway
+    note: "令和8年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 250 ]
+      - [ seto, konoura-saikai, 360 ]
+      - [ ikeshima, konoura-saikai, 240 ]
+  - name: car::oneway::3m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 1690 ]
+      - [ seto, konoura-saikai, 2540 ]
+      - [ ikeshima, konoura-saikai, 1690 ]
+  - name: car::oneway::4m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 2170 ]
+      - [ seto, konoura-saikai, 3260 ]
+      - [ ikeshima, konoura-saikai, 2170 ]
+  - name: car::oneway::5m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 2700 ]
+      - [ seto, konoura-saikai, 4050 ]
+      - [ ikeshima, konoura-saikai, 2700 ]
+  - name: car::oneway::6m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 3790 ]
+      - [ seto, konoura-saikai, 5690 ]
+      - [ ikeshima, konoura-saikai, 3790 ]
+  - name: car::oneway::7m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 4810 ]
+      - [ seto, konoura-saikai, 7220 ]
+      - [ ikeshima, konoura-saikai, 4810 ]
+  - name: car::oneway::8m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 6230 ]
+      - [ seto, konoura-saikai, 9350 ]
+      - [ ikeshima, konoura-saikai, 6230 ]
+  - name: car::oneway::9m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 7460 ]
+      - [ seto, konoura-saikai, 11190 ]
+      - [ ikeshima, konoura-saikai, 7460 ]
+  - name: car::oneway::10m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 9010 ]
+      - [ seto, konoura-saikai, 13520 ]
+      - [ ikeshima, konoura-saikai, 9010 ]
+  - name: car::oneway::11m未満
+    note: "令和6年10月1日施行"
+    fares:
+      - [ seto, ikeshima, 10590 ]
+      - [ seto, konoura-saikai, 15890 ]
+      - [ ikeshima, konoura-saikai, 10590 ]
+  - name: car::oneway::12m未満
+    note: "令和6年10月1日施行。12m以上は1mごとに瀬戸〜池島・池島〜神浦 2,300円、瀬戸〜神浦 3,450円を加算"
+    fares:
+      - [ seto, ikeshima, 12540 ]
+      - [ seto, konoura-saikai, 18810 ]
+      - [ ikeshima, konoura-saikai, 12540 ]
 notes:
   - 運航事業者：西海沿岸商船株式会社 瀬戸営業所（TEL 0959-22-0649）
-  - 「フェリーかしま」ドック時は代替ダイヤで高速船B（れぴーど または Rapid Lily）で運航。発着時刻が通常時と異なる（具体的な発着時刻は公式PDFに別掲あり。ドック期間はカレンダー化できないため timetables 未反映）
-  - 松島〜瀬戸間・瀬戸〜池島間・池島〜神浦間にそれぞれ月間15往復まで臨時運航あり
-  - 時刻表の（）内は到着時刻
+  - 2026年10月1日より松島（釜浦港）〜瀬戸間の運航を取り止め、瀬戸〜池島〜神浦で運航（松島〜瀬戸間は西海市交通船「New松島」等を利用）
+  - 2027年1月1日は元日ダイヤ（瀬戸〜池島のみ3往復、神浦には寄港しない）。1月2日から通常ダイヤ。元日の到着時刻は通常の所要時間（28分）からの目安
+  - 「フェリーかしま」のドック時は高速船「れぴーど」で代船運航（各便の出発時刻は通常と同じで、到着は早くなる。ドック期間は公表されていないため事前に確認を）
+  - 瀬戸〜池島間・池島〜神浦間にそれぞれ月間15往復まで臨時運航あり
+  - 原付を含むバイクの乗船はフェリーのみ（台数を制限する場合あり）
 ships:
   - フェリーかしま
   - れぴーど
-  - Rapid Lily
 ports:
   matsushima-saikai: [ 129.615156, 32.939997 ]
   seto: [ 129.639147, 32.936607 ]
-  ikeshima: [ 129.647363, 33.054279 ]
-  konoura-saikai: [ 129.67959, 32.880336 ]
+  ikeshima: [ 129.605438, 32.888398 ]
+  konoura-saikai: [ 129.679055, 32.880291 ]
 coords:
-  - - [ 129.615156, 32.939997 ]
-    - [ 129.639147, 32.936607 ]
-    - [ 129.647363, 33.054279 ]
-    - [ 129.67959, 32.880336 ]
+  - - [ 129.639147, 32.936607 ]
+    - [ 129.6382, 32.93727 ]
+    - [ 129.63751, 32.93864 ]
+    - [ 129.637, 32.93914 ]
+    - [ 129.6358, 32.93965 ]
+    - [ 129.63502, 32.93979 ]
+    - [ 129.63399, 32.93972 ]
+    - [ 129.63331, 32.93965 ]
+    - [ 129.63228, 32.93921 ]
+    - [ 129.63168, 32.93857 ]
+    - [ 129.63108, 32.93749 ]
+    - [ 129.63073, 32.93605 ]
+    - [ 129.63073, 32.93115 ]
+    - [ 129.63082, 32.93028 ]
+    - [ 129.63073, 32.92596 ]
+    - [ 129.63065, 32.9251 ]
+    - [ 129.63065, 32.92394 ]
+    - [ 129.62936, 32.91645 ]
+    - [ 129.62884, 32.91378 ]
+    - [ 129.6279, 32.9104 ]
+    - [ 129.62713, 32.9078 ]
+    - [ 129.62653, 32.90607 ]
+    - [ 129.62627, 32.90521 ]
+    - [ 129.62507, 32.90218 ]
+    - [ 129.62292, 32.89829 ]
+    - [ 129.62095, 32.89519 ]
+    - [ 129.61983, 32.89397 ]
+    - [ 129.61915, 32.8931 ]
+    - [ 129.61734, 32.89144 ]
+    - [ 129.61726, 32.89144 ]
+    - [ 129.6158, 32.89036 ]
+    - [ 129.6152, 32.89007 ]
+    - [ 129.61417, 32.8895 ]
+    - [ 129.61211, 32.88856 ]
+    - [ 129.60799, 32.88784 ]
+    - [ 129.6061, 32.8877 ]
+    - [ 129.60533, 32.88834 ]
+    - [ 129.60541, 32.88842 ]
+    - [ 129.605438, 32.888398 ]
+  - - [ 129.605438, 32.888398 ]
+    - [ 129.60533, 32.88834 ]
+    - [ 129.6061, 32.88777 ]
+    - [ 129.60799, 32.88784 ]
+    - [ 129.61194, 32.88856 ]
+    - [ 129.61348, 32.88856 ]
+    - [ 129.61365, 32.88849 ]
+    - [ 129.61648, 32.88849 ]
+    - [ 129.62309, 32.88813 ]
+    - [ 129.62876, 32.8877 ]
+    - [ 129.67408, 32.88243 ]
+    - [ 129.67502, 32.88222 ]
+    - [ 129.67579, 32.882 ]
+    - [ 129.67785, 32.8802 ]
+    - [ 129.67897, 32.88013 ]
+    - [ 129.67906, 32.88027 ]
+    - [ 129.679055, 32.880291 ]
 stops: [ matsushima-saikai, seto, ikeshima, konoura-saikai ]
 timetables:
   normal:
-    name: 通常ダイヤ
+    name: 通常ダイヤ（2026年10月1日施行）
     voyages:
       - name: 往路 1便
         stops: [ null, "07:05", "07:33", null ]
       - name: 復路 1便
-        stops: [ "08:35", [ "08:03", "08:20" ], "07:35", null ]
+        stops: [ null, "08:03", "07:35", null ]
       - name: 往路 2便
-        stops: [ "08:40", [ "08:50", "09:10" ], [ "09:38", "09:45" ], "10:11" ]
+        stops: [ null, "09:10", [ "09:38", "09:45" ], "10:11" ]
       - name: 復路 2便
         stops: [ null, "11:28", [ "10:56", "11:00" ], "10:30" ]
       - name: 往路 3便
         stops: [ null, "12:44", [ "13:12", "13:17" ], "13:43" ]
       - name: 復路 3便
-        stops: [ "14:57", [ "14:45", "14:47" ], [ "14:12", "14:17" ], "13:46" ]
+        stops: [ null, "14:45", [ "14:12", "14:17" ], "13:46" ]
       - name: 往路 4便
-        stops: [ "15:00", [ "15:10", "16:27" ], "16:55", null ]
+        stops: [ null, "16:27", "16:55", null ]
       - name: 復路 4便
-        stops: [ "17:50", [ "17:28", "17:40" ], "17:00", null ]
+        stops: [ null, "17:28", "17:00", null ]
       - name: 往路 5便
-        stops: [ "17:55", [ "18:05", "18:08" ], "18:36", null ]
+        stops: [ null, "18:08", "18:36", null ]
       - name: 復路 5便
         stops: [ null, "19:08", "18:40", null ]
-flags: [ regional ]
+  new-year-day:
+    name: 元日ダイヤ（2027年1月1日限り）
+    voyages:
+      - name: 往路 1便
+        stops: [ null, "07:55", "08:23", null ]
+      - name: 復路 1便
+        stops: [ null, "08:58", "08:30", null ]
+      - name: 往路 2便
+        stops: [ null, "12:20", "12:48", null ]
+      - name: 復路 2便
+        stops: [ null, "14:23", "13:55", null ]
+      - name: 往路 3便
+        stops: [ null, "16:50", "17:18", null ]
+      - name: 復路 3便
+        stops: [ null, "17:58", "17:30", null ]
+schedule:
+  "2027-01-01": new-year-day
+  "*": normal
+flags: [ ferry, regional ]

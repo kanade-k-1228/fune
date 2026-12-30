@@ -4,18 +4,60 @@ color: "#26d986"
 source:
   - https://www.town.osakikamijima.hiroshima.jp/soshiki/kensetsu/1/2/1/1308.html
 fare:
-  - 大人 白水〜生野島 120円 / 生野島〜契島 180円 / 白水〜契島 290円（片道）
-  - 小人 上記の半額
-  - 自転車 50円
-  - 原付自転車 100円
-  - 自動二輪車 150〜210円（排気量により異なる）
-  - 自動車 長さ2m以上 480〜1,600円ほか（超過分は1mごとに加算）
-  - 身体・知的・精神障がい者は5割引
+  - 小学校就学前の小児は大人1名につき1名無賃。回数券（11枚つづり）あり
+  - bicycle::50円（自転車、各区間）
+  - moto::100円（原付自転車、各区間）
+  - moto::150円（自動二輪車 125〜750cc未満、各区間）
+  - moto::210円（自動二輪車 750cc以上、各区間）
+  - 危険物運搬車両は普通券の倍額
+  - disabled::half::5割引（身体・知的・精神障がい者と、第1種・A判定・1級の介護者）
+fareTables:
+  - name: adult::oneway
+    note: 中学生以上
+    fares:
+      - [ shirami, ikunoshima, 120 ]
+      - [ ikunoshima, chikirishima, 180 ]
+      - [ shirami, chikirishima, 290 ]
+  - name: child::oneway
+    note: 1歳以上〜小学生
+    fares:
+      - [ shirami, ikunoshima, 60 ]
+      - [ ikunoshima, chikirishima, 90 ]
+      - [ shirami, chikirishima, 150 ]
+  - name: car::oneway::2m以上3m未満
+    note: 運転者1名の旅客運賃を含む
+    fares:
+      - [ shirami, ikunoshima, 480 ]
+      - [ ikunoshima, chikirishima, 600 ]
+      - [ shirami, chikirishima, 850 ]
+  - name: car::oneway::3m以上4m未満
+    note: 運転者1名の旅客運賃を含む
+    fares:
+      - [ shirami, ikunoshima, 740 ]
+      - [ ikunoshima, chikirishima, 860 ]
+      - [ shirami, chikirishima, 1220 ]
+  - name: car::oneway::4m以上5m未満
+    note: 運転者1名の旅客運賃を含む
+    fares:
+      - [ shirami, ikunoshima, 980 ]
+      - [ ikunoshima, chikirishima, 1230 ]
+      - [ shirami, chikirishima, 1720 ]
+  - name: car::oneway::5m以上6m未満
+    note: 運転者1名の旅客運賃を含む
+    fares:
+      - [ shirami, ikunoshima, 1230 ]
+      - [ ikunoshima, chikirishima, 1600 ]
+      - [ shirami, chikirishima, 2330 ]
+  - name: car::oneway::6m以上7m未満
+    note: 運転者1名の旅客運賃を含む
+    fares:
+      - [ shirami, ikunoshima, 1600 ]
+      - [ ikunoshima, chikirishima, 2090 ]
+      - [ shirami, chikirishima, 3080 ]
 notes:
   - 1日7往復
   - 所要時間 白水〜生野島 約10分 / 生野島〜契島 約15分
-  - 4便は危険物便となる場合あり
-  - 毎月第一・第三水曜日は危険物便（旅客乗船不可、祝日・盆休・年末年始除く）
+  - 毎月第一・第三水曜日の4便は危険物便となり旅客は乗船不可（その他の水曜日は普通便。祝祭日・盆休 8月13〜15日・年末年始 12月30日〜1月3日は危険物便にならない）
   - 1月1日〜3日は1・3・6・7便が運休（2・4・5便のみ運航）
   - 契島は私有地のため関係者以外上陸不可
   - 問合せ 大崎上島町建設課 0846-65-3124
@@ -24,25 +66,49 @@ ships:
 ports:
   shirami: [ 132.913355, 34.269786 ]
   ikunoshima: [ 132.913184, 34.284454 ]
-  chikirishima: [ 132.91324, 34.26973 ]
+  chikirishima: [ 132.903693, 34.298223 ]
 coords:
   - - [ 132.913355, 34.269786 ]
-    - [ 132.91331, 34.2698 ]
-    - [ 132.91315, 34.27036 ]
-    - [ 132.91372, 34.27651 ]
-    - [ 132.91149, 34.28087 ]
-    - [ 132.9118, 34.28257 ]
-    - [ 132.91317, 34.28443 ]
+    - [ 132.91307, 34.2703 ]
+    - [ 132.91307, 34.27094 ]
+    - [ 132.91316, 34.27108 ]
+    - [ 132.91367, 34.27236 ]
+    - [ 132.91376, 34.27279 ]
+    - [ 132.91376, 34.27342 ]
+    - [ 132.91324, 34.2764 ]
+    - [ 132.91204, 34.28002 ]
+    - [ 132.9117, 34.2813 ]
+    - [ 132.91152, 34.28201 ]
+    - [ 132.9117, 34.28257 ]
+    - [ 132.91187, 34.283 ]
+    - [ 132.91195, 34.28314 ]
+    - [ 132.9129, 34.28428 ]
+    - [ 132.91316, 34.28449 ]
     - [ 132.913184, 34.284454 ]
-    - [ 132.91317, 34.28443 ]
-    - [ 132.9115, 34.28266 ]
-    - [ 132.90755, 34.28062 ]
-    - [ 132.90265, 34.2822 ]
-    - [ 132.90133, 34.28789 ]
-    - [ 132.90389, 34.29441 ]
-    - [ 132.90419, 34.2975 ]
-    - [ 132.90381, 34.29814 ]
-    - [ 132.903691, 34.298232 ]
+  - - [ 132.913184, 34.284454 ]
+    - [ 132.91316, 34.28449 ]
+    - [ 132.91273, 34.28406 ]
+    - [ 132.9117, 34.28321 ]
+    - [ 132.91067, 34.2825 ]
+    - [ 132.90964, 34.28208 ]
+    - [ 132.90912, 34.28201 ]
+    - [ 132.90861, 34.28186 ]
+    - [ 132.90689, 34.28186 ]
+    - [ 132.90483, 34.28229 ]
+    - [ 132.90449, 34.28243 ]
+    - [ 132.90329, 34.28314 ]
+    - [ 132.90268, 34.28378 ]
+    - [ 132.90243, 34.28428 ]
+    - [ 132.90208, 34.28513 ]
+    - [ 132.902, 34.28555 ]
+    - [ 132.902, 34.28683 ]
+    - [ 132.90226, 34.28853 ]
+    - [ 132.90483, 34.29647 ]
+    - [ 132.90483, 34.29711 ]
+    - [ 132.90457, 34.29747 ]
+    - [ 132.90397, 34.29789 ]
+    - [ 132.9038, 34.29825 ]
+    - [ 132.903693, 34.298223 ]
 stops: [ shirami, ikunoshima, chikirishima ]
 timetables:
   normal:
@@ -51,12 +117,18 @@ timetables:
       - name: 1便（往路）
         stops: [ 06:40, 06:55, 07:15 ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 1便（復路）
         stops: [ 07:45, [ 07:35, 07:35 ], [ 07:15, 07:15 ] ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 2便（往路）
         stops: [ 07:55, 08:10, 08:30 ]
@@ -65,17 +137,37 @@ timetables:
       - name: 3便（往路・契島非寄港）
         stops: [ 09:20, 09:30, null ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 3便（復路・契島非寄港）
         stops: [ 09:45, [ 09:30, 09:35 ], null ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 4便（往路）
+        note: 第1・第3水曜日は危険物便（旅客乗船不可）
         stops: [ 13:00, 13:15, 13:35 ]
+        schedule:
+          "!isWednesday": true
+          isHoliday: true
+          nthWeek(1): false
+          nthWeek(3): false
+          "*": true
       - name: 4便（復路）
+        note: 第1・第3水曜日は危険物便（旅客乗船不可）
         stops: [ 14:05, [ 13:55, 13:55 ], [ 13:35, 13:35 ] ]
+        schedule:
+          "!isWednesday": true
+          isHoliday: true
+          nthWeek(1): false
+          nthWeek(3): false
+          "*": true
       - name: 5便（往路）
         stops: [ 15:15, 15:30, 15:50 ]
       - name: 5便（復路）
@@ -83,21 +175,33 @@ timetables:
       - name: 6便（往路）
         stops: [ 16:30, 16:45, 17:05 ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 6便（復路）
         stops: [ 17:35, [ 17:25, 17:25 ], [ 17:05, 17:05 ] ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 7便（往路）
         stops: [ 17:40, 17:55, 18:15 ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
       - name: 7便（復路）
         stops: [ 18:45, [ 18:35, 18:35 ], [ 18:15, 18:15 ] ]
         schedule:
-          "2026-01-01..2026-01-03": false
+          "!nthMonth(1)": true
+          nthDay(1): false
+          nthDay(2): false
+          nthDay(3): false
           "*": true
-flags: [ regional ]
+flags: [ regional, ferry ]

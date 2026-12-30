@@ -5,29 +5,81 @@ source:
   - https://www.hakonenavi.jp/hakone-kankosen/
   - https://www.hakonenavi.jp/transportation/ticket/ship/
   - https://www.hakonenavi.jp/faq/
+  - https://www.hakonenavi.jp/transportation/station/togendai/
+  - https://www.hakonenavi.jp/groupnews/18062/
+  - https://www.hakonenavi.jp/groupnews/18103/
 fare:
-  - "片道 桃源台〜箱根町: 大人 600円 / 小児 300円"
-  - "片道 桃源台〜元箱根 / 元箱根〜箱根町: 大人 1,700円 / 小児 850円"
-  - "往復 (3港共通): 大人 3,000円 / 小児 1,300円"
-  - 特別船室は別途追加料金
+  - "adult::round::3,000円"
+  - "child::round::1,300円"
+fareTables:
+  - name: adult::oneway
+    fares:
+      - [ hakone-sekisho-ato, motohakone, 600 ]
+      - [ mizuumi-shiri-minato, hakone-sekisho-ato, 1700 ]
+      - [ mizuumi-shiri-minato, motohakone, 1700 ]
+  - name: child::oneway
+    note: "小学生"
+    fares:
+      - [ hakone-sekisho-ato, motohakone, 300 ]
+      - [ mizuumi-shiri-minato, hakone-sekisho-ato, 850 ]
+      - [ mizuumi-shiri-minato, motohakone, 850 ]
+  - name: adult::oneway::特別船室の追加料金
+    fares:
+      - [ hakone-sekisho-ato, motohakone, 240 ]
+      - [ mizuumi-shiri-minato, hakone-sekisho-ato, 800 ]
+      - [ mizuumi-shiri-minato, motohakone, 800 ]
+  - name: child::oneway::特別船室の追加料金
+    fares:
+      - [ hakone-sekisho-ato, motohakone, 120 ]
+      - [ mizuumi-shiri-minato, hakone-sekisho-ato, 400 ]
+      - [ mizuumi-shiri-minato, motohakone, 400 ]
+  - name: bicycle::oneway
+    fares:
+      - [ hakone-sekisho-ato, motohakone, 300 ]
+      - [ mizuumi-shiri-minato, hakone-sekisho-ato, 850 ]
+      - [ mizuumi-shiri-minato, motohakone, 850 ]
 notes:
   - "運航: 小田急箱根 (TEL 0460-83-6325 / 9:00〜17:00)"
-  - 所要時間 約 25〜40 分
+  - 所要時間 約 25〜35 分
   - 濃霧・強風など荒天時は出港時刻や行先変更・運航中止の場合あり
-  - 2025年10月1日に運賃改定 (片道 元箱根/桃源台間は 1,200円 → 1,700円)
+  - 2027年1月2日・3日は箱根駅伝に合わせた臨時便「駅伝応援号」を運航
+  - 2027年1月6日〜3月31日は箱根町港の改修工事（仮設建物で乗船券を販売、運航は通常どおり）
 ships:
   - ロワイヤルII
   - ビクトリー
   - クイーン芦ノ湖
 ports:
-  mizuumi-shiri-minato: [ 138.994387, 35.23685 ]
-  hakone-sekisho-ato: [ 139.024349, 35.190356 ]
-  motohakone: [ 139.029982, 35.200753 ]
+  mizuumi-shiri-minato/togendai: [ 138.994387, 35.23685 ]
+  hakone-sekisho-ato/hakonemachi: [ 139.024054, 35.19029 ]
+  motohakone/kaizokusen: [ 139.029928, 35.200999 ]
 coords:
   - - [ 138.994387, 35.23685 ]
-    - [ 139.024349, 35.190356 ]
-    - [ 139.029982, 35.200753 ]
-stops: [ mizuumi-shiri-minato, hakone-sekisho-ato, motohakone ]
+    - [ 138.99435, 35.23682 ]
+    - [ 139.0037, 35.20716 ]
+    - [ 139.02421, 35.1904 ]
+    - [ 139.02404, 35.19026 ]
+    - [ 139.024054, 35.19029 ]
+  - - [ 139.024054, 35.19029 ]
+    - [ 139.02394, 35.19024 ]
+    - [ 139.02372, 35.19042 ]
+    - [ 139.02308, 35.19606 ]
+    - [ 139.0263, 35.19901 ]
+    - [ 139.02964, 35.20115 ]
+    - [ 139.0299, 35.20115 ]
+    - [ 139.02994, 35.20104 ]
+    - [ 139.029928, 35.200999 ]
+  - - [ 138.994387, 35.23685 ]
+    - [ 138.99435, 35.23682 ]
+    - [ 139.00035, 35.21775 ]
+    - [ 139.01143, 35.2087 ]
+    - [ 139.01958, 35.20429 ]
+    - [ 139.02095, 35.20387 ]
+    - [ 139.02173, 35.20387 ]
+    - [ 139.02233, 35.20337 ]
+    - [ 139.02267, 35.20316 ]
+    - [ 139.02997, 35.20106 ]
+    - [ 139.029928, 35.200999 ]
+stops: [ mizuumi-shiri-minato/togendai, hakone-sekisho-ato/hakonemachi, motohakone/kaizokusen ]
 timetables:
   normal:
     name: 通常ダイヤ（3月20日〜11月30日）
@@ -63,8 +115,6 @@ timetables:
       - name: 下り 14便
         note: 7月26日〜8月25日のみ運航。箱根町港止まり
         schedule:
-          "2025-07-26..2025-08-25": true
-          "2026-07-26..2026-08-25": true
           "2027-07-26..2027-08-25": true
           "*": false
         stops: [ 17:35, 18:00, null ]
@@ -96,8 +146,6 @@ timetables:
       - name: 上り 13便
         note: 7月26日〜8月25日のみ運航。下り12便の続行で桃源台港まで延長
         schedule:
-          "2025-07-26..2025-08-25": true
-          "2026-07-26..2026-08-25": true
           "2027-07-26..2027-08-25": true
           "*": false
         stops: [ 17:30, 17:05, null ]
@@ -122,7 +170,7 @@ timetables:
         note: 元箱根港経由箱根町港行（経由順が通常と逆）
         stops: [ 15:40, 16:20, [ 16:05, 16:10 ] ]
       - name: 下り 9便
-        note: 桃源台港から箱根町港へ直行（元箱根港は経由しない）
+        note: 箱根町港止まり
         stops: [ 16:15, 16:40, null ]
       - name: 上り 1便
         note: 始発は箱根町港。元箱根港は経由せず桃源台港へ直行
@@ -144,9 +192,56 @@ timetables:
         stops: [ 15:35, null, 15:10 ]
       - name: 上り 9便
         stops: [ 16:10, null, 15:45 ]
+      - name: 駅伝応援号 下り1
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 09:30, 10:00, null ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 下り2
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 11:15, 11:45, null ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 下り3
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 11:35, 12:05, null ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 下り4
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 12:25, 12:55, null ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 上り1
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 14:40, 14:00, 14:10 ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 上り2
+        note: 1月2日のみ運航（駅伝応援号）
+        stops: [ 15:05, 14:25, 14:35 ]
+        schedule:
+          "2027-01-02": true
+          "*": false
+      - name: 駅伝応援号 下り早朝
+        note: 1月3日のみ運航（駅伝応援号）
+        stops: [ 07:00, 07:30, null ]
+        schedule:
+          "2027-01-03": true
+          "*": false
+      - name: 駅伝応援号 上り早朝
+        note: 1月3日のみ運航（駅伝応援号）
+        stops: [ 08:50, 08:20, null ]
+        schedule:
+          "2027-01-03": true
+          "*": false
 schedule:
-  "2025-12-01..2026-03-19": winter
   "2026-12-01..2027-03-19": winter
   "2027-12-01..2028-03-19": winter
   "*": normal
-flags: [ regional ]
+flags: [ passenger, regional ]

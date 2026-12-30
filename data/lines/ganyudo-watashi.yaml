@@ -4,44 +4,84 @@ color: "#cfd926"
 source:
   - https://numazukanko.jp/spot/10027
   - https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/ganyudo.htm
+  - https://www.city.numazu.shizuoka.jp/shisei/pr/press/pdf/2025/20260313_1.pdf
+  - https://numazutravel.com/news/%E6%88%91%E5%85%A5%E9%81%93%E3%81%AE%E6%B8%A1%E3%81%97%E3%81%AE%E8%88%9F%E9%81%8B%E8%A1%8C%E7%8A%B6%E6%B3%81%E3%80%802025%E5%B9%B45%E6%9C%8824%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E3%81%AF%EF%BC%8A/
 fare:
   - 中学生以上 100円
   - 小学生 50円
 notes:
   - 定員12名（ライフジャケット着用必須、幼児は保護者同伴）
   - 季節運航（春季3月下旬〜5月下旬、夏季7月中旬〜下旬、秋季9月中旬〜11月下旬）土日祝のみ
+  - 2027年の運航日は未発表（本データは例年の期間のうち4・5・10・11月の土日祝を運航として表示。3月下旬・7月中旬〜下旬・9月中旬以降の運航日は公式で要確認）
+  - 定時便は我入道発 9:00・10:30・13:30・15:00、あゆみ橋発 9:25・10:55・13:55・15:25（沼津港経由。乗船客がいなければ直通）。沼津港で乗る場合は備え付けの旗を振る
   - 6月・8月・12月・1月・2月および運航月の平日は運休
-  - 沼津港〜我入道間は9:00〜17:00（11月は16:00まで）随時運航（旗を振って呼ぶ）
+  - 沼津港〜我入道間は9:00〜17:00（11月は16:00まで）随時運航
   - 荒天時欠航あり
   - 沼津我入道漁業協同組合 TEL 055-931-1395
   - 沼津観光協会 TEL 055-964-1300
 ports:
   ayumi-bashi: [ 138.859939, 35.098047 ]
   numazu-ko-watashi: [ 138.860343, 35.081424 ]
-  ganyudo-noriba: [ 138.861310, 35.079970 ]
+  ganyudo-noriba: [ 138.86131, 35.07997 ]
 coords:
   - - [ 138.859939, 35.098047 ]
-    - [ 138.860343, 35.081424 ]
+    - [ 138.86004, 35.09798 ]
+    - [ 138.85888, 35.09479 ]
+    - [ 138.85888, 35.09001 ]
+    - [ 138.86, 35.08791 ]
+    - [ 138.86167, 35.08397 ]
+    - [ 138.86176, 35.08274 ]
+    - [ 138.86159, 35.08127 ]
+    - [ 138.86133, 35.08 ]
     - [ 138.86131, 35.07997 ]
 stops: [ ayumi-bashi, numazu-ko-watashi, ganyudo-noriba ]
 timetables:
   normal:
     name: 定時ダイヤ
     voyages:
-      - name: 我入道行き 1便
-        stops: [ "09:00", null, "09:20" ]
       - name: あゆみ橋行き 1便
-        stops: [ "09:25", null, "09:50" ]
-      - name: 我入道行き 2便
-        stops: [ "10:30", null, "10:50" ]
+        note: 我入道発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "09:20", null, "09:00" ]
+      - name: 我入道行き 1便
+        note: あゆみ橋発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "09:25", null, "09:45" ]
       - name: あゆみ橋行き 2便
-        stops: [ "10:55", null, "11:20" ]
-      - name: 我入道行き 3便
-        stops: [ "13:30", null, "13:50" ]
+        note: 我入道発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "10:50", null, "10:30" ]
+      - name: 我入道行き 2便
+        note: あゆみ橋発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "10:55", null, "11:15" ]
       - name: あゆみ橋行き 3便
-        stops: [ "13:55", null, "14:20" ]
-      - name: 我入道行き 4便
-        stops: [ "15:00", null, "15:20" ]
+        note: 我入道発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "13:50", null, "13:30" ]
+      - name: 我入道行き 3便
+        note: あゆみ橋発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "13:55", null, "14:15" ]
       - name: あゆみ橋行き 4便
-        stops: [ "15:25", null, "15:50" ]
-flags: [ regional, seasonal ]
+        note: 我入道発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "15:20", null, "15:00" ]
+      - name: 我入道行き 4便
+        note: あゆみ橋発。着時刻は公表なし（所要約20分の目安）
+        stops: [ "15:25", null, "15:45" ]
+  closed:
+    name: 運休
+    voyages: []
+schedule:
+  nthMonth(4):
+    isWeekend: normal
+    isHoliday: normal
+    "*": closed
+  nthMonth(5):
+    isWeekend: normal
+    isHoliday: normal
+    "*": closed
+  nthMonth(10):
+    isWeekend: normal
+    isHoliday: normal
+    "*": closed
+  nthMonth(11):
+    isWeekend: normal
+    isHoliday: normal
+    "*": closed
+  "*": closed
+flags: [ passenger, regional, seasonal ]

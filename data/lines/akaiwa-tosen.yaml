@@ -12,6 +12,7 @@ notes:
   - 千代田町運営（群馬県からの受託事業）、無料の県道熊谷・館林線渡船
   - 時刻表なし（随時運航・群馬側は小屋の船頭に声かけ、埼玉側は黄色旗）
   - 増水・強風等で運航が危険な場合は運休（群馬側に赤旗）
+  - 正午〜13:00は運航休止（年末年始の特別時間の日については町の案内に記載なし）
   - 原付バイク・自動二輪車は乗船不可
   - 団体利用は事前申込必須
   - 千代田町 建設下水道課 土木管理室 0276-86-7004
@@ -20,36 +21,41 @@ ports:
   kuzuwada: [ 139.429225, 36.204953 ]
 coords:
   - - [ 139.434565, 36.20612 ]
-    - [ 139.43453, 36.20611 ]
-    - [ 139.42923, 36.205 ]
+    - [ 139.43429, 36.20607 ]
+    - [ 139.42966, 36.2051 ]
+    - [ 139.42927, 36.20503 ]
+    - [ 139.42923, 36.20496 ]
     - [ 139.429225, 36.204953 ]
 stops: [ akaiwa, kuzuwada ]
 timetables:
   spring-autumn:
-    name: 4/1〜9/30 8:45〜16:45 運航
+    name: 4/1〜9/30 8:45〜16:45 運航（12:00〜13:00休止）
     voyages: []
   winter:
-    name: 10/1〜3/31 8:45〜16:30 運航
+    name: 10/1〜3/31 8:45〜16:30 運航（12:00〜13:00休止）
     voyages: []
-  dec28-29:
-    name: 12/28〜29 8:30〜16:30 運航
+  dec28:
+    name: 12/28 8:45〜16:30 運航
     voyages: []
   short:
-    name: 12/30・1/3 9:00〜14:00 運航
+    name: 12/29・12/30・1/3 9:00〜14:00 運航
     voyages: []
-  nye:
-    name: 12/31〜1/2 9:00〜12:00 運航
+  half:
+    name: 12/31・1/2 9:00〜12:00 運航
+    voyages: []
+  closed:
+    name: 1/1 運休
     voyages: []
 schedule:
   nthMonth(12):
-    nthDay(31): nye
+    nthDay(31): half
     nthDay(30): short
-    nthDay(29): dec28-29
-    nthDay(28): dec28-29
+    nthDay(29): short
+    nthDay(28): dec28
     "*": winter
   nthMonth(1):
-    nthDay(1): nye
-    nthDay(2): nye
+    nthDay(1): closed
+    nthDay(2): half
     nthDay(3): short
     "*": winter
   nthMonth(4): spring-autumn
@@ -59,4 +65,4 @@ schedule:
   nthMonth(8): spring-autumn
   nthMonth(9): spring-autumn
   "*": winter
-flags: [ regional ]
+flags: [ regional, passenger ]

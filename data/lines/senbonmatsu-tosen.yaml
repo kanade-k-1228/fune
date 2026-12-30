@@ -4,7 +4,7 @@ color: "#d98026"
 source:
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011258.html
   - https://www.city.osaka.lg.jp/kensetsu/page/0000011278.html
-  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000011/11278/20240214unkoujikokuhyou.pdf
+  - https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000011/11278/20260819unkoujikokuhyou.pdf
 fare:
   - 無料
 notes:
@@ -21,14 +21,16 @@ ports:
   minamitsumori-gawa: [ 135.476641, 34.631645 ]
 coords:
   - - [ 135.475203, 34.633117 ]
-    - [ 135.47537, 34.63302 ]
-    - [ 135.47656, 34.63167 ]
+    - [ 135.47604, 34.63241 ]
+    - [ 135.47664, 34.63164 ]
     - [ 135.476641, 34.631645 ]
 stops: [ minamiokajima-gawa, minamitsumori-gawa ]
 timetables:
   dia0:
     name: 平日ダイヤ
     voyages:
+      - name: 6:00発
+        stops: [ 06:00, 06:03 ]
       - name: 6:15発
         stops: [ 06:15, 06:18 ]
       - name: 6:30発
@@ -159,6 +161,8 @@ timetables:
         stops: [ 20:30, 20:33 ]
       - name: 20:45発
         stops: [ 20:45, 20:48 ]
+      - name: 21:00発
+        stops: [ 21:00, 21:03 ]
       - name: 21:15発
         stops: [ 21:15, 21:18 ]
       - name: 21:30発
@@ -166,6 +170,12 @@ timetables:
   dia1:
     name: 土日祝ダイヤ
     voyages:
+      - name: 6:00発
+        stops: [ 06:00, 06:03 ]
+        schedule:
+          isHoliday: false
+          isSaturday: true
+          "*": false
       - name: 6:15発
         stops: [ 06:15, 06:18 ]
       - name: 6:30発
@@ -284,6 +294,8 @@ timetables:
         stops: [ 20:30, 20:33 ]
       - name: 20:45発
         stops: [ 20:45, 20:48 ]
+      - name: 21:00発
+        stops: [ 21:00, 21:03 ]
       - name: 21:15発
         stops: [ 21:15, 21:18 ]
       - name: 21:25発
@@ -300,4 +312,4 @@ schedule:
   isHoliday: dia1
   isWeekend: dia1
   "*": dia0
-flags: [ regional ]
+flags: [ passenger, regional ]

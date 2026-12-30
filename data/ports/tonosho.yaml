@@ -1,2 +1,7 @@
 name: [ 小豆島, 土庄港 ]
 pos: [ 134.17194, 34.48999 ]
+piers:
+  okayama-ferry: { name: 岡山行フェリー乗り場, pos: [ 134.17194, 34.48999 ] }
+  teshima-uno-ferry: { name: 2号岸壁（豊島・宇野行きフェリー乗り場）, pos: [ 134.172382, 34.489428 ] }
+  takamatsu-ferry: { name: 高松行フェリー乗り場, pos: [ 134.172927, 34.489041 ] }
+  takamatsu-kosokutei: { name: 高松行高速艇乗り場, pos: [ 134.173604, 34.489968 ] }
